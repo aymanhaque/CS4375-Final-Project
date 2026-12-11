@@ -10,6 +10,7 @@ We will use existing software or libraries, such as Logistic Regression, Naive B
 | Gaussian Naive Bayes | scikit-learn | `GaussianNB` |
 | K-Nearest Neighbors | scikit-learn | `KNeighborsClassifier` |
 | Decision Tree | scikit-learn | `DecisionTreeClassifier` |
+| Random Forest | scikit-learn | `RandomForestClassifier` |
 | Linear SVM | scikit-learn | `LinearSVC` |
 | Kernel SVM | scikit-learn | `SVC` |
 | AdaBoost | scikit-learn | `AdaBoostClassifier` |
