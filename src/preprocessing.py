@@ -14,11 +14,33 @@ RANDOM_STATE = 42   # fixed seed so everyone gets the same split every time
 
 
 def load_data(path=DATA_PATH):
-    """Load the CSV, clean it, and return X (features) and y (target)."""
+    """Load the Taiwanese bankruptcy CSV and clean it.
+
+    Cleaning steps:
+    1. strip spaces from column names
+    2. separate the target column from the features
+    3. drop constant columns (Net Income Flag)
+
+    Returns
+    -------
+    X : DataFrame, shape (6819, 94)
+        Financial-ratio features.
+    y : Series, shape (6819,)
+        Labels: 1 = bankrupt, 0 = healthy.
+    """    
     df = pd.read_csv(path)
 
     # 1. remove the spaces around every column name
     df.columns = df.columns.str.strip()
+
+    # check: the target column must exist
+    if TARGET not in df.columns:
+        raise ValueError(f"Column {TARGET!r} not found in {path}")
+
+    # check: labels must be only 0 and 1
+    labels = set(df[TARGET].unique())
+    if not labels.issubset({0, 1}):
+        raise ValueError(f"Expected labels 0/1 in {TARGET!r}, found {sorted(labels)}")
 
     # 2. separate the target (what we predict) from the features (the clues)
     y = df[TARGET]
@@ -33,7 +55,21 @@ def load_data(path=DATA_PATH):
 
 
 def split_data(X, y, test_size=0.3):
-    """Hold out 30% as a test set, keeping 3.2% bankrupt in both parts."""
+    """Split into train/test sets, keeping 3.2% bankrupt in both parts.
+
+    Uses a stratified 70/30 split with a fixed seed (RANDOM_STATE), so it
+    matches data/train.csv and data/test.csv.
+
+    Stratified splits each class separately (takes 30% of healthy and 30% of bankrupt companies for test set)
+    to guarantee both sets are around 3.2% bankrupt
+
+    Returns
+    -------
+    X_train : DataFrame, shape (4773, 94)
+    X_test  : DataFrame, shape (2046, 94)
+    y_train : Series, shape (4773,)  -- 154 bankrupt
+    y_test  : Series, shape (2046,)  -- 66 bankrupt
+    """
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=test_size, stratify=y, random_state=RANDOM_STATE
     )
