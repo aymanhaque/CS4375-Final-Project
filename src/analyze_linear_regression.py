@@ -1,3 +1,4 @@
+"""Experiments 5-8: Linear Regression optimization."""
 import argparse
 
 import numpy as np
@@ -39,12 +40,19 @@ def summarize_linear_regression(results, detailed=False):
             "Minimum_Features": ("Fitted Features", "min"),
             "Maximum_Features": ("Fitted Features", "max")
         })
-    return summary.reset_index().merge(
-        results.groupby("Model").agg(**diagnostics).reset_index(), on="Model"
-    ).merge(
-        results.groupby("Model")[CONFUSION_COLUMNS].sum().reset_index(), on="Model"
-    )
+    summary = summary.reset_index()
 
+    diagnostic_summary = results.groupby("Model").agg(
+        **diagnostics
+    ).reset_index()
+
+    confusion = results.groupby("Model")[CONFUSION_COLUMNS].sum()
+    confusion = confusion.reset_index()
+
+    summary = summary.merge(diagnostic_summary, on="Model")
+    summary = summary.merge(confusion, on="Model")
+
+    return summary
 
 # Experiments 5-6
 
@@ -55,16 +63,15 @@ def analyze_preprocessing(X, y):
         verify_predictions(predictions, y)
         all_results.append(folds)
 
-    configurations = [
-        (f"Linear Regression Corr {corr:.2f}", corr, None)
-        for corr in CORRELATION_THRESHOLDS
-    ] + [
-        (f"Linear Regression Clip {clip[0]}", None, clip)
-        for clip in CLIPPING_CONFIGURATIONS
-    ]
-    for name, corr, clip in configurations:
-        folds, _ = get_results(name, create_model(corr, clip), X, y, regression=True)
-        all_results.append(folds)
+    configurations = []
+
+    for corr in CORRELATION_THRESHOLDS:
+        name = f"Linear Regression Corr {corr:.2f}"
+        configurations.append((name, corr, None))
+
+    for clip in CLIPPING_CONFIGURATIONS:
+        name = f"Linear Regression Clip {clip[0]}"
+        configurations.append((name, None, clip))
 
     results = pd.concat(all_results, ignore_index=True)
     assert len(results) == 90

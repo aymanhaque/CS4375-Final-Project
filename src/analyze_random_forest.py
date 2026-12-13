@@ -1,3 +1,4 @@
+"""Experiments 17-19: Random Forest optimization."""
 import argparse
 
 import numpy as np
@@ -52,6 +53,16 @@ DISPLAY_METRICS = [
     "TP", "FP", "FN", "TN"
 ]
 
+def create_model(trees, depth, leaf, class_weight=None):
+    """Create a Random Forest with the specified configuration."""
+    return create_random_forest(
+        n_estimators=trees,
+        max_depth=depth,
+        min_samples_leaf=leaf,
+        max_features="sqrt",
+        class_weight=class_weight,
+        random_state=42,
+    )
 
 # Experiment 17
 def analyze_hyperparameters(X, y):
@@ -60,14 +71,7 @@ def analyze_hyperparameters(X, y):
 
     for name, trees, depth, leaf in CONFIGURATIONS:
 
-        model = create_random_forest(
-            n_estimators=trees,
-            max_depth=depth,
-            min_samples_leaf=leaf,
-            max_features="sqrt",
-            class_weight=None,
-            random_state=42
-        )
+        model = create_model(trees, depth, leaf)
 
         folds, _ = get_results(name, model, X, y)
 
@@ -126,14 +130,7 @@ def analyze_weights(X, y):
                 else f"{name} {weight_name}"
             )
 
-            model = create_random_forest(
-                n_estimators=trees,
-                max_depth=depth,
-                min_samples_leaf=leaf,
-                max_features="sqrt",
-                class_weight=class_weight,
-                random_state=42
-            )
+            model = create_model(trees, depth, leaf, class_weight)
 
             folds, _ = get_results(
                 model_name, model, X, y

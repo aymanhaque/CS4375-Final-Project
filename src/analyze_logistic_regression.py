@@ -1,3 +1,4 @@
+"""Experiments 9-13: Logistic Regression optimization."""
 import argparse
 
 import numpy as np
@@ -23,7 +24,16 @@ PREPROCESSING_CONFIGURATIONS = [
     (f"{PREFIX} Corr 0.99 Clip 0.01", True, 0.99, (0.01, 0.99)),
     (f"{PREFIX} Corr 0.95 Clip 0.01", True, 0.95, (0.01, 0.99)),
 ]
-REGULARIZATION_CONFIGURATIONS = [PREPROCESSING_CONFIGURATIONS[i] for i in (7, 6, 4)]
+REGULARIZATION_CONFIGURATIONS = [
+    ("Logistic Regression Corr 0.99 Clip 0.01",
+     True, 0.99, (0.01, 0.99)),
+
+    ("Logistic Regression Corr 0.99 Clip 0.005",
+     True, 0.99, (0.005, 0.995)),
+
+    ("Logistic Regression Clip 0.005",
+     True, None, (0.005, 0.995)),
+]
 C_VALUES = [0.01, 0.1, 1.0, 10.0, 100.0]
 WEIGHT_C_VALUES = [1, 10]
 PREPROCESSING_NAME = REGULARIZATION_CONFIGURATIONS[0][0]
@@ -46,25 +56,48 @@ def create_model(scale, correlation, clipping, C=1.0, class_weight=None):
 
 
 def configuration_names():
-    names = [config[0] for config in PREPROCESSING_CONFIGURATIONS]
-    names += [f"{name} C {C}" for name, *_ in REGULARIZATION_CONFIGURATIONS
-              for C in C_VALUES if C != 1.0]
-    names += [f"{PREPROCESSING_NAME} C {C} {weight}"
-              for C in WEIGHT_C_VALUES for weight, _ in WEIGHT_CONFIGURATIONS]
+    """Return the names of all evaluated configurations."""
+    names = []
+
+    for name, scale, corr, clip in PREPROCESSING_CONFIGURATIONS:
+        names.append(name)
+
+    for name, scale, corr, clip in REGULARIZATION_CONFIGURATIONS:
+        for C in C_VALUES:
+            if C != 1.0:
+                names.append(f"{name} C {C}")
+
+    for C in WEIGHT_C_VALUES:
+        for weight, class_weight in WEIGHT_CONFIGURATIONS:
+            names.append(f"{PREPROCESSING_NAME} C {C} {weight}")
+
     assert len(names) == len(set(names)) == 31
+
     return names
 
 
 def summarize_original(results, groups):
-    # Experiments 9-12 originally ranked by F1 and average precision only.
+    """Summarize Experiments 9-12 using their original ranking criteria."""
     summary = results.groupby(groups)[METRICS].agg(["mean", "std"])
-    summary.columns = [f"{metric}_{stat}" for metric, stat in summary.columns]
-    confusion = results.groupby(groups)[CONFUSION_COLUMNS].sum().reset_index()
-    return summary.reset_index().merge(confusion, on=groups).sort_values(
-        ["F1_mean", "Average Precision_mean"], ascending=False
-    ).reset_index(drop=True)
 
+    summary.columns = [
+        f"{metric}_{stat}"
+        for metric, stat in summary.columns
+    ]
 
+    summary = summary.reset_index()
+
+    confusion = results.groupby(groups)[CONFUSION_COLUMNS].sum()
+    confusion = confusion.reset_index()
+
+    summary = summary.merge(confusion, on=groups)
+
+    summary = summary.sort_values(
+        ["F1_mean", "Average Precision_mean"],
+        ascending=False,
+    )
+
+    return summary.reset_index(drop=True)
 # Experiments 9-10
 
 def analyze_preprocessing(X, y):

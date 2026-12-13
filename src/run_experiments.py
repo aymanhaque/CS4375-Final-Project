@@ -240,159 +240,58 @@ def summarize_results(results_df):
 
 
 
-# --------------------------------------------------
-# 5. Run experiments
-# --------------------------------------------------
 
-if __name__ == "__main__":
+def run_baseline_experiments(X_train, y_train):
+    """Evaluate the original baseline model configurations."""
+    configurations = [
+        ("Majority Baseline",
+         DummyClassifier(strategy="most_frequent"), False),
 
+        ("Linear Regression Baseline",
+         create_linear_regression(scale=False), True),
+
+        ("Linear Regression Scaled",
+         create_linear_regression(scale=True), True),
+
+        ("Naive Bayes Baseline",
+         create_naive_bayes(scale=False), False),
+
+        ("Naive Bayes Scaled",
+         create_naive_bayes(scale=True), False),
+
+        ("Random Forest Baseline",
+         create_random_forest(), False),
+    ]
+
+    all_results = []
+
+    for name, model, regression in configurations:
+        results, _ = run_cross_validation(
+            model=model,
+            X=X_train,
+            y=y_train,
+            model_name=name,
+            threshold=0.5,
+            regression=regression,
+        )
+
+        all_results.append(results)
+
+    return pd.concat(all_results, ignore_index=True)
+
+
+def main():
+    """Run baseline experiments and summarize their performance."""
     X_train, y_train = load_training_data()
+    results = run_baseline_experiments(X_train, y_train)
 
-
-    # --------------------------------------------------
-    # Experiment 0: Majority-Class Baseline
-    # --------------------------------------------------
-
-    dummy_model = DummyClassifier(
-        strategy="most_frequent"
-    )
-
-    dummy_results, dummy_predictions = run_cross_validation(
-        model=dummy_model,
-        X=X_train,
-        y=y_train,
-        model_name="Majority Baseline",
-        regression=False
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 1: Unscaled Linear Regression
-    # --------------------------------------------------
-
-    linear_model = create_linear_regression(
-        scale=False
-    )
-
-    linear_results, linear_predictions = run_cross_validation(
-        model=linear_model,
-        X=X_train,
-        y=y_train,
-        model_name="Linear Regression Baseline",
-        threshold=0.5,
-        regression=True
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 2: Standardized Linear Regression
-    # --------------------------------------------------
-
-    scaled_model = create_linear_regression(
-        scale=True
-    )
-
-    scaled_results, scaled_predictions = run_cross_validation(
-        model=scaled_model,
-        X=X_train,
-        y=y_train,
-        model_name="Linear Regression Scaled",
-        threshold=0.5,
-        regression=True
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 3A: Unscaled Gaussian Naive Bayes
-    # --------------------------------------------------
-
-    nb_model = create_naive_bayes(
-        scale=False
-    )
-
-    nb_results, nb_predictions = run_cross_validation(
-        model=nb_model,
-        X=X_train,
-        y=y_train,
-        model_name="Naive Bayes Baseline",
-        regression=False
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 3B: Standardized Gaussian Naive Bayes
-    # --------------------------------------------------
-
-    nb_scaled_model = create_naive_bayes(
-        scale=True
-    )
-
-    nb_scaled_results, nb_scaled_predictions = run_cross_validation(
-        model=nb_scaled_model,
-        X=X_train,
-        y=y_train,
-        model_name="Naive Bayes Scaled",
-        regression=False
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 4: Random Forest Baseline
-    # --------------------------------------------------
-
-    rf_model = create_random_forest()
-
-    rf_results, rf_predictions = run_cross_validation(
-        model=rf_model,
-        X=X_train,
-        y=y_train,
-        model_name="Random Forest Baseline",
-        regression=False
-    )
-
-
-
-    # --------------------------------------------------
-    # Combine experimental results
-    # --------------------------------------------------
-
-    all_results = pd.concat(
-        [
-            dummy_results,
-            linear_results,
-            scaled_results,
-            nb_results,
-            nb_scaled_results,
-            rf_results
-        ],
-        ignore_index=True
-    )
-
-    summarize_results(all_results)
-
-
-    # --------------------------------------------------
-    # Confusion matrix comparison
-    # --------------------------------------------------
+    summarize_results(results)
 
     print("\nTotal Confusion Matrix Counts:")
-
-    print(
-        all_results.groupby("Model")[
-            ["TN", "FP", "FN", "TP"]
-        ].sum()
-    )
-
-
-    # --------------------------------------------------
-    # Numerical rank comparison
-    # --------------------------------------------------
+    print(results.groupby("Model")[["TN", "FP", "FN", "TP"]].sum())
 
     print("\nNumerical Rank Comparison:")
-
-    regression_results = all_results.dropna(
-        subset=["Rank"]
-    )
+    regression_results = results.dropna(subset=["Rank"])
 
     print(
         regression_results.groupby("Model")["Rank"]
@@ -400,5 +299,8 @@ if __name__ == "__main__":
         .round(4)
     )
 
-
     print("\nAll experiments completed.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,4 +1,4 @@
-
+"""Experiment 21: Evaluate selected models on held-out test data."""
 from pathlib import Path
 import sys
 
@@ -28,7 +28,7 @@ from src.experiment_utils import (
 
 
 def get_scores(model, X, score_type):
-
+    """Return continuous scores for the specified model type."""
     if score_type == "Regression":
         scores = model.predict(X)
 
@@ -58,6 +58,8 @@ def get_scores(model, X, score_type):
 
 def get_final_models():
  # Final configurations selected through cross-validation
+    """Return configurations selected through cross-validation."""
+
     models = [
         (
             "Majority Baseline",
@@ -120,7 +122,7 @@ def get_final_models():
     return models
 
 def main():
-
+    """Train selected models and evaluate held-out test performance."""
     # Load the shared training and testing datasets
     data_dir = PROJECT_ROOT / "data"
 

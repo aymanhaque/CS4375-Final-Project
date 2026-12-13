@@ -1,3 +1,4 @@
+"""Generate dataset analysis and baseline performance visualizations."""
 from pathlib import Path
 import pandas as pd
 import numpy as np
@@ -171,9 +172,9 @@ def create_dataset_summary():
     print("\nDataset summary table saved.")
 
     save_table_image(
-    dataset_summary,
-    "dataset_summary_table.png",
-    figsize=(8, 4)
+        dataset_summary,
+        "dataset_summary_table.png",
+        figsize=(8, 4)
     )
 
     return dataset_summary
@@ -979,9 +980,8 @@ def plot_all_model_curves():
 # Main
 # --------------------------------------------------
 
-if __name__ == "__main__":
-
-    # Generate figures
+def main():
+    """Generate all dataset and baseline figures and tables."""
     plot_class_distribution()
     plot_outlier_analysis()
     plot_correlation_heatmap()
@@ -993,9 +993,12 @@ if __name__ == "__main__":
     plot_all_model_confusion_matrices()
     plot_all_model_curves()
 
-    # Generate tables
     create_dataset_summary()
     create_correlation_table()
     create_target_correlation_table()
 
     print("\nAll visualizations completed.")
+
+
+if __name__ == "__main__":
+    main()

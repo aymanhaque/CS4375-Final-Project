@@ -1,165 +1,111 @@
 
+"""Evaluate model robustness using additional cross-validation seeds."""
+
 import numpy as np
 import pandas as pd
 
 from sklearn.base import clone
 from sklearn.model_selection import StratifiedKFold
 
-from src.evaluate_final_models import (
-    get_final_models,
-    get_scores
-)
-
+from src.evaluate_final_models import get_final_models, get_scores
 from src.run_experiments import load_training_data
 from src.metrics import evaluate_model
-
 from src.experiment_utils import (
     TABLES_DIR,
     PREDICTIONS_DIR,
     model_filename,
-    summarize_results
+    summarize_results,
+    verify_predictions,
 )
 
 
 SEEDS = [123, 456]
+N_SPLITS = 10
 
 
-def main():
+def run_one_setting(name, model, score_type, threshold, X, y, seed):
+    """Evaluate one model using the specified cross-validation seed."""
+    cv = StratifiedKFold(
+        n_splits=N_SPLITS,
+        shuffle=True,
+        random_state=seed,
+    )
 
-    X, y = load_training_data()
-
-    models = get_final_models()
     results = []
+    predictions = []
 
-    TABLES_DIR.mkdir(parents=True, exist_ok=True)
-    PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
+    for fold, (train_idx, val_idx) in enumerate(cv.split(X, y), start=1):
+        X_train = X.iloc[train_idx]
+        y_train = y.iloc[train_idx]
 
-    for seed in SEEDS:
+        X_val = X.iloc[val_idx]
+        y_val = y.iloc[val_idx]
 
-        print(f"\nCROSS-VALIDATION SEED: {seed}")
+        estimator = clone(model)
+        estimator.fit(X_train, y_train)
 
-        cv = StratifiedKFold(
-            n_splits=10,
-            shuffle=True,
-            random_state=seed
+        scores = get_scores(estimator, X_val, score_type)
+        y_pred = (scores >= threshold).astype(int)
+
+        metrics = evaluate_model(y_val, y_pred, scores)
+
+        results.append({
+            "Model": name,
+            "Seed": seed,
+            "Fold": fold,
+            "Threshold": threshold,
+            **metrics,
+        })
+
+        predictions.append(pd.DataFrame({
+            "Row": val_idx,
+            "Fold": fold,
+            "Actual": y_val.to_numpy(),
+            "Predicted": y_pred,
+            "Score": scores,
+        }))
+
+        print(
+            f"Fold {fold:02d} | "
+            f"F1: {metrics['F1']:.4f} | "
+            f"Recall: {metrics['Recall']:.4f}"
         )
 
-        for name, model, score_type, threshold in models:
+    predictions_df = pd.concat(predictions, ignore_index=True)
+    predictions_df = predictions_df.sort_values("Row").reset_index(drop=True)
 
-            print(f"\nEvaluating: {name}")
+    verify_predictions(
+        predictions_df, y,
+        probability=(score_type == "Probability"),
+    )
 
-            model_results = []
-            model_predictions = []
+    filename = f"{model_filename(name)}_seed_{seed}_predictions.csv"
+    predictions_df.to_csv(PREDICTIONS_DIR / filename, index=False)
 
-            for fold, (train_idx, val_idx) in enumerate(
-                cv.split(X, y), start=1
-            ):
+    return results
 
-                X_train = X.iloc[train_idx]
-                y_train = y.iloc[train_idx]
 
-                X_val = X.iloc[val_idx]
-                y_val = y.iloc[val_idx]
-
-                estimator = clone(model)
-                estimator.fit(X_train, y_train)
-
-                scores = get_scores(
-                    estimator, X_val, score_type
-                )
-
-                predictions = (
-                    scores >= threshold
-                ).astype(int)
-
-                metrics = evaluate_model(
-                    y_val, predictions, scores
-                )
-
-                model_results.append({
-                    "Model": name,
-                    "Seed": seed,
-                    "Fold": fold,
-                    "Threshold": threshold,
-                    **metrics
-                })
-
-                model_predictions.append(
-                    pd.DataFrame({
-                        "Row": val_idx,
-                        "Fold": fold,
-                        "Actual": y_val.to_numpy(),
-                        "Predicted": predictions,
-                        "Score": scores
-                    })
-                )
-
-                print(
-                    f"Fold {fold:02d} | "
-                    f"F1: {metrics['F1']:.4f} | "
-                    f"Recall: {metrics['Recall']:.4f}"
-                )
-
-            results.extend(model_results)
-
-            predictions_df = pd.concat(
-                model_predictions,
-                ignore_index=True
-            ).sort_values("Row").reset_index(drop=True)
-
-            assert len(predictions_df) == len(y)
-            assert predictions_df["Row"].is_unique
-            assert predictions_df["Fold"].nunique() == 10
-
-            assert np.array_equal(
-                predictions_df["Row"].to_numpy(),
-                np.arange(len(y))
-            )
-
-            assert np.array_equal(
-                predictions_df["Actual"].to_numpy(),
-                y.to_numpy()
-            )
-
-            predictions_df.to_csv(
-                PREDICTIONS_DIR /
-                f"{model_filename(name)}_seed_{seed}_predictions.csv",
-                index=False
-            )
-
-    fold_results = pd.DataFrame(results)
-
-    assert len(fold_results) == 100
-
+def summarize_robustness(fold_results):
+    """Save and display robustness results by seed and overall."""
     fold_results.to_csv(
         TABLES_DIR / "robustness_fold_results.csv",
-        index=False
+        index=False,
     )
 
-    # Compare performance separately for each seed
-    seed_summary = summarize_results(
-        fold_results,
-        ["Model", "Seed"]
-    )
+    seed_summary = summarize_results(fold_results, ["Model", "Seed"])
+    overall_summary = summarize_results(fold_results, ["Model"])
 
     assert len(seed_summary) == 10
+    assert len(overall_summary) == 5
 
     seed_summary.to_csv(
         TABLES_DIR / "robustness_seed_comparison.csv",
-        index=False
+        index=False,
     )
-
-    # Aggregate performance across the two additional seeds
-    overall_summary = summarize_results(
-        fold_results,
-        ["Model"]
-    )
-
-    assert len(overall_summary) == 5
 
     overall_summary.to_csv(
         TABLES_DIR / "robustness_overall_comparison.csv",
-        index=False
+        index=False,
     )
 
     display_columns = [
@@ -171,65 +117,22 @@ def main():
         "F1_mean",
         "F1_std",
         "ROC-AUC_mean",
-        "Average Precision_mean"
+        "Average Precision_mean",
     ]
 
     print("\nROBUSTNESS COMPARISON BY SEED")
-
-    print(
-        seed_summary[display_columns].to_string(
-            index=False,
-            float_format=lambda x: f"{x:.6f}"
-        )
-    )
+    print(seed_summary[display_columns].to_string(
+        index=False, float_format=lambda x: f"{x:.6f}"
+    ))
 
     print("\nOVERALL ROBUSTNESS COMPARISON")
-
-    print(
-        overall_summary.to_string(
-            index=False,
-            float_format=lambda x: f"{x:.6f}"
-        )
-    )
-
-    print(f"\nModels evaluated: {len(models)}")
-    print(f"Additional seeds: {len(SEEDS)}")
-    print(f"Total model fits: {len(fold_results)}")
-    print("Robustness analysis completed successfully.")
-
-
-if __name__ == "__main__":
-    main()
-
-import numpy as np
-import pandas as pd
-
-from sklearn.base import clone
-from sklearn.model_selection import StratifiedKFold
-
-from src.evaluate_final_models import (
-    get_final_models,
-    get_scores
-)
-
-from src.run_experiments import load_training_data
-from src.metrics import evaluate_model
-
-from src.experiment_utils import (
-    TABLES_DIR,
-    PREDICTIONS_DIR,
-    model_filename,
-    summarize_results
-)
-
-
-SEEDS = [123, 456]
+    print(overall_summary.to_string(
+        index=False, float_format=lambda x: f"{x:.6f}"
+    ))
 
 
 def main():
-
     X, y = load_training_data()
-
     models = get_final_models()
     results = []
 
@@ -237,162 +140,22 @@ def main():
     PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
 
     for seed in SEEDS:
-
         print(f"\nCROSS-VALIDATION SEED: {seed}")
 
-        cv = StratifiedKFold(
-            n_splits=10,
-            shuffle=True,
-            random_state=seed
-        )
-
         for name, model, score_type, threshold in models:
-
             print(f"\nEvaluating: {name}")
 
-            model_results = []
-            model_predictions = []
-
-            for fold, (train_idx, val_idx) in enumerate(
-                cv.split(X, y), start=1
-            ):
-
-                X_train = X.iloc[train_idx]
-                y_train = y.iloc[train_idx]
-
-                X_val = X.iloc[val_idx]
-                y_val = y.iloc[val_idx]
-
-                estimator = clone(model)
-                estimator.fit(X_train, y_train)
-
-                scores = get_scores(
-                    estimator, X_val, score_type
-                )
-
-                predictions = (
-                    scores >= threshold
-                ).astype(int)
-
-                metrics = evaluate_model(
-                    y_val, predictions, scores
-                )
-
-                model_results.append({
-                    "Model": name,
-                    "Seed": seed,
-                    "Fold": fold,
-                    "Threshold": threshold,
-                    **metrics
-                })
-
-                model_predictions.append(
-                    pd.DataFrame({
-                        "Row": val_idx,
-                        "Fold": fold,
-                        "Actual": y_val.to_numpy(),
-                        "Predicted": predictions,
-                        "Score": scores
-                    })
-                )
-
-                print(
-                    f"Fold {fold:02d} | "
-                    f"F1: {metrics['F1']:.4f} | "
-                    f"Recall: {metrics['Recall']:.4f}"
-                )
+            model_results = run_one_setting(
+                name, model, score_type, threshold, X, y, seed
+            )
 
             results.extend(model_results)
 
-            predictions_df = pd.concat(
-                model_predictions,
-                ignore_index=True
-            ).sort_values("Row").reset_index(drop=True)
-
-            assert len(predictions_df) == len(y)
-            assert predictions_df["Row"].is_unique
-            assert predictions_df["Fold"].nunique() == 10
-
-            assert np.array_equal(
-                predictions_df["Row"].to_numpy(),
-                np.arange(len(y))
-            )
-
-            assert np.array_equal(
-                predictions_df["Actual"].to_numpy(),
-                y.to_numpy()
-            )
-
-            predictions_df.to_csv(
-                PREDICTIONS_DIR /
-                f"{model_filename(name)}_seed_{seed}_predictions.csv",
-                index=False
-            )
-
     fold_results = pd.DataFrame(results)
 
-    assert len(fold_results) == 100
+    assert len(fold_results) == len(models) * len(SEEDS) * N_SPLITS
 
-    fold_results.to_csv(
-        TABLES_DIR / "robustness_fold_results.csv",
-        index=False
-    )
-
-    # Compare performance separately for each seed
-    seed_summary = summarize_results(
-        fold_results,
-        ["Model", "Seed"]
-    )
-
-    assert len(seed_summary) == 10
-
-    seed_summary.to_csv(
-        TABLES_DIR / "robustness_seed_comparison.csv",
-        index=False
-    )
-
-    # Aggregate performance across the two additional seeds
-    overall_summary = summarize_results(
-        fold_results,
-        ["Model"]
-    )
-
-    assert len(overall_summary) == 5
-
-    overall_summary.to_csv(
-        TABLES_DIR / "robustness_overall_comparison.csv",
-        index=False
-    )
-
-    display_columns = [
-        "Model",
-        "Seed",
-        "Accuracy_mean",
-        "Precision_mean",
-        "Recall_mean",
-        "F1_mean",
-        "F1_std",
-        "ROC-AUC_mean",
-        "Average Precision_mean"
-    ]
-
-    print("\nROBUSTNESS COMPARISON BY SEED")
-
-    print(
-        seed_summary[display_columns].to_string(
-            index=False,
-            float_format=lambda x: f"{x:.6f}"
-        )
-    )
-
-    print("\nOVERALL ROBUSTNESS COMPARISON")
-
-    print(
-        overall_summary.to_string(
-            index=False,
-            float_format=lambda x: f"{x:.6f}"
-        )
-    )
+    summarize_robustness(fold_results)
 
     print(f"\nModels evaluated: {len(models)}")
     print(f"Additional seeds: {len(SEEDS)}")

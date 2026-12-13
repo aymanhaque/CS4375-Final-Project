@@ -1,3 +1,6 @@
+
+"""Random Forest models for bankruptcy prediction."""
+
 from sklearn.ensemble import RandomForestClassifier
 
 
@@ -8,8 +11,9 @@ def create_random_forest(
     min_samples_leaf=1,
     max_features="sqrt",
     class_weight=None,
-    random_state=42
+    random_state=42,
 ):
+    """Create a Random Forest with the specified hyperparameters."""
     return RandomForestClassifier(
         n_estimators=n_estimators,
         max_depth=max_depth,
@@ -18,5 +22,5 @@ def create_random_forest(
         max_features=max_features,
         class_weight=class_weight,
         random_state=random_state,
-        n_jobs=-1
+        n_jobs=-1,
     )

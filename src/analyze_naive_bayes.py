@@ -1,3 +1,4 @@
+"""Experiments 14-16: Gaussian Naive Bayes optimization."""
 import argparse
 
 import numpy as np
@@ -56,7 +57,7 @@ DISPLAY_METRICS = [
     "TP", "FP", "FN", "TN"
 ]
 
-
+"""Create Gaussian Naive Bayes with selected preprocessing."""
 def create_model(correlation, clipping, smoothing=1e-9):
 
     return create_optimized_naive_bayes(
@@ -68,6 +69,7 @@ def create_model(correlation, clipping, smoothing=1e-9):
     )
 
 # Experiment 14
+"""Compare feature preprocessing configurations."""
 def analyze_preprocessing(X, y):
 
     all_results = []
@@ -108,6 +110,7 @@ def analyze_preprocessing(X, y):
 
 
 # Experiment 15
+"""Evaluate variance smoothing and probability saturation."""
 def analyze_smoothing(X, y):
 
     all_results = []
@@ -167,7 +170,7 @@ def analyze_smoothing(X, y):
     print("\nPROBABILITY SATURATION DIAGNOSTICS")
     print(pd.DataFrame(diagnostics).to_string(index=False))
 
-
+"""Generate out-of-fold log-odds scores."""
 def generate_log_odds(model, X, y):
 
     cv = StratifiedKFold(
@@ -212,6 +215,7 @@ def generate_log_odds(model, X, y):
 
 
 # Experiment 16
+"""Compare probability and log-odds thresholds."""
 def analyze_thresholds(X, y):
 
     all_results = []

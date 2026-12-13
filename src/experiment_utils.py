@@ -68,7 +68,7 @@ def verify_predictions(predictions, y, probability=False):
 
 
 def summarize_results(results, group_columns):
-
+    """Summarize fold metrics and confusion matrix counts."""
     summary = results.groupby(group_columns)[METRICS].agg(
         ["mean", "std"]
     )
@@ -80,16 +80,13 @@ def summarize_results(results, group_columns):
 
     summary = summary.reset_index()
 
-    confusion = results.groupby(group_columns)[
-        CONFUSION_COLUMNS
-    ].sum().reset_index()
+    confusion = results.groupby(group_columns)[CONFUSION_COLUMNS].sum()
+    confusion = confusion.reset_index()
 
-    return summary.merge(
-        confusion, on=group_columns
-    ).sort_values(
-        RANKING_COLUMNS, ascending=False
-    ).reset_index(drop=True)
+    summary = summary.merge(confusion, on=group_columns)
+    summary = summary.sort_values(RANKING_COLUMNS, ascending=False)
 
+    return summary.reset_index(drop=True)
 
 def evaluate_thresholds(
     predictions,
