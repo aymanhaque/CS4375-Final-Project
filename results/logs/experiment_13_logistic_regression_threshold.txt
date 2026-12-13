@@ -1,0 +1,85 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+Evaluating thresholds: Logistic Regression Baseline
+Evaluating thresholds: Logistic Regression Clip 0.005
+Evaluating thresholds: Logistic Regression Clip 0.005 C 0.01
+Evaluating thresholds: Logistic Regression Clip 0.005 C 0.1
+Evaluating thresholds: Logistic Regression Clip 0.005 C 10.0
+Evaluating thresholds: Logistic Regression Clip 0.005 C 100.0
+Evaluating thresholds: Logistic Regression Clip 0.01
+Evaluating thresholds: Logistic Regression Corr 0.95
+Evaluating thresholds: Logistic Regression Corr 0.95 Clip 0.01
+Evaluating thresholds: Logistic Regression Corr 0.99
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.005
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.005 C 0.01
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.005 C 0.1
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.005 C 10.0
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.005 C 100.0
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 0.01
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 0.1
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 1 Balanced
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 10
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 2
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 20
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 5
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10 Balanced
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10 Weight 10
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10 Weight 2
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10 Weight 20
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10 Weight 5
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 10.0
+Evaluating thresholds: Logistic Regression Corr 0.99 Clip 0.01 C 100.0
+Evaluating thresholds: Logistic Regression Scaled
+
+TOP 10 LOGISTIC REGRESSION CONFIGURATIONS
+                                                Model  Threshold  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+              Logistic Regression Corr 0.95 Clip 0.01     0.2100         0.9608          0.4171       0.5583   0.4759        0.9310                  0.4298  86 119  68 4500
+        Logistic Regression Corr 0.99 Clip 0.01 C 0.1     0.1700         0.9564          0.3926       0.6046   0.4728        0.9307                  0.4287  93 147  61 4472
+ Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 2     0.4000         0.9635          0.4450       0.5071   0.4728        0.9291                  0.4335  78  98  76 4521
+ Logistic Regression Corr 0.99 Clip 0.01 C 1 Weight 5     0.6100         0.9619          0.4251       0.5271   0.4693        0.9258                  0.4209  81 109  73 4510
+                        Logistic Regression Clip 0.01     0.2700         0.9644          0.4545       0.4867   0.4680        0.9302                  0.4267  75  91  79 4528
+       Logistic Regression Corr 0.99 Clip 0.01 C 0.01     0.1700         0.9585          0.4086       0.5575   0.4679        0.9317                  0.4192  86 130  68 4489
+              Logistic Regression Corr 0.99 Clip 0.01     0.2700         0.9650          0.4585       0.4804   0.4676        0.9305                  0.4306  74  87  80 4532
+                 Logistic Regression Clip 0.005 C 0.1     0.1900         0.9581          0.4010       0.5650   0.4660        0.9322                  0.4308  87 133  67 4486
+     Logistic Regression Corr 0.99 Clip 0.005 C 100.0     0.2100         0.9589          0.3996       0.5592   0.4640        0.9131                  0.4218  86 128  68 4491
+Logistic Regression Corr 0.99 Clip 0.01 C 10 Weight 5     0.6900         0.9652          0.4636       0.4683   0.4632        0.9212                  0.4140  72  84  82 4535
+
+BEST OVERALL CONFIGURATION
+Model                     Logistic Regression Corr 0.95 Clip 0.01
+Threshold                                                    0.21
+Accuracy_mean                                            0.960822
+Accuracy_std                                             0.005592
+Precision_mean                                           0.417126
+Precision_std                                            0.073201
+Recall_mean                                              0.558333
+Recall_std                                               0.127883
+F1_mean                                                  0.475863
+F1_std                                                   0.091421
+ROC-AUC_mean                                             0.931032
+ROC-AUC_std                                               0.02572
+Average Precision_mean                                   0.429773
+Average Precision_std                                    0.091781
+TN                                                           4500
+FP                                                            119
+FN                                                             68
+TP                                                             86
+
+Models evaluated: 31
+Thresholds evaluated per model: 99
+Additional model fits: 0
+
+Experiment 13 completed successfully.

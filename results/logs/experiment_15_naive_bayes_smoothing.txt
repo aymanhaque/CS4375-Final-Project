@@ -1,0 +1,979 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+/Users/nicolemaing/Documents/CS4375-Final-Project/src/analyze_naive_bayes_smoothing.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+
+Reused: Naive Bayes Corr 0.99 Clip 0.005
+
+Running: Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.6875
+F1: 0.2444
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 72
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8703
+Recall: 0.8125
+F1: 0.2955
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 82
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.9375
+F1: 0.3061
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 70
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8763
+Recall: 0.8667
+F1: 0.3059
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8595
+Recall: 0.7333
+F1: 0.2472
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 67
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8826
+Recall: 0.8667
+F1: 0.3171
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 66
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8721
+Recall: 0.6667
+F1: 0.2469
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 41
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9329
+Recall: 0.8000
+F1: 0.4286
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 59
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8952
+Recall: 0.8000
+F1: 0.3243
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-07 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 77
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8512
+Recall: 0.6875
+F1: 0.2366
+
+Running: Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.6875
+F1: 0.2444
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 72
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8703
+Recall: 0.8125
+F1: 0.2955
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 78
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8661
+Recall: 0.9375
+F1: 0.3191
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 70
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8763
+Recall: 0.8667
+F1: 0.3059
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8595
+Recall: 0.7333
+F1: 0.2472
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 67
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8826
+Recall: 0.8667
+F1: 0.3171
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 66
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8721
+Recall: 0.6667
+F1: 0.2469
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 41
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9329
+Recall: 0.8000
+F1: 0.4286
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 59
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8952
+Recall: 0.8000
+F1: 0.3243
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 1e-05 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 77
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8512
+Recall: 0.6875
+F1: 0.2366
+
+Running: Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.6875
+F1: 0.2444
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 72
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8703
+Recall: 0.8125
+F1: 0.2955
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 70
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8828
+Recall: 0.9375
+F1: 0.3488
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 69
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8784
+Recall: 0.8667
+F1: 0.3095
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 74
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8595
+Recall: 0.7333
+F1: 0.2472
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 67
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8826
+Recall: 0.8667
+F1: 0.3171
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 66
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8721
+Recall: 0.6667
+F1: 0.2469
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 41
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9329
+Recall: 0.8000
+F1: 0.4286
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 59
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8952
+Recall: 0.8000
+F1: 0.3243
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.001 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 77
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8512
+Recall: 0.6875
+F1: 0.2366
+
+Running: Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 67
+Minimum score: 1.188337694846951e-179
+Maximum score: 1.0
+Accuracy: 0.8724
+Recall: 0.6875
+F1: 0.2651
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 67
+Minimum score: 7.791740085698744e-159
+Maximum score: 1.0
+Accuracy: 0.8808
+Recall: 0.8125
+F1: 0.3133
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 59
+Minimum score: 7.206537507299567e-161
+Maximum score: 1.0
+Accuracy: 0.9059
+Recall: 0.9375
+F1: 0.4000
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 68
+Minimum score: 6.500857079824272e-136
+Maximum score: 1.0
+Accuracy: 0.8805
+Recall: 0.8667
+F1: 0.3133
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 68
+Minimum score: 1.0912434263207368e-154
+Maximum score: 1.0
+Accuracy: 0.8679
+Recall: 0.6667
+F1: 0.2410
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 65
+Minimum score: 2.493725113545536e-128
+Maximum score: 1.0
+Accuracy: 0.8868
+Recall: 0.8667
+F1: 0.3250
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 60
+Minimum score: 5.908827933022921e-136
+Maximum score: 1.0
+Accuracy: 0.8847
+Recall: 0.6667
+F1: 0.2667
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 37
+Minimum score: 7.964877320596283e-136
+Maximum score: 1.0
+Accuracy: 0.9413
+Recall: 0.8000
+F1: 0.4615
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 58
+Minimum score: 5.547933186125308e-136
+Maximum score: 1.0
+Accuracy: 0.8973
+Recall: 0.8000
+F1: 0.3288
+
+Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 71
+Minimum score: 4.791276553065187e-122
+Maximum score: 1.0
+Accuracy: 0.8637
+Recall: 0.6875
+F1: 0.2529
+/Users/nicolemaing/Documents/CS4375-Final-Project/src/analyze_naive_bayes_smoothing.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+
+Reused: Naive Bayes Corr 0.95 Clip 0.01
+
+Running: Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 90
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8410
+Recall: 0.9375
+F1: 0.2830
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 80
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.8750
+F1: 0.2917
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 102
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8159
+Recall: 0.9375
+F1: 0.2542
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 83
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8491
+Recall: 0.8667
+F1: 0.2653
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 88
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8344
+Recall: 0.8000
+F1: 0.2330
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 76
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8553
+Recall: 0.7333
+F1: 0.2418
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 60
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8931
+Recall: 0.8000
+F1: 0.3200
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 84
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8449
+Recall: 0.8125
+F1: 0.2600
+
+Running: Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 90
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8410
+Recall: 0.9375
+F1: 0.2830
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 80
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.8750
+F1: 0.2917
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 97
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8264
+Recall: 0.9375
+F1: 0.2655
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 83
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8491
+Recall: 0.8667
+F1: 0.2653
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 88
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8344
+Recall: 0.8000
+F1: 0.2330
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 76
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8553
+Recall: 0.7333
+F1: 0.2418
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 60
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8931
+Recall: 0.8000
+F1: 0.3200
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 84
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8449
+Recall: 0.8125
+F1: 0.2600
+
+Running: Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 89
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8431
+Recall: 0.9375
+F1: 0.2857
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 80
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.8750
+F1: 0.2917
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 82
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8577
+Recall: 0.9375
+F1: 0.3061
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 83
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8491
+Recall: 0.8667
+F1: 0.2653
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 88
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8344
+Recall: 0.8000
+F1: 0.2330
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 76
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8553
+Recall: 0.7333
+F1: 0.2418
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 60
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8931
+Recall: 0.8000
+F1: 0.3200
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 71
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8742
+Recall: 0.8667
+F1: 0.3023
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 84
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.8449
+Recall: 0.8125
+F1: 0.2600
+
+Running: Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 85
+Minimum score: 5.940129918763406e-185
+Maximum score: 1.0
+Accuracy: 0.8515
+Recall: 0.9375
+F1: 0.2970
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 78
+Minimum score: 1.2245955496615864e-149
+Maximum score: 1.0
+Accuracy: 0.8619
+Recall: 0.8750
+F1: 0.2979
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 75
+Minimum score: 3.0613921343901475e-140
+Maximum score: 1.0
+Accuracy: 0.8724
+Recall: 0.9375
+F1: 0.3297
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 78
+Minimum score: 1.2962569210092604e-125
+Maximum score: 1.0
+Accuracy: 0.8595
+Recall: 0.8667
+F1: 0.2796
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 81
+Minimum score: 7.49238624051003e-130
+Maximum score: 1.0
+Accuracy: 0.8491
+Recall: 0.8000
+F1: 0.2500
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 70
+Minimum score: 8.943703856001135e-117
+Maximum score: 1.0
+Accuracy: 0.8721
+Recall: 0.8000
+F1: 0.2824
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 72
+Minimum score: 6.158471345152449e-114
+Maximum score: 1.0
+Accuracy: 0.8637
+Recall: 0.7333
+F1: 0.2529
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 56
+Minimum score: 9.602101577298762e-123
+Maximum score: 1.0
+Accuracy: 0.9015
+Recall: 0.8000
+F1: 0.3380
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 68
+Minimum score: 2.814564777707408e-129
+Maximum score: 1.0
+Accuracy: 0.8763
+Recall: 0.8000
+F1: 0.2892
+
+Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 80
+Minimum score: 4.970338647823546e-108
+Maximum score: 1.0
+Accuracy: 0.8491
+Recall: 0.7500
+F1: 0.2500
+
+NAIVE BAYES VARIANCE SMOOTHING COMPARISON
+                   Preprocessing  Variance Smoothing  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+Naive Bayes Corr 0.99 Clip 0.005              0.1000         0.8881          0.2003       0.7792   0.3167        0.8932                  0.2498 120 500  34 4119
+Naive Bayes Corr 0.99 Clip 0.005              0.0010         0.8783          0.1865       0.7858   0.2999        0.8851                  0.2363 121 548  33 4071
+Naive Bayes Corr 0.99 Clip 0.005              0.0000         0.8764          0.1840       0.7858   0.2966        0.8850                  0.2351 121 557  33 4062
+Naive Bayes Corr 0.99 Clip 0.005              0.0000         0.8756          0.1831       0.7858   0.2953        0.8849                  0.2327 121 561  33 4058
+Naive Bayes Corr 0.99 Clip 0.005              0.0000         0.8747          0.1822       0.7858   0.2941        0.8849                  0.2327 121 565  33 4054
+ Naive Bayes Corr 0.95 Clip 0.01              0.1000         0.8657          0.1736       0.8300   0.2867        0.9113                  0.3182 128 615  26 4004
+ Naive Bayes Corr 0.95 Clip 0.01              0.0010         0.8584          0.1685       0.8496   0.2808        0.9055                  0.2977 131 653  23 3966
+ Naive Bayes Corr 0.95 Clip 0.01              0.0000         0.8550          0.1655       0.8496   0.2765        0.9055                  0.2959 131 669  23 3950
+ Naive Bayes Corr 0.95 Clip 0.01              0.0000         0.8540          0.1647       0.8496   0.2754        0.9056                  0.2989 131 674  23 3945
+ Naive Bayes Corr 0.95 Clip 0.01              0.0000         0.8513          0.1631       0.8496   0.2728        0.9055                  0.2960 131 687  23 3932
+
+PROBABILITY SATURATION DIAGNOSTICS
+                   Preprocessing  Variance Smoothing  Exact Zero  Exact One  Near Zero  Near One  False Positives at One  Unique Scores
+Naive Bayes Corr 0.99 Clip 0.005        1.000000e-01           0        198       3681       365                     140           4561
+Naive Bayes Corr 0.99 Clip 0.005        1.000000e-03          82        240       3668       419                     174           4446
+Naive Bayes Corr 0.99 Clip 0.005        1.000000e-05          85        242       3656       424                     176           4438
+Naive Bayes Corr 0.99 Clip 0.005        1.000000e-07          86        245       3647       426                     179           4436
+Naive Bayes Corr 0.99 Clip 0.005        1.000000e-09          88        245       3630       428                     179           4432
+ Naive Bayes Corr 0.95 Clip 0.01        1.000000e-01           0        143       3424       358                      88           4608
+ Naive Bayes Corr 0.95 Clip 0.01        1.000000e-03          78        181       3431       424                     117           4494
+ Naive Bayes Corr 0.95 Clip 0.01        1.000000e-05          80        184       3408       429                     119           4489
+ Naive Bayes Corr 0.95 Clip 0.01        1.000000e-07          81        186       3384       435                     119           4483
+ Naive Bayes Corr 0.95 Clip 0.01        1.000000e-09          83        188       3369       440                     121           4474
+
+BEST OVERALL CONFIGURATION
+Model                     Naive Bayes Corr 0.99 Clip 0.005 Smoothing 0.1
+Preprocessing                           Naive Bayes Corr 0.99 Clip 0.005
+Variance Smoothing                                                   0.1
+Accuracy_mean                                                   0.888122
+Accuracy_std                                                    0.022614
+Precision_mean                                                   0.20035
+Precision_std                                                   0.053527
+Recall_mean                                                     0.779167
+Recall_std                                                      0.096884
+F1_mean                                                         0.316738
+F1_std                                                           0.06923
+ROC-AUC_mean                                                    0.893164
+ROC-AUC_std                                                     0.043986
+Average Precision_mean                                          0.249789
+Average Precision_std                                           0.066725
+TN                                                                  4119
+FP                                                                   500
+FN                                                                    34
+TP                                                                   120
+Exact Zero                                                             0
+Exact One                                                            198
+Near Zero                                                           3681
+Near One                                                             365
+False Positives at One                                               140
+Unique Scores                                                       4561
+
+Configurations evaluated: 10
+Total fold results: 100
+Reused fold results: 20
+Additional model fits: 80
+
+Experiment 15 completed successfully.

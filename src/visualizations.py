@@ -12,8 +12,8 @@ FIGURES_DIR = RESULTS_DIR / "figures"
 TABLES_DIR = RESULTS_DIR / "tables"
 
 # Create output directories if needed
-#FIGURES_DIR.mkdir(parents=True, exist_ok=True)
-#TABLES_DIR.mkdir(parents=True, exist_ok=True)
+FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+TABLES_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------------------------
 # Load datasets
@@ -682,7 +682,8 @@ def plot_baseline_confusion_matrices():
             ax=ax,
             cmap="Blues",
             colorbar=False,
-            values_format="d"
+            values_format="d",
+            im_kw={"vmin": 0, "vmax": int((y_train == 0).sum())}
         )
 
         ax.set_title(title)
@@ -702,6 +703,278 @@ def plot_baseline_confusion_matrices():
     plt.close(fig)
 
 
+
+def plot_all_model_performance():
+
+    summary = pd.read_csv(
+        TABLES_DIR / "cv_experiment_comparison.csv"
+    )
+
+    model_order = [
+        "Majority Baseline",
+        "Linear Regression Baseline",
+        "Linear Regression Scaled",
+        "Naive Bayes Baseline",
+        "Naive Bayes Scaled",
+        "Random Forest Baseline"
+    ]
+
+    labels = [
+        "Majority",
+        "Linear Regression",
+        "Linear Regression Scaled",
+        "Naive Bayes",
+        "Naive Bayes Scaled",
+        "Random Forest"
+    ]
+
+    summary = summary.set_index("Model").loc[model_order]
+
+    metrics = [
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1",
+        "ROC-AUC",
+        "Average Precision"
+    ]
+
+    fig, axes = plt.subplots(
+        2, 3,
+        figsize=(17, 10)
+    )
+
+    colors = [
+        "gray",
+        "steelblue",
+        "steelblue",
+        "darkorange",
+        "darkorange",
+        "seagreen"
+    ]
+
+    for ax, metric in zip(axes.flat, metrics):
+
+        means = summary[f"{metric}_mean"]
+        stds = summary[f"{metric}_std"]
+
+        ax.barh(
+            labels,
+            means,
+            xerr=stds,
+            color=colors,
+            capsize=3
+        )
+
+        ax.set_title(metric)
+        ax.set_xlim(
+            min(0, (means - stds).min() - 0.02),
+            max(1.05, (means + stds).max() + 0.02)
+        )
+        ax.invert_yaxis()
+        ax.grid(axis="x", alpha=0.25)
+
+    fig.suptitle(
+        "Baseline Model Performance Comparison\n"
+        "Stratified 10-Fold Cross-Validation",
+        fontsize=16
+    )
+
+    fig.tight_layout()
+
+    fig.savefig(
+        FIGURES_DIR / "all_model_performance.png",
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    plt.close(fig)
+
+
+
+def plot_all_model_confusion_matrices():
+
+    from sklearn.metrics import ConfusionMatrixDisplay
+
+    models = [
+        ("majority_baseline_cv.csv",
+         "Majority Baseline"),
+
+        ("linear_regression_baseline_cv.csv",
+         "Linear Regression"),
+
+        ("linear_regression_scaled_cv.csv",
+         "Linear Regression Scaled"),
+
+        ("naive_bayes_baseline_cv.csv",
+         "Naive Bayes"),
+
+        ("naive_bayes_scaled_cv.csv",
+         "Naive Bayes Scaled"),
+
+        ("random_forest_baseline_cv.csv",
+         "Random Forest")
+    ]
+
+    fig, axes = plt.subplots(
+        2, 3,
+        figsize=(16, 10)
+    )
+
+    for ax, (filename, title) in zip(
+        axes.flat, models
+    ):
+
+        results = pd.read_csv(
+            TABLES_DIR / filename
+        )
+
+        counts = results[
+            ["TN", "FP", "FN", "TP"]
+        ].sum()
+
+        matrix = np.array([
+            [counts["TN"], counts["FP"]],
+            [counts["FN"], counts["TP"]]
+        ])
+
+        display = ConfusionMatrixDisplay(
+            confusion_matrix=matrix,
+            display_labels=[
+                "Non-bankrupt",
+                "Bankrupt"
+            ]
+        )
+
+        display.plot(
+            ax=ax,
+            cmap="Blues",
+            colorbar=False,
+            values_format="d",
+            im_kw={"vmin": 0, "vmax": int((y_train == 0).sum())}
+        )
+
+        ax.set_title(title)
+
+    fig.suptitle(
+        "Baseline Model Confusion Matrices",
+        fontsize=16
+    )
+
+    fig.tight_layout()
+
+    fig.savefig(
+        FIGURES_DIR / "all_model_confusion_matrices.png",
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    plt.close(fig)
+
+
+def plot_all_model_curves():
+
+    from sklearn.metrics import (
+        roc_curve,
+        precision_recall_curve,
+        roc_auc_score,
+        average_precision_score
+    )
+
+    predictions_dir = RESULTS_DIR / "predictions"
+
+    models = [
+        ("majority_baseline", "Majority"),
+        ("linear_regression_baseline", "Linear Regression"),
+        ("linear_regression_scaled", "Linear Regression Scaled"),
+        ("naive_bayes_baseline", "Naive Bayes"),
+        ("naive_bayes_scaled", "Naive Bayes Scaled"),
+        ("random_forest_baseline", "Random Forest")
+    ]
+
+    fig_roc, ax_roc = plt.subplots(figsize=(10, 7))
+    fig_pr, ax_pr = plt.subplots(figsize=(10, 7))
+
+    for filename, label in models:
+
+        predictions = pd.read_csv(
+            predictions_dir / f"{filename}_predictions.csv"
+        )
+
+        y_true = predictions["Actual"]
+        y_scores = predictions["Score"]
+
+        fpr, tpr, _ = roc_curve(
+            y_true, y_scores
+        )
+
+        auc = roc_auc_score(
+            y_true, y_scores
+        )
+
+        precision, recall, _ = precision_recall_curve(
+            y_true, y_scores
+        )
+
+        ap = average_precision_score(
+            y_true, y_scores
+        )
+
+        ax_roc.plot(
+            fpr,
+            tpr,
+            label=f"{label} (AUC={auc:.3f})"
+        )
+
+        ax_pr.plot(
+            recall,
+            precision,
+            label=f"{label} (AP={ap:.3f})"
+        )
+
+    ax_roc.plot(
+        [0, 1], [0, 1],
+        linestyle="--",
+        color="gray"
+    )
+
+    ax_roc.set_xlabel("False Positive Rate")
+    ax_roc.set_ylabel("True Positive Rate")
+    ax_roc.set_title("Out-of-Fold ROC Curve Comparison")
+    ax_roc.legend()
+    ax_roc.grid(alpha=0.25)
+
+    ax_pr.axhline(
+        y=y_true.mean(),
+        linestyle="--",
+        color="gray",
+        label="Positive Class Prevalence"
+    )
+
+    ax_pr.set_xlabel("Recall")
+    ax_pr.set_ylabel("Precision")
+    ax_pr.set_title("Out-of-Fold Precision-Recall Comparison")
+    ax_pr.legend()
+    ax_pr.grid(alpha=0.25)
+
+    fig_roc.tight_layout()
+    fig_pr.tight_layout()
+
+    fig_roc.savefig(
+        FIGURES_DIR / "all_model_roc_curves.png",
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    fig_pr.savefig(
+        FIGURES_DIR / "all_model_pr_curves.png",
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    plt.close(fig_roc)
+    plt.close(fig_pr)
+
 # --------------------------------------------------
 # Main
 # --------------------------------------------------
@@ -716,6 +989,9 @@ if __name__ == "__main__":
     plot_baseline_performance()
     plot_numerical_rank_comparison()
     plot_baseline_confusion_matrices()
+    plot_all_model_performance()
+    plot_all_model_confusion_matrices()
+    plot_all_model_curves()
 
     # Generate tables
     create_dataset_summary()

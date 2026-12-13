@@ -4,13 +4,15 @@ import pandas as pd
 
 from sklearn.model_selection import StratifiedKFold
 from sklearn.dummy import DummyClassifier   # DummyClassifier establishes a majority-class baseline
-from sklearn.base import clone      # clone makes sure each fold starts with a new model 
+from sklearn.base import clone      # clone makes sure each fold starts with a new model
                                     #  rather than carrying over learned info from previous folds
 
 from models.linear_regression import (
     create_linear_regression,
     classify_scores
 )
+from models.naive_bayes import create_naive_bayes
+from models.random_forest import create_random_forest
 
 from src.metrics import evaluate_model
 
@@ -301,6 +303,56 @@ if __name__ == "__main__":
 
 
     # --------------------------------------------------
+    # Experiment 3A: Unscaled Gaussian Naive Bayes
+    # --------------------------------------------------
+
+    nb_model = create_naive_bayes(
+        scale=False
+    )
+
+    nb_results, nb_predictions = run_cross_validation(
+        model=nb_model,
+        X=X_train,
+        y=y_train,
+        model_name="Naive Bayes Baseline",
+        regression=False
+    )
+
+
+    # --------------------------------------------------
+    # Experiment 3B: Standardized Gaussian Naive Bayes
+    # --------------------------------------------------
+
+    nb_scaled_model = create_naive_bayes(
+        scale=True
+    )
+
+    nb_scaled_results, nb_scaled_predictions = run_cross_validation(
+        model=nb_scaled_model,
+        X=X_train,
+        y=y_train,
+        model_name="Naive Bayes Scaled",
+        regression=False
+    )
+
+
+    # --------------------------------------------------
+    # Experiment 4: Random Forest Baseline
+    # --------------------------------------------------
+
+    rf_model = create_random_forest()
+
+    rf_results, rf_predictions = run_cross_validation(
+        model=rf_model,
+        X=X_train,
+        y=y_train,
+        model_name="Random Forest Baseline",
+        regression=False
+    )
+
+
+
+    # --------------------------------------------------
     # Combine experimental results
     # --------------------------------------------------
 
@@ -308,7 +360,10 @@ if __name__ == "__main__":
         [
             dummy_results,
             linear_results,
-            scaled_results
+            scaled_results,
+            nb_results,
+            nb_scaled_results,
+            rf_results
         ],
         ignore_index=True
     )

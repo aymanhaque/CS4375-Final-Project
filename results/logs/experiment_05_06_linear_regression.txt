@@ -1,0 +1,911 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+============================================================
+Linear Regression Corr 0.99
+============================================================
+
+Linear Regression Corr 0.99 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: -15797972.703605618
+Maximum score: 1.0458654115726562
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9707
+Recall: 0.1250
+F1: 0.2222
+
+Linear Regression Corr 0.99 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: -0.1937615441616761
+Maximum score: 2.581952832003004
+Model rank: 82
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9582
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.99 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 0
+Minimum score: -0.1542832652245065
+Maximum score: 0.49769153007863254
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.99 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -0.2241056964731276
+Maximum score: 1.6099562625188373
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9644
+Recall: 0.0667
+F1: 0.1053
+
+Linear Regression Corr 0.99 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.22140758943450556
+Maximum score: 2.4399262907492534
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.99 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -1911124319.2985368
+Maximum score: 17.757813704625498
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Linear Regression Corr 0.99 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.17921951609611597
+Maximum score: 0.6412585363961727
+Model rank: 80
+Number of input features: 94
+Number of fitted features: 82
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Linear Regression Corr 0.99 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.5177434242656447
+Maximum score: 3.289457478681999
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9748
+Recall: 0.2000
+F1: 0.3333
+
+Linear Regression Corr 0.99 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -2.905870203863821
+Maximum score: 0.47856839944504204
+Model rank: 81
+Number of input features: 94
+Number of fitted features: 83
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.99 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -2.1940983832103695
+Maximum score: 0.5332470489549882
+Model rank: 80
+Number of input features: 94
+Number of fitted features: 81
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+============================================================
+Linear Regression Corr 0.95
+============================================================
+
+Linear Regression Corr 0.95 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: -189945399.9744786
+Maximum score: 0.7117959251679195
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Linear Regression Corr 0.95 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -2.703577159382336
+Maximum score: 0.5791513376374575
+Model rank: 74
+Number of input features: 94
+Number of fitted features: 75
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.95 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 0
+Minimum score: -0.1799980542972646
+Maximum score: 0.4142770625987001
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.95 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -0.14597227276773886
+Maximum score: 1.8882458334269796
+Model rank: 74
+Number of input features: 94
+Number of fitted features: 75
+Accuracy: 0.9644
+Recall: 0.0667
+F1: 0.1053
+
+Linear Regression Corr 0.95 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.20677425080144202
+Maximum score: 1.3384548137587713
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.95 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.2323606089569416
+Maximum score: 23.071753395241657
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.95 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.14959547864146014
+Maximum score: 0.5748954995195241
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9706
+Recall: 0.0667
+F1: 0.1250
+
+Linear Regression Corr 0.95 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.23902460830924657
+Maximum score: 4.353355773137688
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Linear Regression Corr 0.95 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -2.6941016976647822
+Maximum score: 0.41300586160272135
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.95 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: -0.3955864847984983
+Maximum score: 0.6041329654972942
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9623
+Recall: 0.0000
+F1: 0.0000
+
+============================================================
+Linear Regression Corr 0.90
+============================================================
+
+Linear Regression Corr 0.90 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: -133543471.29021712
+Maximum score: 0.7665872941824023
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Linear Regression Corr 0.90 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -4.366006588469593
+Maximum score: 0.5823774436702223
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.90 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 0
+Minimum score: -0.11216299156514706
+Maximum score: 0.45078446743160144
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.90 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -0.37826418224483777
+Maximum score: 1.6165856125208526
+Model rank: 73
+Number of input features: 94
+Number of fitted features: 74
+Accuracy: 0.9644
+Recall: 0.0667
+F1: 0.1053
+
+Linear Regression Corr 0.90 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.21494191915899372
+Maximum score: 1.3903158463447545
+Model rank: 71
+Number of input features: 94
+Number of fitted features: 72
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.90 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.7423460468957424
+Maximum score: 15.583456827766465
+Model rank: 71
+Number of input features: 94
+Number of fitted features: 72
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.90 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.12745590179634356
+Maximum score: 0.6682004924216114
+Model rank: 71
+Number of input features: 94
+Number of fitted features: 72
+Accuracy: 0.9706
+Recall: 0.0667
+F1: 0.1250
+
+Linear Regression Corr 0.90 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.403612686767272
+Maximum score: 3.9281407013275236
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Linear Regression Corr 0.90 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -1.4772717483912923
+Maximum score: 0.3690343963092831
+Model rank: 72
+Number of input features: 94
+Number of fitted features: 73
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Corr 0.90 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -0.2952571530542388
+Maximum score: 0.5246510037450225
+Model rank: 71
+Number of input features: 94
+Number of fitted features: 72
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+============================================================
+Linear Regression Clip 0.005
+============================================================
+
+Linear Regression Clip 0.005 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: -0.2381395179563385
+Maximum score: 0.6704436956344307
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0625
+F1: 0.1111
+
+Linear Regression Clip 0.005 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: -0.11173417988039709
+Maximum score: 0.7257753073849532
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9623
+Recall: 0.1250
+F1: 0.1818
+
+Linear Regression Clip 0.005 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: -0.24684959654952568
+Maximum score: 0.6800344603929257
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0625
+F1: 0.1111
+
+Linear Regression Clip 0.005 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: -0.2597451444358573
+Maximum score: 0.8466144984848147
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.1333
+F1: 0.2000
+
+Linear Regression Clip 0.005 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -0.139938611700031
+Maximum score: 0.6314185250938263
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Linear Regression Clip 0.005 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.16579219547074603
+Maximum score: 0.6656306748368803
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Linear Regression Clip 0.005 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.3628793985529376
+Maximum score: 0.813238282988097
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Linear Regression Clip 0.005 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.28409482843001466
+Maximum score: 0.7528552435267925
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Linear Regression Clip 0.005 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.11016231647834435
+Maximum score: 0.6536772776050986
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Linear Regression Clip 0.005 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: -0.3704161557374896
+Maximum score: 0.6031802869439452
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.1250
+F1: 0.2000
+
+============================================================
+Linear Regression Clip 0.01
+============================================================
+
+Linear Regression Clip 0.01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: -0.16720960563164777
+Maximum score: 0.66446912159012
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9644
+Recall: 0.0625
+F1: 0.1053
+
+Linear Regression Clip 0.01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: -0.10382086059802864
+Maximum score: 0.6355037837839638
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.2500
+F1: 0.3333
+
+Linear Regression Clip 0.01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: -0.14018112554880827
+Maximum score: 0.6153845538028415
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Linear Regression Clip 0.01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: -0.10871893382298439
+Maximum score: 0.9830536116453498
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9602
+Recall: 0.2000
+F1: 0.2400
+
+Linear Regression Clip 0.01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.14579344426129787
+Maximum score: 0.6218784134304624
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Linear Regression Clip 0.01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.10528540061968229
+Maximum score: 0.6469769904420557
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Linear Regression Clip 0.01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -0.2888007807492031
+Maximum score: 0.7371775130947755
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Linear Regression Clip 0.01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.3052379218865947
+Maximum score: 0.5455172905573551
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Linear Regression Clip 0.01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -0.07443845264024067
+Maximum score: 0.7010063091112223
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -0.24200342936561553
+Maximum score: 0.5697611003808762
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+============================================================
+Linear Regression Clip 0.05
+============================================================
+
+Linear Regression Clip 0.05 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 0
+Minimum score: -0.10730978464320698
+Maximum score: 0.45114180535916737
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -0.11574631871929372
+Maximum score: 0.5734891118185734
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Linear Regression Clip 0.05 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 0
+Minimum score: -0.09637354936257073
+Maximum score: 0.3932909313388235
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.10897004639279648
+Maximum score: 0.6411271604004019
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Linear Regression Clip 0.05 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -0.13145766425620134
+Maximum score: 0.4878727713524136
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -0.1184132222814783
+Maximum score: 0.6699587076648126
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Linear Regression Clip 0.05 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -0.13518784905911324
+Maximum score: 0.4793164984910793
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -0.19477088813244162
+Maximum score: 0.4566555293738269
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: -0.2222623719015057
+Maximum score: 0.4673916473899998
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Clip 0.05 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -0.13631013891039456
+Maximum score: 0.5131175046719856
+Model rank: 91
+Number of input features: 94
+Number of fitted features: 94
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+Linear Regression Experiment Summary:
+                                                 0                             1                            2                            3                            4                            5                            6                         7                  8
+Model                   Linear Regression Baseline  Linear Regression Clip 0.005  Linear Regression Clip 0.01  Linear Regression Clip 0.05  Linear Regression Corr 0.90  Linear Regression Corr 0.95  Linear Regression Corr 0.99  Linear Regression Scaled  Majority Baseline
+Accuracy_mean                             0.967526                      0.967527                     0.967107                     0.967735                     0.967317                     0.967107                     0.967108                  0.966271           0.967736
+Accuracy_std                              0.001083                      0.002817                       0.0037                     0.001457                     0.002823                     0.003128                      0.00441                  0.005341           0.001056
+Precision_mean                                 0.0                      0.523333                     0.446667                          0.2                     0.291667                     0.291667                        0.325                  0.308333                0.0
+Precision_std                                  0.0                      0.193761                     0.316306                     0.349603                     0.428985                     0.428985                     0.409098                  0.404546                0.0
+Recall_mean                                    0.0                      0.104167                     0.110417                     0.019583                     0.039167                     0.039167                       0.0525                    0.0525                0.0
+Recall_std                                     0.0                      0.034247                     0.080202                     0.031553                     0.054723                     0.054723                      0.06782                   0.06782                0.0
+F1_mean                                        0.0                      0.170084                     0.167997                     0.035294                     0.067608                     0.067608                     0.089611                  0.088958                0.0
+F1_std                                         0.0                      0.051334                     0.109725                     0.056829                     0.094681                     0.094681                     0.114966                  0.114807                0.0
+ROC-AUC_mean                              0.635804                      0.922585                     0.919266                     0.921989                      0.91499                     0.910227                     0.915302                  0.917745                0.5
+ROC-AUC_std                               0.046866                      0.026664                     0.031667                     0.022918                     0.031261                     0.048891                      0.03602                  0.034258                0.0
+Average Precision_mean                    0.105601                      0.402216                     0.409506                      0.39955                     0.347598                     0.366576                     0.368844                  0.373207           0.032264
+Average Precision_std                      0.05769                      0.057118                     0.064602                     0.081967                     0.090986                     0.115098                      0.09498                  0.083418           0.001056
+Rank_mean                                     21.7                          91.0                         91.0                         91.0                         71.8                         72.9                         80.9                      89.0                NaN
+Rank_std                                  0.483046                           0.0                          0.0                          0.0                     0.788811                     0.737865                     0.567646                  0.471405                NaN
+Fitted Features_mean                          94.0                          94.0                         94.0                         94.0                         72.8                         73.9                         82.7                      94.0                NaN
+Fitted Features_std                            0.0                           0.0                          0.0                          0.0                     0.788811                     0.737865                     0.674949                       0.0                NaN
+Minimum_Score                             -0.08273                     -0.370416                    -0.305238                    -0.222262            -133543471.290217            -189945399.974479           -1911124319.298537        -2004638977.860111                NaN
+Maximum_Score                              1.20445                      0.846614                     0.983054                     0.669959                    15.583457                    23.071753                    17.757814                 18.270648                NaN
+Minimum_Rank                                  21.0                          91.0                         91.0                         91.0                         71.0                         72.0                         80.0                      88.0                NaN
+Maximum_Rank                                  22.0                          91.0                         91.0                         91.0                         73.0                         74.0                         82.0                      90.0                NaN
+Minimum_Features                              94.0                          94.0                         94.0                         94.0                         72.0                         73.0                         81.0                      94.0                NaN
+Maximum_Features                              94.0                          94.0                         94.0                         94.0                         74.0                         75.0                         83.0                      94.0                NaN
+TN                                            4618                          4602                         4599                         4616                         4611                         4610                         4608                      4604               4619
+FP                                               1                            17                           20                            3                            8                            9                           11                        15                  0
+FN                                             154                           138                          137                          151                          148                          148                          146                       146                154
+TP                                               0                            16                           17                            3                            6                            6                            8                         8                  0
+
+All Linear Regression experiments completed.

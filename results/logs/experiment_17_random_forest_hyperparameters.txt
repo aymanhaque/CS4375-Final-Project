@@ -1,0 +1,726 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Reusing: Random Forest Baseline
+
+Running: Random Forest Trees 300
+
+Random Forest Trees 300 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6133333333333333
+Accuracy: 0.9728
+Recall: 0.1875
+F1: 0.3158
+
+Random Forest Trees 300 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 0.0
+Maximum score: 0.63
+Accuracy: 0.9728
+Recall: 0.3125
+F1: 0.4348
+
+Random Forest Trees 300 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: 0.0
+Maximum score: 0.56
+Accuracy: 0.9665
+Recall: 0.0625
+F1: 0.1111
+
+Random Forest Trees 300 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 0.0
+Maximum score: 0.7533333333333333
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+
+Random Forest Trees 300 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.63
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Trees 300 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.69
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Trees 300 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.75
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+
+Random Forest Trees 300 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6766666666666666
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Random Forest Trees 300 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 0.0
+Maximum score: 0.6333333333333333
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Random Forest Trees 300 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.6333333333333333
+Accuracy: 0.9665
+Recall: 0.1250
+F1: 0.2000
+
+Running: Random Forest Depth 5
+
+Random Forest Depth 5 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 0.0036740446810152516
+Maximum score: 0.5734890845705524
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Random Forest Depth 5 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0026572204433211516
+Maximum score: 0.6115325386895103
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Random Forest Depth 5 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 0.002642853690788684
+Maximum score: 0.5384849579269505
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Random Forest Depth 5 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0031686714075084194
+Maximum score: 0.7215418908987065
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Depth 5 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0030020993987968352
+Maximum score: 0.5675464617899914
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Depth 5 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.002887168753195906
+Maximum score: 0.5675113330184253
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Depth 5 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0024014643156121717
+Maximum score: 0.6844437316438696
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Depth 5 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0032564028162636845
+Maximum score: 0.6920036457950443
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Random Forest Depth 5 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: 0.0034468754940018336
+Maximum score: 0.6019704863755672
+Accuracy: 0.9706
+Recall: 0.0667
+F1: 0.1250
+
+Random Forest Depth 5 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.003361486003949107
+Maximum score: 0.6653736756770818
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Running: Random Forest Depth 10
+
+Random Forest Depth 10 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 0.0001369944659681822
+Maximum score: 0.6195744680851064
+Accuracy: 0.9770
+Recall: 0.3125
+F1: 0.4762
+
+Random Forest Depth 10 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 0.0001619134772455614
+Maximum score: 0.6455606758832565
+Accuracy: 0.9749
+Recall: 0.3750
+F1: 0.5000
+
+Random Forest Depth 10 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: 0.00014028596710251542
+Maximum score: 0.6128848875941261
+Accuracy: 0.9665
+Recall: 0.0625
+F1: 0.1111
+
+Random Forest Depth 10 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 8.844836904750935e-05
+Maximum score: 0.7763449180747568
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+
+Random Forest Depth 10 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.00017057464631001023
+Maximum score: 0.6525
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Depth 10 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.00012187982095265619
+Maximum score: 0.6066415830546266
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Depth 10 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 6.136264103085999e-05
+Maximum score: 0.7101666666666666
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+
+Random Forest Depth 10 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.00018112405857409835
+Maximum score: 0.6229022556390977
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Random Forest Depth 10 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 0.000149589886833088
+Maximum score: 0.66
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Random Forest Depth 10 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 0.0001645286541892892
+Maximum score: 0.6795161290322581
+Accuracy: 0.9644
+Recall: 0.1250
+F1: 0.1905
+
+Running: Random Forest Leaf 5
+
+Random Forest Leaf 5 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.58822268009768
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Random Forest Leaf 5 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6506942477457186
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Random Forest Leaf 5 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 0.0
+Maximum score: 0.5267932484182484
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Random Forest Leaf 5 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.7426015096015096
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Leaf 5 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.6207222336487043
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Leaf 5 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.6117859590959436
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+
+Random Forest Leaf 5 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6626631007881008
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Leaf 5 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.6842315062818158
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Leaf 5 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: 0.0
+Maximum score: 0.5758155594405596
+Accuracy: 0.9706
+Recall: 0.0667
+F1: 0.1250
+
+Random Forest Leaf 5 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.688323057059899
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Running: Random Forest Leaf 10
+
+Random Forest Leaf 10 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 0.0
+Maximum score: 0.5324398560856225
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Random Forest Leaf 10 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6227120718315687
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Random Forest Leaf 10 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 0.0
+Maximum score: 0.5176111507073538
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+Random Forest Leaf 10 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 0.0
+Maximum score: 0.6770949616230456
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Leaf 10 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 0.0
+Maximum score: 0.5712712583111189
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Random Forest Leaf 10 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.5623672427216808
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Leaf 10 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 0.0
+Maximum score: 0.5858817169859997
+Accuracy: 0.9727
+Recall: 0.1333
+F1: 0.2353
+
+Random Forest Leaf 10 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.6097535432516541
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Leaf 10 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 0
+Minimum score: 0.0
+Maximum score: 0.49494623202448496
+Accuracy: 0.9686
+Recall: 0.0000
+F1: 0.0000
+
+Random Forest Leaf 10 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 0.0
+Maximum score: 0.598155114102795
+Accuracy: 0.9644
+Recall: 0.0625
+F1: 0.1053
+
+Running: Random Forest Depth 10 Leaf 5
+
+Random Forest Depth 10 Leaf 5 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 6.25041935590575e-05
+Maximum score: 0.6090861222111222
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+
+Random Forest Depth 10 Leaf 5 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: 3.573091338610276e-05
+Maximum score: 0.6652792942351765
+Accuracy: 0.9707
+Recall: 0.1875
+F1: 0.3000
+
+Random Forest Depth 10 Leaf 5 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: 2.9160926972108423e-05
+Maximum score: 0.5331265817515817
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Random Forest Depth 10 Leaf 5 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 2.590132692706358e-05
+Maximum score: 0.7241223966092387
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Random Forest Depth 10 Leaf 5 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 9.523052590893102e-05
+Maximum score: 0.563355395506004
+Accuracy: 0.9665
+Recall: 0.1333
+F1: 0.2000
+
+Random Forest Depth 10 Leaf 5 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 9.88162385495598e-05
+Maximum score: 0.6065812996239494
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+
+Random Forest Depth 10 Leaf 5 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 4.384715132641591e-05
+Maximum score: 0.6631035769785768
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+Random Forest Depth 10 Leaf 5 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 0.00011507341908557908
+Maximum score: 0.6928578799081896
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+
+Random Forest Depth 10 Leaf 5 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: 2.9878393632928513e-05
+Maximum score: 0.5860814324564325
+Accuracy: 0.9706
+Recall: 0.0667
+F1: 0.1250
+
+Random Forest Depth 10 Leaf 5 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: 5.685716537052066e-05
+Maximum score: 0.6749155201523622
+Accuracy: 0.9665
+Recall: 0.1250
+F1: 0.2000
+
+RANDOM FOREST HYPERPARAMETER COMPARISON
+                        Model  Trees Max Depth  Min Samples Leaf  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+       Random Forest Depth 10    100        10                 1       0.969828           0.585       0.1675 0.253928       0.93031                0.449154  26  16 128 4603
+       Random Forest Baseline    100      None                 1       0.969829        0.669762     0.155417 0.243282      0.926976                0.452628  24  14 130 4605
+      Random Forest Trees 300    300      None                 1        0.96962        0.606429      0.14875 0.233898      0.933721                0.452909  23  14 131 4605
+         Random Forest Leaf 5    100      None                 5       0.969412        0.691667      0.12375 0.204382      0.935159                0.456873  19  11 135 4608
+Random Forest Depth 10 Leaf 5    100        10                 5       0.969202        0.673333     0.123333 0.201936      0.932126                0.457174  19  12 135 4607
+        Random Forest Depth 5    100         5                 1       0.969202        0.716667     0.104167 0.176965       0.93222                0.427887  16   9 138 4610
+        Random Forest Leaf 10    100      None                10       0.968993        0.583333    0.0916667   0.1559      0.933973                0.437911  14   8 140 4611
+
+BEST OVERALL CONFIGURATION
+Model                     Random Forest Depth 10
+Trees                                        100
+Max Depth                                     10
+Min Samples Leaf                               1
+Accuracy_mean                           0.969828
+Accuracy_std                            0.003864
+Precision_mean                             0.585
+Precision_std                           0.190265
+Recall_mean                               0.1675
+Recall_std                              0.106299
+F1_mean                                 0.253928
+F1_std                                  0.141609
+ROC-AUC_mean                             0.93031
+ROC-AUC_std                             0.027018
+Average Precision_mean                  0.449154
+Average Precision_std                   0.084857
+TN                                          4603
+FP                                            16
+FN                                           128
+TP                                            26
+
+Configurations evaluated: 7
+Total fold results: 70
+
+Experiment completed successfully.

@@ -224,6 +224,12 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Project-specific exclusions
+src/old/
+
+# macOS system files
+.DS_Store
+
 reference/
 
 old/
