@@ -11,6 +11,9 @@ from models.linear_regression import (
     create_linear_regression,
     classify_scores
 )
+from models.mlp import train_mlp_classifier
+from models.svm import train_svm_classifier
+from models.xgb import train_xgb_classifier
 
 from src.metrics import evaluate_model
 
@@ -65,7 +68,9 @@ def run_cross_validation(
     y,
     model_name,
     threshold=0.5,
-    regression=False
+    regression=False,
+    *,
+    trainer=None
 ):
 
     cv = StratifiedKFold(
@@ -88,11 +93,12 @@ def run_cross_validation(
         y_tr = y.iloc[train_idx]
         y_val = y.iloc[val_idx]
 
-        # Create a fresh model for each fold
-        fold_model = clone(model)
-
-        # Train model
-        fold_model.fit(X_tr, y_tr)
+        # Each fold starts with a fresh estimator fitted on its training rows.
+        if trainer is None:
+            fold_model = clone(model)
+            fold_model.fit(X_tr, y_tr)
+        else:
+            fold_model = trainer(X_tr, y_tr)
 
         # Generate predictions
         if regression:
@@ -300,6 +306,22 @@ if __name__ == "__main__":
     )
 
 
+    classifier_results = []
+    for model_name, trainer in [
+        ("MLP", train_mlp_classifier),
+        ("Linear SVM", train_svm_classifier),
+        ("XGBoost", train_xgb_classifier),
+    ]:
+        results, _ = run_cross_validation(
+            model=None,
+            X=X_train,
+            y=y_train,
+            model_name=model_name,
+            trainer=trainer,
+        )
+        classifier_results.append(results)
+
+
     # --------------------------------------------------
     # Combine experimental results
     # --------------------------------------------------
@@ -308,7 +330,8 @@ if __name__ == "__main__":
         [
             dummy_results,
             linear_results,
-            scaled_results
+            scaled_results,
+            *classifier_results
         ],
         ignore_index=True
     )
