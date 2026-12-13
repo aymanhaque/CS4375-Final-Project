@@ -1,0 +1,29 @@
+Feature 1,Feature 2,Correlation,Absolute Correlation
+Current Liabilities/Equity,Current Liability to Equity,1.0,1.0
+Current Liabilities/Liability,Current Liability to Liability,1.0,1.0
+Debt ratio %,Net worth/Assets,-0.9999999999999988,0.9999999999999988
+Operating Gross Margin,Gross Profit to Sales,0.9999999926328429,0.9999999926328429
+Pre-tax net Interest Rate,After-tax net Interest Rate,0.9998817470138778,0.9998817470138778
+Net Value Per Share (A),Net Value Per Share (C),0.9998446513391385,0.9998446513391385
+After-tax net Interest Rate,Continuous interest rate (after tax),0.9997551595725952,0.9997551595725952
+Net Value Per Share (B),Net Value Per Share (A),0.9997438799866234,0.9997438799866234
+Pre-tax net Interest Rate,Continuous interest rate (after tax),0.9996000426340685,0.9996000426340685
+Net Value Per Share (B),Net Value Per Share (C),0.9995884539683124,0.9995884539683124
+Operating Gross Margin,Realized Sales Gross Margin,0.9994697839212584,0.9994697839212584
+Realized Sales Gross Margin,Gross Profit to Sales,0.9994697243779123,0.9994697243779123
+Operating Profit Per Share (Yuan ¥),Operating profit/Paid-in capital,0.9992154645859147,0.9992154645859147
+After-tax Net Profit Growth Rate,Regular Net Profit Growth Rate,0.9963643680703733,0.9963643680703733
+ROA(C) before interest and depreciation before interest,ROA(B) before interest and depreciation after tax,0.9868645992601532,0.9868645992601532
+Per Share Net profit before tax (Yuan ¥),Net profit before tax/Paid-in capital,0.9852392390363955,0.9852392390363955
+Non-industry income and expenditure/revenue,Cash Flow to Sales,0.9808599590533239,0.9808599590533239
+Persistent EPS in the Last Four Seasons,Net profit before tax/Paid-in capital,0.9806490309461426,0.9806490309461426
+Operating Profit Rate,Working capitcal Turnover Rate,-0.9734620858859898,0.9734620858859898
+Persistent EPS in the Last Four Seasons,Per Share Net profit before tax (Yuan ¥),0.9718037152442209,0.9718037152442209
+Working capitcal Turnover Rate,Cash Flow to Sales,0.9609045292979411,0.9609045292979411
+ROA(A) before interest and % after tax,Net Income to Total Assets,0.9600037027994375,0.9600037027994375
+ROA(A) before interest and % after tax,ROA(B) before interest and depreciation after tax,0.9585654889610553,0.9585654889610553
+Operating Profit Rate,Pre-tax net Interest Rate,0.9576503216546901,0.9576503216546901
+Operating Profit Growth Rate,Total Asset Return Growth Rate Ratio,0.9569705832224706,0.9569705832224706
+Operating Profit Rate,After-tax net Interest Rate,0.9549211416646861,0.9549211416646861
+Borrowing dependency,Liability to Equity,0.951488706638869,0.951488706638869
+Operating Profit Rate,Continuous interest rate (after tax),0.950682869500568,0.950682869500568

@@ -1,0 +1,9 @@
+Dataset Characteristic,Value
+Total observations,6819
+Original input features,95
+Constant features removed,1
+Remaining input features,94
+Missing values,0
+Infinite values,0
+Duplicate rows,0
+Target classes,2
