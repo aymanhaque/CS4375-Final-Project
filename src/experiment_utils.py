@@ -109,7 +109,7 @@ def evaluate_thresholds(
         scores = data["Score"].to_numpy()
 
         default_threshold = (
-            0 if score_type == "Log Odds" else 0.5
+            0 if score_type in {"Log Odds", "Decision Score"} else 0.5
         )
 
         ranking = evaluate_model(
@@ -120,7 +120,10 @@ def evaluate_thresholds(
 
         for threshold in thresholds:
 
-            predicted = (scores >= threshold).astype(int)
+            if score_type == "Decision Score":
+                predicted = (scores > threshold).astype(int)
+            else:
+                predicted = (scores >= threshold).astype(int)
 
             tp = int(((actual == 1) & (predicted == 1)).sum())
             fp = int(((actual == 0) & (predicted == 1)).sum())
@@ -193,7 +196,7 @@ def save_comparison(summary, filename, title, columns=None):
 
 
 def get_results(name, model, X, y, reuse=True,
-                regression=False):
+                regression=False, *, trainer=None, cache_context=None):
 
     from src.run_experiments import run_cross_validation
 
@@ -206,6 +209,8 @@ def get_results(name, model, X, y, reuse=True,
 
     settings_path = SETTINGS_DIR / f"{filename}.json"
     current_settings = model_settings(model)
+    if cache_context is not None:
+        current_settings = {"estimator": current_settings, **cache_context}
 
     saved_settings = None
     if settings_path.exists():
@@ -230,7 +235,8 @@ def get_results(name, model, X, y, reuse=True,
             X=X,
             y=y,
             model_name=name,
-            regression=regression
+            regression=regression,
+            trainer=trainer,
         )
 
         SETTINGS_DIR.mkdir(parents=True, exist_ok=True)

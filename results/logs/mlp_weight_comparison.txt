@@ -1,0 +1,130 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Running: MLP Balanced
+
+MLP Balanced - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 34
+Minimum score: 0.0
+Maximum score: 0.9980615036417324
+Accuracy: 0.9372
+Recall: 0.6250
+F1: 0.4000
+
+MLP Balanced - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 22
+Minimum score: 0.0
+Maximum score: 0.9999847950120674
+Accuracy: 0.9498
+Recall: 0.4375
+F1: 0.3684
+
+MLP Balanced - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 22
+Minimum score: 6.928833686973277e-29
+Maximum score: 0.9998782488443816
+Accuracy: 0.9540
+Recall: 0.5000
+F1: 0.4211
+
+MLP Balanced - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 33
+Minimum score: 0.0
+Maximum score: 0.9999999999983664
+Accuracy: 0.9413
+Recall: 0.6667
+F1: 0.4167
+
+MLP Balanced - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 22
+Minimum score: 3.7792890994948856e-33
+Maximum score: 0.9994419266649541
+Accuracy: 0.9560
+Recall: 0.5333
+F1: 0.4324
+
+MLP Balanced - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 22
+Minimum score: 0.0
+Maximum score: 0.9996695600823001
+Accuracy: 0.9560
+Recall: 0.5333
+F1: 0.4324
+
+MLP Balanced - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 35
+Minimum score: 6.9746731862827715e-43
+Maximum score: 0.9982911550328806
+Accuracy: 0.9203
+Recall: 0.4000
+F1: 0.2400
+
+MLP Balanced - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 25
+Minimum score: 1.665944250767176e-26
+Maximum score: 0.9983860679165552
+Accuracy: 0.9539
+Recall: 0.6000
+F1: 0.4500
+
+MLP Balanced - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 24
+Minimum score: 4.660837162349264e-48
+Maximum score: 0.9903955206033971
+Accuracy: 0.9434
+Recall: 0.4000
+F1: 0.3077
+
+MLP Balanced - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 29
+Minimum score: 4.524174072979277e-61
+Maximum score: 0.999370561558771
+Accuracy: 0.9350
+Recall: 0.4375
+F1: 0.3111
+       Model  Accuracy_mean  Accuracy_std  Precision_mean  Precision_std  Recall_mean  Recall_std  F1_mean   F1_std  ROC-AUC_mean  ROC-AUC_std  Average Precision_mean  Average Precision_std   TN  FP  FN  TP
+         MLP       0.968361      0.004592        0.501270       0.246614     0.218333    0.139957 0.290255 0.164268      0.882031     0.045240                0.389531               0.102106 4588  31 120  34
+MLP Balanced       0.944687      0.011580        0.302905       0.065410     0.513333    0.095254 0.377981 0.069519      0.847398     0.057252                0.359317               0.074251 4430 189  75  79

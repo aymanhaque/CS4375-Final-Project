@@ -4,11 +4,12 @@ import pandas as pd
 from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import StandardScaler
+from sklearn.utils.class_weight import compute_sample_weight
 
 
-def train_mlp_classifier(X_train: pd.DataFrame, y_train: pd.Series) -> Pipeline:
-    """Fit a one-hidden-layer MLP with standard feature scaling."""
-    model = make_pipeline(
+def create_mlp():
+    """Create the existing one-hidden-layer MLP pipeline."""
+    return make_pipeline(
         StandardScaler(),
         MLPClassifier(
             hidden_layer_sizes=(16,),
@@ -20,6 +21,16 @@ def train_mlp_classifier(X_train: pd.DataFrame, y_train: pd.Series) -> Pipeline:
             random_state=42,
         ),
     )
+
+
+def train_mlp_classifier(
+    X_train: pd.DataFrame, y_train: pd.Series, *, balanced: bool = False
+) -> Pipeline:
+    """Fit the MLP, with optional weights computed from training labels."""
+    model = create_mlp()
+    if balanced:
+        weights = compute_sample_weight("balanced", y_train)
+        return model.fit(X_train, y_train, mlpclassifier__sample_weight=weights)
     return model.fit(X_train, y_train)
 
 
