@@ -1,0 +1,62 @@
+{
+  "cv": {
+    "n_splits": 10,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "estimator": {
+    "memory": null,
+    "mlpclassifier": "MLPClassifier(alpha=0.1, hidden_layer_sizes=(8,), max_iter=500, random_state=42,\n              tol=0.0005)",
+    "mlpclassifier__activation": "relu",
+    "mlpclassifier__alpha": 0.1,
+    "mlpclassifier__batch_size": "auto",
+    "mlpclassifier__beta_1": 0.9,
+    "mlpclassifier__beta_2": 0.999,
+    "mlpclassifier__early_stopping": false,
+    "mlpclassifier__epsilon": 1e-08,
+    "mlpclassifier__hidden_layer_sizes": [
+      8
+    ],
+    "mlpclassifier__learning_rate": "constant",
+    "mlpclassifier__learning_rate_init": 0.001,
+    "mlpclassifier__max_fun": 15000,
+    "mlpclassifier__max_iter": 500,
+    "mlpclassifier__momentum": 0.9,
+    "mlpclassifier__n_iter_no_change": 10,
+    "mlpclassifier__nesterovs_momentum": true,
+    "mlpclassifier__power_t": 0.5,
+    "mlpclassifier__random_state": 42,
+    "mlpclassifier__shuffle": true,
+    "mlpclassifier__solver": "adam",
+    "mlpclassifier__tol": 0.0005,
+    "mlpclassifier__validation_fraction": 0.1,
+    "mlpclassifier__verbose": false,
+    "mlpclassifier__warm_start": false,
+    "standardscaler": "StandardScaler()",
+    "standardscaler__copy": true,
+    "standardscaler__with_mean": true,
+    "standardscaler__with_std": true,
+    "steps": [
+      [
+        "standardscaler",
+        "StandardScaler()"
+      ],
+      [
+        "mlpclassifier",
+        "MLPClassifier(alpha=0.1, hidden_layer_sizes=(8,), max_iter=500, random_state=42,\n              tol=0.0005)"
+      ]
+    ],
+    "transform_input": [
+      "X_val"
+    ],
+    "verbose": false
+  },
+  "estimator_class": "MLPClassifier",
+  "score_type": "Probability",
+  "settings": {
+    "hidden_layer_sizes": [
+      8
+    ]
+  },
+  "train_csv_sha256": "521ef237cc91cef48f5d962aae4eb0001b486522336068ac3ffe951eda39b093"
+}

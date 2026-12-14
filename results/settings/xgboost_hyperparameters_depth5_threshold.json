@@ -1,0 +1,16 @@
+{
+  "source": "XGBoost hyperparameters depth5",
+  "score_type": "Probability",
+  "thresholds": [
+    0.25,
+    0.35,
+    0.5,
+    0.65
+  ],
+  "train_csv_sha256": "521ef237cc91cef48f5d962aae4eb0001b486522336068ac3ffe951eda39b093",
+  "cv": {
+    "n_splits": 10,
+    "shuffle": true,
+    "random_state": 42
+  }
+}

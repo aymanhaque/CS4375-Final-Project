@@ -1,0 +1,11 @@
+{
+  "balanced": {
+    "class_weight": "balanced"
+  },
+  "positive_10": {
+    "class_weight": {
+      "0": 1,
+      "1": 10
+    }
+  }
+}

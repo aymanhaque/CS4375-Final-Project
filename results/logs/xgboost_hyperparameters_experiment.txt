@@ -1,0 +1,139 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Reusing: XGBoost hyperparameters depth2
+
+Reusing: XGBoost hyperparameters depth5
+
+Reusing: XGBoost hyperparameters trees150
+
+Reusing: XGBoost hyperparameters trees500
+
+Reusing: XGBoost hyperparameters rate_0_025
+
+Reusing: XGBoost hyperparameters rate_0_1
+
+Running: XGBoost hyperparameters depth5_rate_0_025
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 23
+Minimum score: 0.0004911672
+Maximum score: 0.9559517
+Accuracy: 0.9603
+Recall: 0.6250
+F1: 0.5128
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 27
+Minimum score: 0.0004418746
+Maximum score: 0.96859354
+Accuracy: 0.9561
+Recall: 0.6875
+F1: 0.5116
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 22
+Minimum score: 0.00040884817
+Maximum score: 0.96148866
+Accuracy: 0.9540
+Recall: 0.5000
+F1: 0.4211
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 21
+Minimum score: 0.00043733878
+Maximum score: 0.98720455
+Accuracy: 0.9581
+Recall: 0.5333
+F1: 0.4444
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 18
+Minimum score: 0.0004485195
+Maximum score: 0.9315233
+Accuracy: 0.9644
+Recall: 0.5333
+F1: 0.4848
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 24
+Minimum score: 0.0004563953
+Maximum score: 0.9651195
+Accuracy: 0.9560
+Recall: 0.6000
+F1: 0.4615
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 22
+Minimum score: 0.00039948762
+Maximum score: 0.9809012
+Accuracy: 0.9518
+Recall: 0.4667
+F1: 0.3784
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 18
+Minimum score: 0.00044376552
+Maximum score: 0.97304124
+Accuracy: 0.9644
+Recall: 0.5333
+F1: 0.4848
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 21
+Minimum score: 0.00043305874
+Maximum score: 0.952592
+Accuracy: 0.9623
+Recall: 0.6000
+F1: 0.5000
+
+XGBoost hyperparameters depth5_rate_0_025 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 23
+Minimum score: 0.00035662536
+Maximum score: 0.9699383
+Accuracy: 0.9560
+Recall: 0.5625
+F1: 0.4615

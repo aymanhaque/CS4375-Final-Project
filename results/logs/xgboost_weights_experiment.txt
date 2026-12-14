@@ -1,0 +1,239 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Running: XGBoost weights unweighted
+
+XGBoost weights unweighted - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 4.8185513e-05
+Maximum score: 0.857516
+Accuracy: 0.9665
+Recall: 0.1875
+F1: 0.2727
+
+XGBoost weights unweighted - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 2.8503964e-05
+Maximum score: 0.89545596
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+
+XGBoost weights unweighted - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 3.421024e-05
+Maximum score: 0.90930265
+Accuracy: 0.9707
+Recall: 0.2500
+F1: 0.3636
+
+XGBoost weights unweighted - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 2.9412819e-05
+Maximum score: 0.9482479
+Accuracy: 0.9686
+Recall: 0.2667
+F1: 0.3478
+
+XGBoost weights unweighted - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 3.4142024e-05
+Maximum score: 0.76875615
+Accuracy: 0.9644
+Recall: 0.2000
+F1: 0.2609
+
+XGBoost weights unweighted - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 3.8147136e-05
+Maximum score: 0.9092039
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+
+XGBoost weights unweighted - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 2.340636e-05
+Maximum score: 0.81260014
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+
+XGBoost weights unweighted - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 4.1023046e-05
+Maximum score: 0.8764229
+Accuracy: 0.9727
+Recall: 0.2667
+F1: 0.3810
+
+XGBoost weights unweighted - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 2.778809e-05
+Maximum score: 0.7676963
+Accuracy: 0.9727
+Recall: 0.2667
+F1: 0.3810
+
+XGBoost weights unweighted - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 2.9019691e-05
+Maximum score: 0.8619504
+Accuracy: 0.9686
+Recall: 0.3125
+F1: 0.4000
+
+Running: XGBoost weights positive_10
+
+XGBoost weights positive_10 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 20
+Minimum score: 5.2996937e-05
+Maximum score: 0.9189795
+Accuracy: 0.9623
+Recall: 0.5625
+F1: 0.5000
+
+XGBoost weights positive_10 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 23
+Minimum score: 5.8028374e-05
+Maximum score: 0.95331246
+Accuracy: 0.9603
+Recall: 0.6250
+F1: 0.5128
+
+XGBoost weights positive_10 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 21
+Minimum score: 8.9347464e-05
+Maximum score: 0.95578843
+Accuracy: 0.9519
+Recall: 0.4375
+F1: 0.3784
+
+XGBoost weights positive_10 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 20
+Minimum score: 7.943609e-05
+Maximum score: 0.9839908
+Accuracy: 0.9602
+Recall: 0.5333
+F1: 0.4571
+
+XGBoost weights positive_10 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 16
+Minimum score: 7.857099e-05
+Maximum score: 0.89204705
+Accuracy: 0.9686
+Recall: 0.5333
+F1: 0.5161
+
+XGBoost weights positive_10 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 18
+Minimum score: 5.461323e-05
+Maximum score: 0.95365846
+Accuracy: 0.9602
+Recall: 0.4667
+F1: 0.4242
+
+XGBoost weights positive_10 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 19
+Minimum score: 5.347037e-05
+Maximum score: 0.95429313
+Accuracy: 0.9623
+Recall: 0.5333
+F1: 0.4706
+
+XGBoost weights positive_10 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 7.7423065e-05
+Maximum score: 0.966776
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+
+XGBoost weights positive_10 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 15
+Minimum score: 6.9440735e-05
+Maximum score: 0.9127395
+Accuracy: 0.9665
+Recall: 0.4667
+F1: 0.4667
+
+XGBoost weights positive_10 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 19
+Minimum score: 4.6722715e-05
+Maximum score: 0.9540673
+Accuracy: 0.9602
+Recall: 0.5000
+F1: 0.4571
