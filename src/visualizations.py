@@ -707,14 +707,24 @@ def plot_baseline_confusion_matrices():
 
 
 
-def comparison_summary(held_out):
-    filename = "combined_final_test_comparison.csv" if held_out else "cv_experiment_comparison.csv"
+def comparison_summary(held_out, selected_cv=False):
+    if selected_cv:
+        filename = "combined_selected_cv_comparison.csv"
+    else:
+        filename = "combined_final_test_comparison.csv" if held_out else "cv_experiment_comparison.csv"
     return pd.read_csv(TABLES_DIR / filename).set_index("Model")
 
 
-def plot_all_model_performance(held_out=False):
-    summary = comparison_summary(held_out)
+def plot_all_model_performance(held_out=False, *, selected_cv=False):
+    method = "Held-Out Test Set" if held_out else "Stratified 10-Fold Cross-Validation"
+    filename = "held_out_model_performance.png" if held_out else "all_model_performance.png"
+    if selected_cv:
+        method += ", Selected Configurations"
+        filename = "selected_cv_model_performance.png"
+    plot_metric_comparison(comparison_summary(held_out, selected_cv), method, filename, show_sd=not held_out)
 
+
+def plot_metric_comparison(summary, method, filename, *, show_sd):
     metrics = [
         "Accuracy",
         "Precision",
@@ -731,8 +741,8 @@ def plot_all_model_performance(held_out=False):
 
     for ax, metric in zip(axes.flat, metrics):
 
-        means = summary[metric if held_out else f"{metric}_mean"]
-        stds = None if held_out else summary[f"{metric}_std"]
+        means = summary[f"{metric}_mean" if show_sd else metric]
+        stds = summary[f"{metric}_std"] if show_sd else None
 
         ax.barh(
             summary.index,
@@ -748,15 +758,14 @@ def plot_all_model_performance(held_out=False):
         ax.grid(axis="x", alpha=0.25)
 
     fig.suptitle(
-        "Model Performance Comparison\n"
-        + ("Held-Out Test Set" if held_out else "Stratified 10-Fold Cross-Validation"),
+        "Model Performance Comparison\n" + method,
         fontsize=16
     )
 
     fig.tight_layout()
 
     fig.savefig(
-        FIGURES_DIR / ("held_out_model_performance.png" if held_out else "all_model_performance.png"),
+        FIGURES_DIR / filename,
         dpi=300,
         bbox_inches="tight"
     )
@@ -764,16 +773,29 @@ def plot_all_model_performance(held_out=False):
     plt.close(fig)
 
 
+def plot_resampling_comparisons():
+    studies = [
+        ("robustness_overall_comparison", "Stratified 10-Fold Cross-Validation, Seeds 123 and 456"),
+        ("repeated_split_summary", "Ten Stratified 70/30 Splits, Fixed Configurations\n"
+         "Later test splits can contain rows used for original configuration selection"),
+        ("nested_split_summary", "Ten Stratified 70/30 Splits, Selection Within Five Inner Folds"),
+    ]
+    for filename, method in studies:
+        summary = pd.read_csv(TABLES_DIR / f"combined_{filename}.csv").set_index("Model")
+        plot_metric_comparison(summary, method + "\nMean ± Standard Deviation",
+                               f"combined_{filename}.png", show_sd=True)
 
-def plot_all_model_confusion_matrices(held_out=False):
+
+
+def plot_all_model_confusion_matrices(held_out=False, *, selected_cv=False):
 
     from sklearn.metrics import ConfusionMatrixDisplay
 
-    summary = comparison_summary(held_out)
+    summary = comparison_summary(held_out, selected_cv)
     rows = ceil(len(summary) / 3)
     fig, axes = plt.subplots(rows, 3, figsize=(16, 4.5 * rows), squeeze=False)
     for ax, (title, row) in zip(axes.flat, summary.iterrows()):
-        if held_out:
+        if held_out or selected_cv:
             counts = row
         else:
             filename = title.lower().replace(" ", "_")
@@ -805,12 +827,17 @@ def plot_all_model_confusion_matrices(held_out=False):
 
     for ax in list(axes.flat)[len(summary):]:
         ax.set_visible(False)
-    fig.suptitle("Held-Out Confusion Matrices" if held_out else "Out-of-Fold Confusion Matrices", fontsize=16)
+    title = "Held-Out Confusion Matrices" if held_out else "Out-of-Fold Confusion Matrices"
+    filename = "held_out_model_confusion_matrices.png" if held_out else "all_model_confusion_matrices.png"
+    if selected_cv:
+        title += ", Selected Configurations"
+        filename = "selected_cv_model_confusion_matrices.png"
+    fig.suptitle(title, fontsize=16)
 
     fig.tight_layout()
 
     fig.savefig(
-        FIGURES_DIR / ("held_out_model_confusion_matrices.png" if held_out else "all_model_confusion_matrices.png"),
+        FIGURES_DIR / filename,
         dpi=300,
         bbox_inches="tight"
     )
@@ -818,7 +845,7 @@ def plot_all_model_confusion_matrices(held_out=False):
     plt.close(fig)
 
 
-def plot_all_model_curves(held_out=False):
+def plot_all_model_curves(held_out=False, *, selected_cv=False):
 
     from sklearn.metrics import (
         roc_curve,
@@ -829,18 +856,24 @@ def plot_all_model_curves(held_out=False):
 
     predictions_dir = RESULTS_DIR / "predictions"
 
-    models = comparison_summary(held_out).index
+    summary = comparison_summary(held_out, selected_cv)
     comparison = "Held-Out" if held_out else "Out-of-Fold"
     figure_prefix = "held_out_model" if held_out else "all_model"
+    title_suffix = ", Selected Configurations" if selected_cv else ""
+    if selected_cv:
+        figure_prefix = "selected_cv_model"
+        comparison = "Pooled Out-of-Fold"
 
     fig_roc, ax_roc = plt.subplots(figsize=(10, 7))
     fig_pr, ax_pr = plt.subplots(figsize=(10, 7))
 
     expected = None
-    for label in models:
+    for label, row in summary.iterrows():
         filename = label.lower().replace(" ", "_")
         if held_out:
             filename = f"combined_{filename}_test"
+        elif selected_cv:
+            filename = row["Prediction Source"]
         predictions = pd.read_csv(
             predictions_dir / f"{filename}_predictions.csv"
         ).sort_values("Row").reset_index(drop=True)
@@ -889,7 +922,7 @@ def plot_all_model_curves(held_out=False):
 
     ax_roc.set_xlabel("False Positive Rate")
     ax_roc.set_ylabel("True Positive Rate")
-    ax_roc.set_title(f"{comparison} ROC Curve Comparison")
+    ax_roc.set_title(f"{comparison} ROC Curve Comparison{title_suffix}")
     ax_roc.legend()
     ax_roc.grid(alpha=0.25)
 
@@ -902,7 +935,7 @@ def plot_all_model_curves(held_out=False):
 
     ax_pr.set_xlabel("Recall")
     ax_pr.set_ylabel("Precision")
-    ax_pr.set_title(f"{comparison} Precision-Recall Comparison")
+    ax_pr.set_title(f"{comparison} Precision-Recall Comparison{title_suffix}")
     ax_pr.legend()
     ax_pr.grid(alpha=0.25)
 
@@ -934,13 +967,20 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--model-comparisons", action="store_true", help="Only regenerate cross-validation comparison figures")
     mode.add_argument("--held-out", action="store_true", help="Plot the completed combined held-out evaluation")
+    mode.add_argument("--selected-cv", action="store_true",
+                      help="Plot cross-validation results for the selected configurations")
+    mode.add_argument("--resampling-comparisons", action="store_true",
+                      help="Plot combined robustness, repeated split, and nested split summaries")
     args = parser.parse_args()
-    if args.model_comparisons or args.held_out:
+    if args.resampling_comparisons:
+        plot_resampling_comparisons()
+        return
+    if args.model_comparisons or args.held_out or args.selected_cv:
         if args.held_out and not (RESULTS_DIR / "settings" / "combined_final_test.json").exists():
             parser.error("Complete the approved combined held-out evaluation first.")
-        plot_all_model_performance(args.held_out)
-        plot_all_model_confusion_matrices(args.held_out)
-        plot_all_model_curves(args.held_out)
+        plot_all_model_performance(args.held_out, selected_cv=args.selected_cv)
+        plot_all_model_confusion_matrices(args.held_out, selected_cv=args.selected_cv)
+        plot_all_model_curves(args.held_out, selected_cv=args.selected_cv)
         return
     plot_class_distribution()
     plot_outlier_analysis()

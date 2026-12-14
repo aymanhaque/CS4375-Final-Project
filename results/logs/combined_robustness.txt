@@ -1,0 +1,302 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+CROSS-VALIDATION SEED: 123
+
+Evaluating: Majority Baseline
+Fold 01 | F1: 0.0000 | Recall: 0.0000
+Fold 02 | F1: 0.0000 | Recall: 0.0000
+Fold 03 | F1: 0.0000 | Recall: 0.0000
+Fold 04 | F1: 0.0000 | Recall: 0.0000
+Fold 05 | F1: 0.0000 | Recall: 0.0000
+Fold 06 | F1: 0.0000 | Recall: 0.0000
+Fold 07 | F1: 0.0000 | Recall: 0.0000
+Fold 08 | F1: 0.0000 | Recall: 0.0000
+Fold 09 | F1: 0.0000 | Recall: 0.0000
+Fold 10 | F1: 0.0000 | Recall: 0.0000
+
+Evaluating: Linear Regression
+Fold 01 | F1: 0.4737 | Recall: 0.5625
+Fold 02 | F1: 0.4000 | Recall: 0.3750
+Fold 03 | F1: 0.2941 | Recall: 0.3125
+Fold 04 | F1: 0.3889 | Recall: 0.4667
+Fold 05 | F1: 0.4138 | Recall: 0.4000
+Fold 06 | F1: 0.4706 | Recall: 0.5333
+Fold 07 | F1: 0.5366 | Recall: 0.7333
+Fold 08 | F1: 0.3429 | Recall: 0.4000
+Fold 09 | F1: 0.5556 | Recall: 0.6667
+Fold 10 | F1: 0.6500 | Recall: 0.8125
+
+Evaluating: Logistic Regression
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 01 | F1: 0.5128 | Recall: 0.6250
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 02 | F1: 0.3871 | Recall: 0.3750
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 03 | F1: 0.3750 | Recall: 0.3750
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 04 | F1: 0.4118 | Recall: 0.4667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 05 | F1: 0.4000 | Recall: 0.4000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 06 | F1: 0.4211 | Recall: 0.5333
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 07 | F1: 0.5789 | Recall: 0.7333
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 08 | F1: 0.3889 | Recall: 0.4667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 09 | F1: 0.5789 | Recall: 0.7333
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 10 | F1: 0.5128 | Recall: 0.6250
+
+Evaluating: Gaussian Naive Bayes
+Fold 01 | F1: 0.3913 | Recall: 0.5625
+Fold 02 | F1: 0.4000 | Recall: 0.5000
+Fold 03 | F1: 0.2917 | Recall: 0.4375
+Fold 04 | F1: 0.4082 | Recall: 0.6667
+Fold 05 | F1: 0.4103 | Recall: 0.5333
+Fold 06 | F1: 0.3750 | Recall: 0.6000
+Fold 07 | F1: 0.4000 | Recall: 0.6667
+Fold 08 | F1: 0.3846 | Recall: 0.6667
+Fold 09 | F1: 0.4545 | Recall: 0.6667
+Fold 10 | F1: 0.4000 | Recall: 0.6875
+
+Evaluating: Random Forest
+Fold 01 | F1: 0.5000 | Recall: 0.5625
+Fold 02 | F1: 0.5128 | Recall: 0.6250
+Fold 03 | F1: 0.4324 | Recall: 0.5000
+Fold 04 | F1: 0.5000 | Recall: 0.6000
+Fold 05 | F1: 0.3750 | Recall: 0.4000
+Fold 06 | F1: 0.4615 | Recall: 0.6000
+Fold 07 | F1: 0.4444 | Recall: 0.6667
+Fold 08 | F1: 0.4500 | Recall: 0.6000
+Fold 09 | F1: 0.4848 | Recall: 0.5333
+Fold 10 | F1: 0.5946 | Recall: 0.6875
+
+Evaluating: MLP
+Fold 01 | F1: 0.4615 | Recall: 0.5625
+Fold 02 | F1: 0.4118 | Recall: 0.4375
+Fold 03 | F1: 0.4878 | Recall: 0.6250
+Fold 04 | F1: 0.4444 | Recall: 0.4000
+Fold 05 | F1: 0.2941 | Recall: 0.3333
+Fold 06 | F1: 0.4000 | Recall: 0.5333
+Fold 07 | F1: 0.3077 | Recall: 0.4000
+Fold 08 | F1: 0.1875 | Recall: 0.2000
+Fold 09 | F1: 0.4737 | Recall: 0.6000
+Fold 10 | F1: 0.5143 | Recall: 0.5625
+
+Evaluating: Linear SVM
+Fold 01 | F1: 0.5366 | Recall: 0.6875
+Fold 02 | F1: 0.3684 | Recall: 0.4375
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 03 | F1: 0.2564 | Recall: 0.3125
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 04 | F1: 0.4118 | Recall: 0.4667
+Fold 05 | F1: 0.4118 | Recall: 0.4667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 06 | F1: 0.4000 | Recall: 0.4667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 07 | F1: 0.5714 | Recall: 0.8000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 08 | F1: 0.4375 | Recall: 0.4667
+Fold 09 | F1: 0.4103 | Recall: 0.5333
+Fold 10 | F1: 0.4390 | Recall: 0.5625
+
+Evaluating: XGBoost
+Fold 01 | F1: 0.3226 | Recall: 0.3125
+Fold 02 | F1: 0.4706 | Recall: 0.5000
+Fold 03 | F1: 0.4848 | Recall: 0.5000
+Fold 04 | F1: 0.3889 | Recall: 0.4667
+Fold 05 | F1: 0.3871 | Recall: 0.4000
+Fold 06 | F1: 0.4865 | Recall: 0.6000
+Fold 07 | F1: 0.3636 | Recall: 0.4000
+Fold 08 | F1: 0.4615 | Recall: 0.6000
+Fold 09 | F1: 0.4516 | Recall: 0.4667
+Fold 10 | F1: 0.5143 | Recall: 0.5625
+
+CROSS-VALIDATION SEED: 456
+
+Evaluating: Majority Baseline
+Fold 01 | F1: 0.0000 | Recall: 0.0000
+Fold 02 | F1: 0.0000 | Recall: 0.0000
+Fold 03 | F1: 0.0000 | Recall: 0.0000
+Fold 04 | F1: 0.0000 | Recall: 0.0000
+Fold 05 | F1: 0.0000 | Recall: 0.0000
+Fold 06 | F1: 0.0000 | Recall: 0.0000
+Fold 07 | F1: 0.0000 | Recall: 0.0000
+Fold 08 | F1: 0.0000 | Recall: 0.0000
+Fold 09 | F1: 0.0000 | Recall: 0.0000
+Fold 10 | F1: 0.0000 | Recall: 0.0000
+
+Evaluating: Linear Regression
+Fold 01 | F1: 0.5000 | Recall: 0.5625
+Fold 02 | F1: 0.4324 | Recall: 0.5000
+Fold 03 | F1: 0.4103 | Recall: 0.5000
+Fold 04 | F1: 0.4865 | Recall: 0.6000
+Fold 05 | F1: 0.5000 | Recall: 0.6000
+Fold 06 | F1: 0.4138 | Recall: 0.4000
+Fold 07 | F1: 0.4118 | Recall: 0.4667
+Fold 08 | F1: 0.5161 | Recall: 0.5333
+Fold 09 | F1: 0.5625 | Recall: 0.6000
+Fold 10 | F1: 0.3590 | Recall: 0.4375
+
+Evaluating: Logistic Regression
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 01 | F1: 0.4211 | Recall: 0.5000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 02 | F1: 0.4865 | Recall: 0.5625
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 03 | F1: 0.4390 | Recall: 0.5625
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 04 | F1: 0.4138 | Recall: 0.4000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 05 | F1: 0.5263 | Recall: 0.6667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 06 | F1: 0.5806 | Recall: 0.6000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 07 | F1: 0.5294 | Recall: 0.6000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 08 | F1: 0.5405 | Recall: 0.6667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 09 | F1: 0.5000 | Recall: 0.5333
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+Fold 10 | F1: 0.3784 | Recall: 0.4375
+
+Evaluating: Gaussian Naive Bayes
+Fold 01 | F1: 0.3462 | Recall: 0.5625
+Fold 02 | F1: 0.3636 | Recall: 0.5000
+Fold 03 | F1: 0.4000 | Recall: 0.6250
+Fold 04 | F1: 0.3902 | Recall: 0.5333
+Fold 05 | F1: 0.4615 | Recall: 0.8000
+Fold 06 | F1: 0.3077 | Recall: 0.4000
+Fold 07 | F1: 0.4091 | Recall: 0.6000
+Fold 08 | F1: 0.4000 | Recall: 0.5333
+Fold 09 | F1: 0.5000 | Recall: 0.7333
+Fold 10 | F1: 0.3396 | Recall: 0.5625
+
+Evaluating: Random Forest
+Fold 01 | F1: 0.5556 | Recall: 0.6250
+Fold 02 | F1: 0.3333 | Recall: 0.4375
+Fold 03 | F1: 0.5128 | Recall: 0.6250
+Fold 04 | F1: 0.4848 | Recall: 0.5333
+Fold 05 | F1: 0.5263 | Recall: 0.6667
+Fold 06 | F1: 0.4667 | Recall: 0.4667
+Fold 07 | F1: 0.4615 | Recall: 0.6000
+Fold 08 | F1: 0.5000 | Recall: 0.6000
+Fold 09 | F1: 0.6316 | Recall: 0.8000
+Fold 10 | F1: 0.3256 | Recall: 0.4375
+
+Evaluating: MLP
+Fold 01 | F1: 0.3784 | Recall: 0.4375
+Fold 02 | F1: 0.4242 | Recall: 0.4375
+Fold 03 | F1: 0.4000 | Recall: 0.4375
+Fold 04 | F1: 0.3125 | Recall: 0.3333
+Fold 05 | F1: 0.4762 | Recall: 0.6667
+Fold 06 | F1: 0.6000 | Recall: 0.6000
+Fold 07 | F1: 0.4571 | Recall: 0.5333
+Fold 08 | F1: 0.4242 | Recall: 0.4667
+Fold 09 | F1: 0.4848 | Recall: 0.5333
+Fold 10 | F1: 0.3158 | Recall: 0.3750
+
+Evaluating: Linear SVM
+Fold 01 | F1: 0.4390 | Recall: 0.5625
+Fold 02 | F1: 0.3333 | Recall: 0.3750
+Fold 03 | F1: 0.4444 | Recall: 0.5000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 04 | F1: 0.3889 | Recall: 0.4667
+Fold 05 | F1: 0.4103 | Recall: 0.5333
+Fold 06 | F1: 0.5161 | Recall: 0.5333
+Fold 07 | F1: 0.4375 | Recall: 0.4667
+Fold 08 | F1: 0.4865 | Recall: 0.6000
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 09 | F1: 0.5882 | Recall: 0.6667
+/Users/aymanhaque/Library/CloudStorage/OneDrive-TheUniversityofTexasatDallas/Class of 2027/Senior Year/Fall 2026/CS 4375/CS4375-Final-Project/.venv/lib/python3.14/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+Fold 10 | F1: 0.4324 | Recall: 0.5000
+
+Evaluating: XGBoost
+Fold 01 | F1: 0.5854 | Recall: 0.7500
+Fold 02 | F1: 0.3636 | Recall: 0.3750
+Fold 03 | F1: 0.3636 | Recall: 0.3750
+Fold 04 | F1: 0.3750 | Recall: 0.4000
+Fold 05 | F1: 0.2759 | Recall: 0.2667
+Fold 06 | F1: 0.4615 | Recall: 0.4000
+Fold 07 | F1: 0.5455 | Recall: 0.6000
+Fold 08 | F1: 0.5161 | Recall: 0.5333
+Fold 09 | F1: 0.4848 | Recall: 0.5333
+Fold 10 | F1: 0.2927 | Recall: 0.3750
+
+ROBUSTNESS COMPARISON BY SEED
+               Model  Seed  Accuracy_mean  Precision_mean  Recall_mean  F1_mean   F1_std  ROC-AUC_mean  Average Precision_mean
+ Logistic Regression   456       0.961454        0.431021     0.552917 0.481565 0.065543      0.926065                0.416834
+       Random Forest   456       0.958937        0.413448     0.579167 0.479824 0.093217      0.938873                0.461541
+       Random Forest   123       0.958935        0.408383     0.577500 0.475568 0.058337      0.937874                0.434891
+   Linear Regression   456       0.960195        0.414719     0.520000 0.459234 0.062765      0.915025                0.402342
+ Logistic Regression   123       0.959984        0.405067     0.533333 0.456734 0.080836      0.928331                0.425702
+   Linear Regression   123       0.959985        0.403933     0.526250 0.452607 0.106917      0.916744                0.389925
+          Linear SVM   456       0.958310        0.395479     0.520417 0.447673 0.070159      0.909091                0.381901
+             XGBoost   123       0.959773        0.398531     0.480833 0.433156 0.063058      0.930319                0.413871
+                 MLP   456       0.958099        0.388407     0.482083 0.427333 0.085107      0.912363                0.402603
+             XGBoost   456       0.960194        0.405444     0.460833 0.426415 0.107087      0.929058                0.427374
+          Linear SVM   123       0.954958        0.361196     0.520000 0.424316 0.086318      0.891434                0.348262
+                 MLP   123       0.954954        0.355481     0.465417 0.398283 0.103794      0.902320                0.380052
+Gaussian Naive Bayes   456       0.941550        0.296475     0.585000 0.391798 0.057426      0.910589                0.349414
+Gaussian Naive Bayes   123       0.939870        0.293513     0.598750 0.391555 0.040971      0.906473                0.358832
+   Majority Baseline   123       0.967736        0.000000     0.000000 0.000000 0.000000      0.500000                0.032264
+   Majority Baseline   456       0.967736        0.000000     0.000000 0.000000 0.000000      0.500000                0.032264
+
+OVERALL ROBUSTNESS COMPARISON
+               Model  Accuracy_mean  Accuracy_std  Precision_mean  Precision_std  Recall_mean  Recall_std  F1_mean   F1_std  ROC-AUC_mean  ROC-AUC_std  Average Precision_mean  Average Precision_std   TN  FP  FN  TP
+       Random Forest       0.958936      0.008360        0.410916       0.072802     0.578333    0.097310 0.477696 0.075716      0.938374     0.018201                0.448216               0.092356 8976 262 130 178
+ Logistic Regression       0.960719      0.005709        0.418044       0.059360     0.543125    0.113766 0.469149 0.072749      0.927198     0.025914                0.421268               0.084509 9004 234 141 167
+   Linear Regression       0.960090      0.006699        0.409326       0.072694     0.523125    0.124843 0.455920 0.085395      0.915885     0.028439                0.396134               0.071098 9004 234 147 161
+          Linear SVM       0.956634      0.007110        0.378337       0.069561     0.520208    0.109368 0.435994 0.077489      0.900263     0.041654                0.365082               0.080209 8972 266 148 160
+             XGBoost       0.959983      0.006998        0.401987       0.080530     0.470833    0.117050 0.429786 0.085601      0.929688     0.022081                0.420622               0.074937 9019 219 163 145
+                 MLP       0.956526      0.007927        0.371944       0.095564     0.473750    0.116683 0.412808 0.093575      0.907342     0.030238                0.391327               0.077003 8985 253 162 146
+Gaussian Naive Bayes       0.940710      0.008259        0.294994       0.038681     0.591875    0.099068 0.391676 0.048551      0.908531     0.034255                0.354123               0.073365 8798 440 126 182
+   Majority Baseline       0.967736      0.001027        0.000000       0.000000     0.000000    0.000000 0.000000 0.000000      0.500000     0.000000                0.032264               0.001027 9238   0 308   0
+
+Models evaluated: 8
+Additional seeds: 2
+Total model fits: 160
+Robustness analysis completed successfully.

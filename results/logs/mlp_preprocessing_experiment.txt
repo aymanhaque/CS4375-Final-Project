@@ -1,0 +1,463 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Running: MLP preprocessing unscaled
+
+MLP preprocessing unscaled - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 16
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9372
+Recall: 0.0625
+F1: 0.0625
+
+MLP preprocessing unscaled - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 29
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9142
+Recall: 0.1250
+F1: 0.0889
+
+MLP preprocessing unscaled - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9540
+Recall: 0.1250
+F1: 0.1538
+
+MLP preprocessing unscaled - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 15
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9455
+Recall: 0.1333
+F1: 0.1333
+
+MLP preprocessing unscaled - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 30
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9182
+Recall: 0.2000
+F1: 0.1333
+
+MLP preprocessing unscaled - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9497
+Recall: 0.0000
+F1: 0.0000
+
+MLP preprocessing unscaled - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 18
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9392
+Recall: 0.1333
+F1: 0.1212
+
+MLP preprocessing unscaled - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9602
+Recall: 0.0667
+F1: 0.0952
+
+MLP preprocessing unscaled - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 14
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9434
+Recall: 0.0667
+F1: 0.0690
+
+MLP preprocessing unscaled - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 17
+Minimum score: 0.0
+Maximum score: 1.0
+Accuracy: 0.9350
+Recall: 0.0625
+F1: 0.0606
+
+Running: MLP preprocessing corr_0_99
+
+MLP preprocessing corr_0_99 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 0.0
+Maximum score: 0.9866339806091732
+Accuracy: 0.9644
+Recall: 0.1875
+F1: 0.2609
+
+MLP preprocessing corr_0_99 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 11
+Minimum score: 1.837752613973935e-10
+Maximum score: 1.0
+Accuracy: 0.9644
+Recall: 0.3125
+F1: 0.3704
+
+MLP preprocessing corr_0_99 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 1.4785042251028317e-08
+Maximum score: 0.7471585644431077
+Accuracy: 0.9707
+Recall: 0.2500
+F1: 0.3636
+
+MLP preprocessing corr_0_99 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 4.1691113492966466e-69
+Maximum score: 0.9999999966565627
+Accuracy: 0.9581
+Recall: 0.2667
+F1: 0.2857
+
+MLP preprocessing corr_0_99 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 5.64042410866418e-09
+Maximum score: 0.9851756106741667
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+
+MLP preprocessing corr_0_99 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 2.4009249735336107e-63
+Maximum score: 1.0
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+
+MLP preprocessing corr_0_99 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.3894545616110419e-12
+Maximum score: 0.9764955898302097
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+
+MLP preprocessing corr_0_99 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 3.970382858019267e-07
+Maximum score: 0.9991951313237942
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+
+MLP preprocessing corr_0_99 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 7.510323175333325e-10
+Maximum score: 0.6642335709235777
+Accuracy: 0.9623
+Recall: 0.0667
+F1: 0.1000
+
+MLP preprocessing corr_0_99 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 13
+Minimum score: 1.0104253158810418e-11
+Maximum score: 0.9231865675064875
+Accuracy: 0.9644
+Recall: 0.3750
+F1: 0.4138
+
+Running: MLP preprocessing clip_0_01
+
+MLP preprocessing clip_0_01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 2.612667572083978e-09
+Maximum score: 0.9576904500180078
+Accuracy: 0.9644
+Recall: 0.2500
+F1: 0.3200
+
+MLP preprocessing clip_0_01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 13
+Minimum score: 1.124101940053843e-08
+Maximum score: 0.9377089312312631
+Accuracy: 0.9686
+Recall: 0.4375
+F1: 0.4828
+
+MLP preprocessing clip_0_01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 1.531134368963379e-10
+Maximum score: 0.8553328953821776
+Accuracy: 0.9665
+Recall: 0.1875
+F1: 0.2727
+
+MLP preprocessing clip_0_01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 12
+Minimum score: 1.6297262194224816e-09
+Maximum score: 0.8708394794848715
+Accuracy: 0.9686
+Recall: 0.4000
+F1: 0.4444
+
+MLP preprocessing clip_0_01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 2.4018054336555753e-10
+Maximum score: 0.9710135144689586
+Accuracy: 0.9748
+Recall: 0.4000
+F1: 0.5000
+
+MLP preprocessing clip_0_01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 6.7065456022654375e-12
+Maximum score: 0.9316018556308803
+Accuracy: 0.9727
+Recall: 0.2667
+F1: 0.3810
+
+MLP preprocessing clip_0_01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 17
+Minimum score: 6.02818727295198e-11
+Maximum score: 0.990964920054047
+Accuracy: 0.9539
+Recall: 0.3333
+F1: 0.3125
+
+MLP preprocessing clip_0_01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 1.996042131785394e-09
+Maximum score: 0.9024563004190999
+Accuracy: 0.9623
+Recall: 0.0667
+F1: 0.1000
+
+MLP preprocessing clip_0_01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 3.141185142784175e-08
+Maximum score: 0.8882425412633863
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+MLP preprocessing clip_0_01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 1.5275188938441797e-11
+Maximum score: 0.9839461715363993
+Accuracy: 0.9727
+Recall: 0.3125
+F1: 0.4348
+
+Running: MLP preprocessing corr_0_99_clip_0_01
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 11
+Minimum score: 6.813361431643185e-08
+Maximum score: 0.8355116050141401
+Accuracy: 0.9686
+Recall: 0.3750
+F1: 0.4444
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 7.942814997526417e-08
+Maximum score: 0.9931651737574226
+Accuracy: 0.9644
+Recall: 0.2500
+F1: 0.3200
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 1.055505104420161e-07
+Maximum score: 0.8375602298857495
+Accuracy: 0.9686
+Recall: 0.1875
+F1: 0.2857
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 11
+Minimum score: 8.780121817644663e-08
+Maximum score: 0.9251437368335499
+Accuracy: 0.9665
+Recall: 0.3333
+F1: 0.3846
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.2371868769994021e-08
+Maximum score: 0.8225922622521786
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.499097803093056e-07
+Maximum score: 0.9476820428210778
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 9.615190324134411e-10
+Maximum score: 0.9876337591135071
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 9.909569019005477e-08
+Maximum score: 0.9503396410324232
+Accuracy: 0.9769
+Recall: 0.3333
+F1: 0.4762
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 5.0146649596962996e-08
+Maximum score: 0.9180971534657983
+Accuracy: 0.9665
+Recall: 0.1333
+F1: 0.2000
+
+MLP preprocessing corr_0_99_clip_0_01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 2.2624977621771412e-08
+Maximum score: 0.9440988395573371
+Accuracy: 0.9706
+Recall: 0.2500
+F1: 0.3636

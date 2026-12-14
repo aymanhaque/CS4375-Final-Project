@@ -1,0 +1,27 @@
+{
+  "cv": {
+    "n_splits": 10,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "estimator": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": "auto",
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 1000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "estimator_class": "LinearSVC",
+  "score_type": "Decision Score",
+  "settings": {
+    "scale": false
+  },
+  "train_csv_sha256": "521ef237cc91cef48f5d962aae4eb0001b486522336068ac3ffe951eda39b093"
+}

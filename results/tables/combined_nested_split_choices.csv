@@ -1,0 +1,32 @@
+Model,Chosen Settings,Times Chosen
+Gaussian Naive Bayes,Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.1,4
+Gaussian Naive Bayes,Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-05,2
+Gaussian Naive Bayes,Naive Bayes Clip 0.01,1
+Gaussian Naive Bayes,Naive Bayes Corr 0.95 Clip 0.01,1
+Gaussian Naive Bayes,Naive Bayes Corr 0.95 Clip 0.01 Smoothing 0.001,1
+Gaussian Naive Bayes,Naive Bayes Corr 0.95 Clip 0.01 Smoothing 1e-07,1
+Linear Regression,Corr 0.95 Clip 0.01,8
+Linear Regression,Corr 0.90 Clip 0.01,2
+Linear SVM,correlation_and_clipping,7
+Linear SVM,original,2
+Linear SVM,positive_weight_10,1
+Logistic Regression,Logistic Regression Corr 0.99 Clip 0.01 C 0.1,2
+Logistic Regression,Logistic Regression Clip 0.005,1
+Logistic Regression,Logistic Regression Clip 0.005 C 0.01,1
+Logistic Regression,Logistic Regression Clip 0.005 C 10.0,1
+Logistic Regression,Logistic Regression Clip 0.01,1
+Logistic Regression,Logistic Regression Corr 0.99 Clip 0.005 C 0.01,1
+Logistic Regression,Logistic Regression Corr 0.99 Clip 0.005 C 10.0,1
+Logistic Regression,Logistic Regression Corr 0.99 Clip 0.01 C 0.01,1
+Logistic Regression,Logistic Regression Corr 0.99 Clip 0.01 C 10.0,1
+MLP,clipped,4
+MLP,original,3
+MLP,two_layers,3
+Random Forest,Random Forest Depth 10 Leaf 5 Weight 5,3
+Random Forest,Random Forest Depth 10 Leaf 5 Weight 10,2
+Random Forest,Random Forest Depth 10 Weight 5,2
+Random Forest,Random Forest Depth 10 Weight 10,1
+Random Forest,Random Forest Leaf 10,1
+Random Forest,Random Forest Leaf 5 Weight 5,1
+XGBoost,depth_5,9
+XGBoost,original,1
