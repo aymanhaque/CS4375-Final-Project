@@ -3,9 +3,11 @@ import pandas as pd
 from sklearn.base import clone
 from sklearn.model_selection import train_test_split
 
-from src.evaluate_final_models import PROJECT_ROOT, get_final_models, get_scores
+from src.evaluate_final_models import (
+    PROJECT_ROOT, final_config_parser, get_final_models, get_scores, read_final_config,
+)
 from src.metrics import evaluate_model
-from src.experiment_utils import TABLES_DIR, summarize_results
+from src.experiment_utils import TABLES_DIR, classify_threshold, summarize_results
 
 
 # 42 is the official split in data/train.csv and data/test.csv
@@ -27,8 +29,11 @@ def load_full_dataset():
 
 
 def main():
+    args = final_config_parser(__doc__).parse_args()
+    config = read_final_config(args.final_config) if args.final_config else None
+    prefix = "combined_" if config is not None else ""
+    models = get_final_models(config)
     X, y = load_full_dataset()
-    models = get_final_models()
 
     results = []
 
@@ -45,7 +50,7 @@ def main():
             fitted = clone(model).fit(X_train, y_train)
 
             scores = get_scores(fitted, X_test, score_type)
-            predictions = (scores >= threshold).astype(int)
+            predictions = classify_threshold(scores, threshold, score_type)
 
             metrics = evaluate_model(y_test, predictions, scores)
 
@@ -58,10 +63,10 @@ def main():
     results = pd.DataFrame(results)
     assert len(results) == len(models) * len(SPLIT_SEEDS)
 
-    results.to_csv(TABLES_DIR / "repeated_split_results.csv", index=False)
+    results.to_csv(TABLES_DIR / f"{prefix}repeated_split_results.csv", index=False)
 
     summary = summarize_results(results, ["Model"])
-    summary.to_csv(TABLES_DIR / "repeated_split_summary.csv", index=False)
+    summary.to_csv(TABLES_DIR / f"{prefix}repeated_split_summary.csv", index=False)
 
     columns = ["Model", "F1_mean", "F1_std", "Recall_mean", "Precision_mean",
                "ROC-AUC_mean", "Average Precision_mean", "Average Precision_std"]

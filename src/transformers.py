@@ -2,6 +2,20 @@
 """Preprocessing transformers for financial features."""
 
 from sklearn.base import BaseEstimator, TransformerMixin
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+
+def classifier_pipeline(model, *, scale, correlation_threshold, clipping):
+    """Apply optional preprocessing in the order used by the existing models."""
+    steps = []
+    if correlation_threshold is not None:
+        steps.append(CorrelationFilter(threshold=correlation_threshold))
+    if clipping is not None:
+        steps.append(OutlierClipper(*clipping))
+    if scale:
+        steps.append(StandardScaler())
+    return make_pipeline(*steps, model) if steps else model
 
 
 class CorrelationFilter(BaseEstimator, TransformerMixin):

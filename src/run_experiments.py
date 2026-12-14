@@ -30,6 +30,7 @@ DATA_DIR = ROOT_DIR / "data"
 RESULTS_DIR = ROOT_DIR / "results"
 TABLES_DIR = RESULTS_DIR / "tables"
 PREDICTIONS_DIR = RESULTS_DIR / "predictions"
+CV_SETTINGS = {"n_splits": 10, "shuffle": True, "random_state": 42}
 
 TABLES_DIR.mkdir(parents=True, exist_ok=True)
 PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
@@ -75,11 +76,7 @@ def run_cross_validation(
     trainer=None
 ):
 
-    cv = StratifiedKFold(
-        n_splits=10,
-        shuffle=True,
-        random_state=42
-    )
+    cv = StratifiedKFold(**CV_SETTINGS)
 
     fold_results = []
     prediction_results = []

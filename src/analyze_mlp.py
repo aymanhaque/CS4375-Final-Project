@@ -6,6 +6,7 @@ from hashlib import sha256
 import pandas as pd
 
 from models.mlp import create_mlp, train_mlp_classifier
+from src.classifier_experiments import analysis_parser, run_analysis
 from src.experiment_utils import (
     TABLES_DIR,
     get_results,
@@ -17,6 +18,11 @@ from src.run_experiments import DATA_DIR, load_training_data
 
 
 def main():
+    args = analysis_parser("mlp").parse_args()
+    if args.category or args.config or args.base_config or args.thresholds or args.source:
+        run_analysis("mlp", args)
+        return
+
     X, y = load_training_data()
     baseline, baseline_predictions = load_saved_results("MLP")
     verify_predictions(baseline_predictions, y, probability=True)

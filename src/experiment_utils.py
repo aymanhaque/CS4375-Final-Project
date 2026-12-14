@@ -35,7 +35,7 @@ def model_filename(model_name):
 def model_settings(model):
     """Return every setting of the model as plain text, so it can be saved and compared."""
     params = model.get_params(deep=True)
-    return json.loads(json.dumps(params, default=str, sort_keys=True))
+    return json.loads(json.dumps(params, default=str, sort_keys=True), parse_constant=str)
 
 
 def load_saved_results(model_name):
@@ -71,6 +71,13 @@ def verify_predictions(predictions, y, probability=False):
 
     if probability:
         assert predictions["Score"].between(0, 1).all()
+
+
+def classify_threshold(scores, threshold, score_type):
+    """Use the LinearSVC tie rule for decision scores."""
+    if score_type == "Decision Score":
+        return (scores > threshold).astype(int)
+    return (scores >= threshold).astype(int)
 
 
 def summarize_results(results, group_columns):
@@ -114,16 +121,13 @@ def evaluate_thresholds(
 
         ranking = evaluate_model(
             actual,
-            (scores >= default_threshold).astype(int),
+            classify_threshold(scores, default_threshold, score_type),
             scores
         )
 
         for threshold in thresholds:
 
-            if score_type == "Decision Score":
-                predicted = (scores > threshold).astype(int)
-            else:
-                predicted = (scores >= threshold).astype(int)
+            predicted = classify_threshold(scores, threshold, score_type)
 
             tp = int(((actual == 1) & (predicted == 1)).sum())
             fp = int(((actual == 0) & (predicted == 1)).sum())
@@ -196,7 +200,8 @@ def save_comparison(summary, filename, title, columns=None):
 
 
 def get_results(name, model, X, y, reuse=True,
-                regression=False, *, trainer=None, cache_context=None):
+                regression=False, *, trainer=None, cache_context=None,
+                score_type=None):
 
     from src.run_experiments import run_cross_validation
 
@@ -246,7 +251,10 @@ def get_results(name, model, X, y, reuse=True,
         
     verify_predictions(
         predictions, y,
-        probability=not regression
+        probability=(
+            not regression and hasattr(model, "predict_proba")
+            if score_type is None else score_type == "Probability"
+        ),
     )
 
     assert len(folds) == 10
