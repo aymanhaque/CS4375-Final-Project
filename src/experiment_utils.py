@@ -1,5 +1,5 @@
+import json
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
 
@@ -9,6 +9,7 @@ from src.metrics import evaluate_model
 ROOT_DIR = Path(__file__).resolve().parents[1]
 TABLES_DIR = ROOT_DIR / "results" / "tables"
 PREDICTIONS_DIR = ROOT_DIR / "results" / "predictions"
+SETTINGS_DIR = ROOT_DIR / "results" / "settings"
 
 METRICS = [
     "Accuracy",
@@ -30,6 +31,11 @@ RANKING_COLUMNS = [
 
 def model_filename(model_name):
     return model_name.lower().replace(" ", "_")
+
+def model_settings(model):
+    """Return every setting of the model as plain text, so it can be saved and compared."""
+    params = model.get_params(deep=True)
+    return json.loads(json.dumps(params, default=str, sort_keys=True))
 
 
 def load_saved_results(model_name):
@@ -198,14 +204,26 @@ def get_results(name, model, X, y, reuse=True,
         PREDICTIONS_DIR / f"{filename}_predictions.csv"
     )
 
-    if reuse and cv_path.exists() and prediction_path.exists():
+    settings_path = SETTINGS_DIR / f"{filename}.json"
+    current_settings = model_settings(model)
+
+    saved_settings = None
+    if settings_path.exists():
+        saved_settings = json.loads(settings_path.read_text())
+
+    files_exist = cv_path.exists() and prediction_path.exists()
+
+    if reuse and files_exist and saved_settings == current_settings:
 
         print(f"\nReusing: {name}")
         folds, predictions = load_saved_results(name)
 
     else:
 
-        print(f"\nRunning: {name}")
+        if files_exist:
+            print(f"\nSettings changed or not recorded, rerunning: {name}")
+        else:
+            print(f"\nRunning: {name}")
 
         folds, predictions = run_cross_validation(
             model=model,
@@ -215,6 +233,11 @@ def get_results(name, model, X, y, reuse=True,
             regression=regression
         )
 
+        SETTINGS_DIR.mkdir(parents=True, exist_ok=True)
+        settings_path.write_text(
+            json.dumps(current_settings, indent=2, sort_keys=True)
+        )
+        
     verify_predictions(
         predictions, y,
         probability=not regression

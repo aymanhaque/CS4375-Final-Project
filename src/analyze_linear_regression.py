@@ -72,6 +72,10 @@ def analyze_preprocessing(X, y):
     for clip in CLIPPING_CONFIGURATIONS:
         name = f"Linear Regression Clip {clip[0]}"
         configurations.append((name, None, clip))
+        
+    for name, corr, clip in configurations:
+        folds, _ = get_results(name, create_model(corr, clip), X, y, regression=True)
+        all_results.append(folds)
 
     results = pd.concat(all_results, ignore_index=True)
     assert len(results) == 90

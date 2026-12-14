@@ -1,0 +1,48 @@
+{
+  "clipper": "OutlierClipper(lower_quantile=0.005, upper_quantile=0.995)",
+  "clipper__lower_quantile": 0.005,
+  "clipper__upper_quantile": 0.995,
+  "correlation": "CorrelationFilter(threshold=0.99)",
+  "correlation__threshold": 0.99,
+  "memory": null,
+  "model": "LogisticRegression(C=100.0, max_iter=5000, random_state=42, solver='lbfgs')",
+  "model__C": 100.0,
+  "model__alpha": 1.0,
+  "model__class_weight": null,
+  "model__dual": "deprecated",
+  "model__fit_intercept": true,
+  "model__intercept_scaling": "deprecated",
+  "model__l1_ratio": 0.0,
+  "model__max_iter": 5000,
+  "model__random_state": 42,
+  "model__solver": "lbfgs",
+  "model__tol": 0.0001,
+  "model__verbose": 0,
+  "model__warm_start": false,
+  "scaler": "StandardScaler()",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "steps": [
+    [
+      "correlation",
+      "CorrelationFilter(threshold=0.99)"
+    ],
+    [
+      "clipper",
+      "OutlierClipper(lower_quantile=0.005, upper_quantile=0.995)"
+    ],
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "model",
+      "LogisticRegression(C=100.0, max_iter=5000, random_state=42, solver='lbfgs')"
+    ]
+  ],
+  "transform_input": [
+    "X_val"
+  ],
+  "verbose": false
+}

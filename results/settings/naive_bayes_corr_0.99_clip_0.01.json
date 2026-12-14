@@ -1,0 +1,37 @@
+{
+  "clipper": "OutlierClipper()",
+  "clipper__lower_quantile": 0.01,
+  "clipper__upper_quantile": 0.99,
+  "correlation": "CorrelationFilter(threshold=0.99)",
+  "correlation__threshold": 0.99,
+  "memory": null,
+  "model": "GaussianNB()",
+  "model__priors": null,
+  "model__var_smoothing": 1e-09,
+  "scaler": "StandardScaler()",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "steps": [
+    [
+      "correlation",
+      "CorrelationFilter(threshold=0.99)"
+    ],
+    [
+      "clipper",
+      "OutlierClipper()"
+    ],
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "model",
+      "GaussianNB()"
+    ]
+  ],
+  "transform_input": [
+    "X_val"
+  ],
+  "verbose": false
+}

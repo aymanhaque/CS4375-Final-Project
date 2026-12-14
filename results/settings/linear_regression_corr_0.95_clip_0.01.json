@@ -1,0 +1,40 @@
+{
+  "clipper": "OutlierClipper()",
+  "clipper__lower_quantile": 0.01,
+  "clipper__upper_quantile": 0.99,
+  "correlation": "CorrelationFilter()",
+  "correlation__threshold": 0.95,
+  "memory": null,
+  "model": "LinearRegression()",
+  "model__copy_X": true,
+  "model__fit_intercept": true,
+  "model__n_jobs": null,
+  "model__positive": false,
+  "model__tol": 1e-06,
+  "scaler": "StandardScaler()",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "steps": [
+    [
+      "correlation",
+      "CorrelationFilter()"
+    ],
+    [
+      "clipper",
+      "OutlierClipper()"
+    ],
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "model",
+      "LinearRegression()"
+    ]
+  ],
+  "transform_input": [
+    "X_val"
+  ],
+  "verbose": false
+}

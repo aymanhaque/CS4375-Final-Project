@@ -1,0 +1,61 @@
+Training Dataset: (4773, 94)
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Testing Dataset: (2046, 94)
+Bankrupt?
+0    1980
+1      66
+Name: count, dtype: int64
+
+Evaluating: Majority Baseline
+Score Type: Probability
+Threshold: 0.5
+F1: 0.000000
+Bankruptcies detected: 0/66
+False alarms: 0
+
+Evaluating: Linear Regression
+Score Type: Regression
+Threshold: 0.22
+F1: 0.459459
+Bankruptcies detected: 34/66
+False alarms: 48
+
+Evaluating: Logistic Regression
+Score Type: Probability
+Threshold: 0.21
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+F1: 0.415584
+Bankruptcies detected: 32/66
+False alarms: 56
+
+Evaluating: Gaussian Naive Bayes
+Score Type: Log Odds
+Threshold: 17.0
+F1: 0.412698
+Bankruptcies detected: 39/66
+False alarms: 84
+
+Evaluating: Random Forest
+Score Type: Probability
+Threshold: 0.5
+F1: 0.448718
+Bankruptcies detected: 35/66
+False alarms: 55
+
+FINAL HELD-OUT TEST COMPARISON
+               Model  Score Type  Threshold  Train Error  Test Error  Accuracy  Precision   Recall       F1  ROC-AUC  Average Precision   TN  FP  FN  TP
+   Linear Regression  Regression   0.220000     0.036036    0.039101  0.960899   0.414634 0.515152 0.459459 0.947268           0.380152 1932  48  32  34
+       Random Forest Probability   0.500000     0.016132    0.042033  0.957967   0.388889 0.530303 0.448718 0.949227           0.447372 1925  55  31  35
+ Logistic Regression Probability   0.210000     0.032893    0.043988  0.956012   0.363636 0.484848 0.415584 0.935644           0.360537 1924  56  34  32
+Gaussian Naive Bayes    Log Odds  17.000000     0.057406    0.054252  0.945748   0.317073 0.590909 0.412698 0.921748           0.418575 1896  84  27  39
+   Majority Baseline Probability   0.500000     0.032265    0.032258  0.967742   0.000000 0.000000 0.000000 0.500000           0.032258 1980   0  66   0
+
+Models evaluated: 5
+Test observations per model: 2046
+
+Final test evaluation completed successfully.
