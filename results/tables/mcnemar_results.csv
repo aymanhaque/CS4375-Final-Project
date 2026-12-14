@@ -1,0 +1,31 @@
+Companies,Model A,Model B,A Right B Wrong,B Right A Wrong,p-value,Holm p-value,Significant
+All,Majority Baseline,Linear Regression,48,34,0.15067520762630385,0.6027008305052154,False
+All,Majority Baseline,Logistic Regression,56,32,0.013750385738502912,0.09625270016952038,False
+All,Majority Baseline,Gaussian Naive Bayes,84,39,6.099636236844476e-05,0.0006099636236844476,True
+All,Majority Baseline,Random Forest,55,35,0.04459752462791592,0.2229876231395796,False
+All,Linear Regression,Logistic Regression,33,23,0.2288055412343561,0.6864166237030682,False
+All,Linear Regression,Gaussian Naive Bayes,47,16,0.00011705541630032304,0.0010534987467029073,True
+All,Linear Regression,Random Forest,31,25,0.5044037600228255,1.0,False
+All,Logistic Regression,Gaussian Naive Bayes,45,24,0.015432297453701269,0.09625270016952038,False
+All,Logistic Regression,Random Forest,27,31,0.6940040940761318,1.0,False
+All,Gaussian Naive Bayes,Random Forest,22,47,0.0035448128470210523,0.02835850277616842,True
+Bankrupt only,Majority Baseline,Linear Regression,0,34,1.1641532182693481e-10,9.313225746154785e-10,True
+Bankrupt only,Majority Baseline,Logistic Regression,0,32,4.656612873077393e-10,3.259629011154175e-09,True
+Bankrupt only,Majority Baseline,Gaussian Naive Bayes,0,39,3.637978807091713e-12,3.637978807091713e-11,True
+Bankrupt only,Majority Baseline,Random Forest,0,35,5.820766091346741e-11,5.238689482212067e-10,True
+Bankrupt only,Linear Regression,Logistic Regression,9,7,0.803619384765625,1.0,False
+Bankrupt only,Linear Regression,Gaussian Naive Bayes,3,8,0.2265625,1.0,False
+Bankrupt only,Linear Regression,Random Forest,6,7,1.0,1.0,False
+Bankrupt only,Logistic Regression,Gaussian Naive Bayes,3,10,0.09228515625,0.5537109375,False
+Bankrupt only,Logistic Regression,Random Forest,6,9,0.6072387695312499,1.0,False
+Bankrupt only,Gaussian Naive Bayes,Random Forest,9,5,0.4239501953125,1.0,False
+Healthy only,Majority Baseline,Linear Regression,48,0,7.105427357601002e-15,4.973799150320701e-14,True
+Healthy only,Majority Baseline,Logistic Regression,56,0,2.7755575615628914e-17,2.498001805406602e-16,True
+Healthy only,Majority Baseline,Gaussian Naive Bayes,84,0,1.0339757656912846e-25,1.0339757656912846e-24,True
+Healthy only,Majority Baseline,Random Forest,55,0,5.551115123125783e-17,4.440892098500626e-16,True
+Healthy only,Linear Regression,Logistic Regression,24,16,0.26818725105476915,0.8045617531643074,False
+Healthy only,Linear Regression,Gaussian Naive Bayes,44,8,4.0393217393130953e-07,2.423593043587857e-06,True
+Healthy only,Linear Regression,Random Forest,25,18,0.3603776529357674,0.8045617531643074,False
+Healthy only,Logistic Regression,Gaussian Naive Bayes,42,14,0.00023444586091919684,0.0009377834436767873,True
+Healthy only,Logistic Regression,Random Forest,21,22,1.0,1.0,False
+Healthy only,Gaussian Naive Bayes,Random Forest,13,42,0.00011361060320691506,0.0005680530160345753,True
