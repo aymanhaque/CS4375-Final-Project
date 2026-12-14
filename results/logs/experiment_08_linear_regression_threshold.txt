@@ -1,0 +1,67 @@
+
+Evaluating: Linear Regression Baseline
+
+Evaluating: Linear Regression Clip 0.005
+
+Evaluating: Linear Regression Clip 0.01
+
+Evaluating: Linear Regression Clip 0.05
+
+Evaluating: Linear Regression Corr 0.90
+
+Evaluating: Linear Regression Corr 0.90 Clip 0.005
+
+Evaluating: Linear Regression Corr 0.90 Clip 0.01
+
+Evaluating: Linear Regression Corr 0.95
+
+Evaluating: Linear Regression Corr 0.95 Clip 0.005
+
+Evaluating: Linear Regression Corr 0.95 Clip 0.01
+
+Evaluating: Linear Regression Corr 0.99
+
+Evaluating: Linear Regression Corr 0.99 Clip 0.005
+
+Evaluating: Linear Regression Corr 0.99 Clip 0.01
+
+Evaluating: Linear Regression Scaled
+
+Best Threshold for Each Configuration:
+                                 Model  Threshold  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+ Linear Regression Corr 0.99 Clip 0.01       0.22         0.9619          0.4384       0.5317   0.4751        0.9164                  0.4159  82 110  72 4509
+ Linear Regression Corr 0.95 Clip 0.01       0.24         0.9648          0.4678       0.4871   0.4736        0.9231                  0.4041  75  89  79 4530
+Linear Regression Corr 0.95 Clip 0.005       0.19         0.9585          0.4070       0.5579   0.4661        0.9279                  0.3981  86 130  68 4489
+           Linear Regression Clip 0.01       0.20         0.9562          0.3890       0.5838   0.4646        0.9193                  0.4095  90 145  64 4474
+ Linear Regression Corr 0.90 Clip 0.01       0.19         0.9558          0.3886       0.5838   0.4623        0.9194                  0.3915  90 147  64 4472
+Linear Regression Corr 0.99 Clip 0.005       0.21         0.9589          0.3998       0.5246   0.4495        0.9218                  0.4031  81 123  73 4496
+          Linear Regression Clip 0.005       0.18         0.9518          0.3578       0.5900   0.4423        0.9226                  0.4022  91 167  63 4452
+           Linear Regression Clip 0.05       0.23         0.9568          0.3853       0.5192   0.4386        0.9220                  0.3996  80 132  74 4487
+Linear Regression Corr 0.90 Clip 0.005       0.17         0.9518          0.3603       0.5708   0.4370        0.9227                  0.3777  88 164  66 4455
+           Linear Regression Corr 0.95       0.18         0.9579          0.3959       0.4925   0.4325        0.9102                  0.3666  76 123  78 4496
+           Linear Regression Corr 0.99       0.18         0.9556          0.3717       0.5062   0.4242        0.9153                  0.3688  78 136  76 4483
+              Linear Regression Scaled       0.17         0.9506          0.3475       0.5517   0.4218        0.9177                  0.3732  85 167  69 4452
+           Linear Regression Corr 0.90       0.17         0.9543          0.3636       0.5179   0.4209        0.9150                  0.3476  80 144  74 4475
+            Linear Regression Baseline       0.09         0.9587          0.2503       0.0967   0.1335        0.6358                  0.1056  15  58 139 4561
+
+Overall Best Configuration by Mean F1:
+Model                     Linear Regression Corr 0.99 Clip 0.01
+Threshold                                                  0.22
+Accuracy_mean                                          0.961867
+Accuracy_std                                           0.007119
+Precision_mean                                         0.438419
+Precision_std                                          0.076829
+Recall_mean                                            0.531667
+Recall_std                                             0.077857
+F1_mean                                                0.475129
+F1_std                                                 0.057251
+ROC-AUC_mean                                           0.916412
+ROC-AUC_std                                             0.03124
+Average Precision_mean                                 0.415876
+Average Precision_std                                  0.070094
+TN                                                         4509
+FP                                                          110
+FN                                                           72
+TP                                                           82
+
+All threshold experiments completed.

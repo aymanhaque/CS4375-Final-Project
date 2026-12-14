@@ -4,13 +4,15 @@ import pandas as pd
 
 from sklearn.model_selection import StratifiedKFold
 from sklearn.dummy import DummyClassifier   # DummyClassifier establishes a majority-class baseline
-from sklearn.base import clone      # clone makes sure each fold starts with a new model 
+from sklearn.base import clone      # clone makes sure each fold starts with a new model
                                     #  rather than carrying over learned info from previous folds
 
 from models.linear_regression import (
     create_linear_regression,
     classify_scores
 )
+from models.naive_bayes import create_naive_bayes
+from models.random_forest import create_random_forest
 from models.mlp import train_mlp_classifier
 from models.svm import train_svm_classifier
 from models.xgb import train_xgb_classifier
@@ -94,6 +96,7 @@ def run_cross_validation(
         y_val = y.iloc[val_idx]
 
         # Each fold starts with a fresh estimator fitted on its training rows.
+        # Models written as train_* functions (MLP, SVM, XGBoost) are passed as trainer.
         if trainer is None:
             fold_model = clone(model)
             fold_model.fit(X_tr, y_tr)
@@ -244,70 +247,44 @@ def summarize_results(results_df):
 
 
 
-# --------------------------------------------------
-# 5. Run experiments
-# --------------------------------------------------
 
-if __name__ == "__main__":
+def run_baseline_experiments(X_train, y_train):
+    """Evaluate the original baseline model configurations."""
+    configurations = [
+        ("Majority Baseline",
+         DummyClassifier(strategy="most_frequent"), False),
 
-    X_train, y_train = load_training_data()
+        ("Linear Regression Baseline",
+         create_linear_regression(scale=False), True),
 
+        ("Linear Regression Scaled",
+         create_linear_regression(scale=True), True),
 
-    # --------------------------------------------------
-    # Experiment 0: Majority-Class Baseline
-    # --------------------------------------------------
+        ("Naive Bayes Baseline",
+         create_naive_bayes(scale=False), False),
 
-    dummy_model = DummyClassifier(
-        strategy="most_frequent"
-    )
+        ("Naive Bayes Scaled",
+         create_naive_bayes(scale=True), False),
 
-    dummy_results, dummy_predictions = run_cross_validation(
-        model=dummy_model,
-        X=X_train,
-        y=y_train,
-        model_name="Majority Baseline",
-        regression=False
-    )
+        ("Random Forest Baseline",
+         create_random_forest(), False),
+    ]
 
+    all_results = []
 
-    # --------------------------------------------------
-    # Experiment 1: Unscaled Linear Regression
-    # --------------------------------------------------
+    for name, model, regression in configurations:
+        results, _ = run_cross_validation(
+            model=model,
+            X=X_train,
+            y=y_train,
+            model_name=name,
+            threshold=0.5,
+            regression=regression,
+        )
 
-    linear_model = create_linear_regression(
-        scale=False
-    )
+        all_results.append(results)
 
-    linear_results, linear_predictions = run_cross_validation(
-        model=linear_model,
-        X=X_train,
-        y=y_train,
-        model_name="Linear Regression Baseline",
-        threshold=0.5,
-        regression=True
-    )
-
-
-    # --------------------------------------------------
-    # Experiment 2: Standardized Linear Regression
-    # --------------------------------------------------
-
-    scaled_model = create_linear_regression(
-        scale=True
-    )
-
-    scaled_results, scaled_predictions = run_cross_validation(
-        model=scaled_model,
-        X=X_train,
-        y=y_train,
-        model_name="Linear Regression Scaled",
-        threshold=0.5,
-        regression=True
-    )
-
-
-    classifier_results = []
-    for model_name, trainer in [
+    for name, trainer in [
         ("MLP", train_mlp_classifier),
         ("Linear SVM", train_svm_classifier),
         ("XGBoost", train_xgb_classifier),
@@ -316,51 +293,27 @@ if __name__ == "__main__":
             model=None,
             X=X_train,
             y=y_train,
-            model_name=model_name,
+            model_name=name,
             trainer=trainer,
         )
-        classifier_results.append(results)
+
+        all_results.append(results)
+
+    return pd.concat(all_results, ignore_index=True)
 
 
-    # --------------------------------------------------
-    # Combine experimental results
-    # --------------------------------------------------
+def main():
+    """Run baseline experiments and summarize their performance."""
+    X_train, y_train = load_training_data()
+    results = run_baseline_experiments(X_train, y_train)
 
-    all_results = pd.concat(
-        [
-            dummy_results,
-            linear_results,
-            scaled_results,
-            *classifier_results
-        ],
-        ignore_index=True
-    )
-
-    summarize_results(all_results)
-
-
-    # --------------------------------------------------
-    # Confusion matrix comparison
-    # --------------------------------------------------
+    summarize_results(results)
 
     print("\nTotal Confusion Matrix Counts:")
-
-    print(
-        all_results.groupby("Model")[
-            ["TN", "FP", "FN", "TP"]
-        ].sum()
-    )
-
-
-    # --------------------------------------------------
-    # Numerical rank comparison
-    # --------------------------------------------------
+    print(results.groupby("Model")[["TN", "FP", "FN", "TP"]].sum())
 
     print("\nNumerical Rank Comparison:")
-
-    regression_results = all_results.dropna(
-        subset=["Rank"]
-    )
+    regression_results = results.dropna(subset=["Rank"])
 
     print(
         regression_results.groupby("Model")["Rank"]
@@ -368,5 +321,8 @@ if __name__ == "__main__":
         .round(4)
     )
 
-
     print("\nAll experiments completed.")
+
+
+if __name__ == "__main__":
+    main()

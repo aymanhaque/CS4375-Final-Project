@@ -1,0 +1,33 @@
+{
+  "correlation": "CorrelationFilter(threshold=0.9)",
+  "correlation__threshold": 0.9,
+  "memory": null,
+  "model": "LinearRegression()",
+  "model__copy_X": true,
+  "model__fit_intercept": true,
+  "model__n_jobs": null,
+  "model__positive": false,
+  "model__tol": 1e-06,
+  "scaler": "StandardScaler()",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "steps": [
+    [
+      "correlation",
+      "CorrelationFilter(threshold=0.9)"
+    ],
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "model",
+      "LinearRegression()"
+    ]
+  ],
+  "transform_input": [
+    "X_val"
+  ],
+  "verbose": false
+}

@@ -1,0 +1,1700 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.01
+C: 0.01
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: 8.319352923747684e-06
+Maximum score: 0.6859209713915818
+Accuracy: 0.9665
+Recall: 0.0625
+F1: 0.1111
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 6.326720695483172e-05
+Maximum score: 0.9039992410188461
+Accuracy: 0.9644
+Recall: 0.2500
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 3.660426831301666e-05
+Maximum score: 0.7800827055393565
+Accuracy: 0.9644
+Recall: 0.1250
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 3.157253446739881e-05
+Maximum score: 0.8485543696578685
+Accuracy: 0.9665
+Recall: 0.2667
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 4.322422489886557e-05
+Maximum score: 0.8191064821612118
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 4.3218541459152585e-05
+Maximum score: 0.7787397489636642
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 2.3412121077800352e-05
+Maximum score: 0.9065384890521575
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.995740171556903e-05
+Maximum score: 0.8498924425078954
+Accuracy: 0.9748
+Recall: 0.2000
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: 2.512486588062536e-05
+Maximum score: 0.8031870007476634
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 2.5894373825216272e-05
+Maximum score: 0.7752759596934649
+Accuracy: 0.9665
+Recall: 0.1875
+F1: 0.2727
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.01
+C: 0.1
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: 9.202539916142505e-08
+Maximum score: 0.8111566322197292
+Accuracy: 0.9665
+Recall: 0.1250
+F1: 0.2000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 6.375528572551733e-06
+Maximum score: 0.9323289647945902
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 1.1852461869535905e-06
+Maximum score: 0.741747319498353
+Accuracy: 0.9686
+Recall: 0.1875
+F1: 0.2857
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 2.3499944108182328e-06
+Maximum score: 0.9790878960362047
+Accuracy: 0.9644
+Recall: 0.2667
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 1.7596411469578247e-06
+Maximum score: 0.8251383908813059
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.8842150702729938e-06
+Maximum score: 0.7266847687304888
+Accuracy: 0.9727
+Recall: 0.2667
+F1: 0.3810
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.0040913645676976e-06
+Maximum score: 0.9232551762374205
+Accuracy: 0.9686
+Recall: 0.2000
+F1: 0.2857
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 1.08094653245141e-06
+Maximum score: 0.8037622104667707
+Accuracy: 0.9748
+Recall: 0.2667
+F1: 0.4000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 9.105689851808693e-07
+Maximum score: 0.8701938519516111
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 0.1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 6.95066307736416e-07
+Maximum score: 0.8461288071591533
+Accuracy: 0.9623
+Recall: 0.1250
+F1: 0.1818
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.01
+C: 1.0
+============================================================
+Reusing existing C = 1.0 results.
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.01
+C: 10.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 1.512330029127421e-08
+Maximum score: 0.7758581984617773
+Accuracy: 0.9665
+Recall: 0.3125
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 4.887758403642585e-08
+Maximum score: 0.9594859217236861
+Accuracy: 0.9686
+Recall: 0.3125
+F1: 0.4000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 5.753060602304871e-08
+Maximum score: 0.9351891669162571
+Accuracy: 0.9665
+Recall: 0.2500
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 1.0824350088250985e-07
+Maximum score: 0.9770884730648075
+Accuracy: 0.9644
+Recall: 0.2667
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 7.918201299799702e-10
+Maximum score: 0.9476438212861357
+Accuracy: 0.9706
+Recall: 0.3333
+F1: 0.4167
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.9713951256455652e-07
+Maximum score: 0.8561456856461199
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 4.002353270579895e-08
+Maximum score: 0.993020646701888
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.673445887819096e-08
+Maximum score: 0.8020205139424719
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 6.22475180569285e-10
+Maximum score: 0.99142004804185
+Accuracy: 0.9686
+Recall: 0.2000
+F1: 0.2857
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 10.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 4.84988176348694e-09
+Maximum score: 0.9535316178916724
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.01
+C: 100.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 1.2224258223070352e-08
+Maximum score: 0.78142078085432
+Accuracy: 0.9665
+Recall: 0.3125
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 3.03577515066805e-08
+Maximum score: 0.9617819131439574
+Accuracy: 0.9686
+Recall: 0.3125
+F1: 0.4000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 1.0568477856490693e-08
+Maximum score: 0.9341302810318889
+Accuracy: 0.9644
+Recall: 0.2500
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 6.320035288006467e-08
+Maximum score: 0.9783519110272312
+Accuracy: 0.9644
+Recall: 0.2667
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 4.556549863033865e-10
+Maximum score: 0.9588482980277385
+Accuracy: 0.9706
+Recall: 0.3333
+F1: 0.4167
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.343681530311716e-07
+Maximum score: 0.8448271372540485
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 2.3730780936524514e-08
+Maximum score: 0.9934336958093373
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.309488645049254e-08
+Maximum score: 0.8012758908325166
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.5821960901983881e-10
+Maximum score: 0.9950547902032058
+Accuracy: 0.9686
+Recall: 0.2000
+F1: 0.2857
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.01 C 100.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 1.6982679741385724e-09
+Maximum score: 0.960949489664024
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.005
+C: 0.01
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 1.1728825490838488e-05
+Maximum score: 0.6430356341222084
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 3.1274985003783425e-05
+Maximum score: 0.9210793499204561
+Accuracy: 0.9665
+Recall: 0.2500
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: 5.800054208869286e-05
+Maximum score: 0.7988017078025949
+Accuracy: 0.9644
+Recall: 0.1250
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 1.6370103736429553e-05
+Maximum score: 0.862154791168945
+Accuracy: 0.9665
+Recall: 0.2667
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 2.3127244491659358e-05
+Maximum score: 0.8045128310924768
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 4.165581441295456e-05
+Maximum score: 0.7760764289522255
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.705865696533508e-05
+Maximum score: 0.9288913493663977
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.2698638471627059e-05
+Maximum score: 0.9176484097226484
+Accuracy: 0.9748
+Recall: 0.2000
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: 1.7498932167208353e-05
+Maximum score: 0.7290393252241799
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 1.8162826216622923e-05
+Maximum score: 0.8198282805585575
+Accuracy: 0.9665
+Recall: 0.1875
+F1: 0.2727
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.005
+C: 0.1
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 9.188453917791363e-08
+Maximum score: 0.7209215217905762
+Accuracy: 0.9623
+Recall: 0.1875
+F1: 0.2500
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 1.403647915378267e-06
+Maximum score: 0.8663993522877339
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 1.8816187915244555e-06
+Maximum score: 0.7323912072706379
+Accuracy: 0.9707
+Recall: 0.3125
+F1: 0.4167
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 2.1271740181771897e-07
+Maximum score: 0.93158890881097
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 2.8867105908450645e-07
+Maximum score: 0.8018695382261576
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.069301181769334e-06
+Maximum score: 0.7118691344286074
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 5.745790525030781e-07
+Maximum score: 0.9429047038914483
+Accuracy: 0.9665
+Recall: 0.2000
+F1: 0.2727
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 1.7282318658969925e-07
+Maximum score: 0.8931336412737528
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 2.634123128608455e-07
+Maximum score: 0.7998155147601193
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 0.1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 9.858624145851312e-08
+Maximum score: 0.8250140442389859
+Accuracy: 0.9706
+Recall: 0.2500
+F1: 0.3636
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.005
+C: 1.0
+============================================================
+Reusing existing C = 1.0 results.
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.005
+C: 10.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 1.5238262042360289e-09
+Maximum score: 0.8200195591022718
+Accuracy: 0.9582
+Recall: 0.1875
+F1: 0.2308
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 3.305698967885657e-08
+Maximum score: 0.9564249218289432
+Accuracy: 0.9665
+Recall: 0.3125
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 2.5141985608224054e-09
+Maximum score: 0.9968375499669021
+Accuracy: 0.9707
+Recall: 0.3750
+F1: 0.4615
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 11
+Minimum score: 3.00809500306856e-10
+Maximum score: 0.9188825321132921
+Accuracy: 0.9665
+Recall: 0.3333
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 3.267147666000422e-11
+Maximum score: 0.8437432028805523
+Accuracy: 0.9727
+Recall: 0.3333
+F1: 0.4348
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 6.597862265419399e-09
+Maximum score: 0.9686837482864465
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 1.3424011115172174e-10
+Maximum score: 0.9761345453952834
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.6957357245895377e-09
+Maximum score: 0.9193838130066558
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 9.073924991069015e-15
+Maximum score: 0.9999689518431565
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 10.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 2.132328580976723e-12
+Maximum score: 0.9121683823691425
+Accuracy: 0.9686
+Recall: 0.3125
+F1: 0.4000
+
+============================================================
+Logistic Regression Corr 0.99 Clip 0.005
+C: 100.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 11
+Minimum score: 9.002398192757508e-10
+Maximum score: 0.8318463357782557
+Accuracy: 0.9561
+Recall: 0.1875
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 1.778552897167114e-08
+Maximum score: 0.9615776982234251
+Accuracy: 0.9665
+Recall: 0.3125
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 1.3469122090668222e-09
+Maximum score: 0.9981335543158137
+Accuracy: 0.9707
+Recall: 0.3750
+F1: 0.4615
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 11
+Minimum score: 1.6260540124363826e-10
+Maximum score: 0.9231706344965275
+Accuracy: 0.9665
+Recall: 0.3333
+F1: 0.3846
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 1.0006236517204014e-11
+Maximum score: 0.8694328738603466
+Accuracy: 0.9686
+Recall: 0.3333
+F1: 0.4000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 3.795108462527559e-09
+Maximum score: 0.9761657496874419
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 13
+Minimum score: 8.23769303841469e-11
+Maximum score: 0.9775706785995558
+Accuracy: 0.9706
+Recall: 0.4667
+F1: 0.5000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 1.0603350048640573e-09
+Maximum score: 0.9315940010618988
+Accuracy: 0.9665
+Recall: 0.1333
+F1: 0.2000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.4894814949392844e-15
+Maximum score: 0.9999898888252157
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Corr 0.99 Clip 0.005 C 100.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 2.645279221648085e-13
+Maximum score: 0.9267662206409722
+Accuracy: 0.9686
+Recall: 0.3125
+F1: 0.4000
+
+============================================================
+Logistic Regression Clip 0.005
+C: 0.01
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 3
+Minimum score: 8.385265131188295e-06
+Maximum score: 0.652549103031838
+Accuracy: 0.9686
+Recall: 0.1250
+F1: 0.2105
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 2.5358555015054606e-05
+Maximum score: 0.9062525937433856
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: 4.466773377999025e-05
+Maximum score: 0.7741821911278017
+Accuracy: 0.9665
+Recall: 0.1250
+F1: 0.2000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 9
+Minimum score: 1.10219230765362e-05
+Maximum score: 0.858889902384892
+Accuracy: 0.9665
+Recall: 0.2667
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 1.820764861868514e-05
+Maximum score: 0.7934051240548431
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 2.9273007100456303e-05
+Maximum score: 0.7655259435162678
+Accuracy: 0.9748
+Recall: 0.2667
+F1: 0.4000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.9097314435228682e-05
+Maximum score: 0.9192206236104569
+Accuracy: 0.9706
+Recall: 0.1333
+F1: 0.2222
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: 1.1215091155043818e-05
+Maximum score: 0.9098061671385491
+Accuracy: 0.9748
+Recall: 0.2000
+F1: 0.3333
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: 1.5067840910969455e-05
+Maximum score: 0.7420308402070205
+Accuracy: 0.9686
+Recall: 0.0667
+F1: 0.1176
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 1.1509381542749844e-05
+Maximum score: 0.8265761635332252
+Accuracy: 0.9665
+Recall: 0.1875
+F1: 0.2727
+
+============================================================
+Logistic Regression Clip 0.005
+C: 0.1
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 7.53669717929962e-08
+Maximum score: 0.736423480434343
+Accuracy: 0.9623
+Recall: 0.1875
+F1: 0.2500
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 1.7207250740837015e-06
+Maximum score: 0.8743901062741717
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: 2.4065821060571032e-06
+Maximum score: 0.7086897055450267
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 2.0165748771282382e-07
+Maximum score: 0.9216825964819314
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 2.988339501210888e-07
+Maximum score: 0.8147309529253379
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.2002229086880616e-06
+Maximum score: 0.770552132585638
+Accuracy: 0.9748
+Recall: 0.3333
+F1: 0.4545
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 2.748266425436662e-07
+Maximum score: 0.9281423059275795
+Accuracy: 0.9665
+Recall: 0.2000
+F1: 0.2727
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 2.3599427452140413e-07
+Maximum score: 0.8948297811481148
+Accuracy: 0.9706
+Recall: 0.2000
+F1: 0.3000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 3.614429545857351e-07
+Maximum score: 0.8297010946533451
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 0.1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: 1.1622106820588062e-07
+Maximum score: 0.8243512041599715
+Accuracy: 0.9706
+Recall: 0.3125
+F1: 0.4167
+
+============================================================
+Logistic Regression Clip 0.005
+C: 1.0
+============================================================
+Reusing existing C = 1.0 results.
+
+============================================================
+Logistic Regression Clip 0.005
+C: 10.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 6.967760412518348e-10
+Maximum score: 0.8067255263501967
+Accuracy: 0.9582
+Recall: 0.1875
+F1: 0.2308
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 10
+Minimum score: 5.460645059356233e-08
+Maximum score: 0.9865711931652559
+Accuracy: 0.9623
+Recall: 0.2500
+F1: 0.3077
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 2.4461632399495814e-09
+Maximum score: 0.9967679839681544
+Accuracy: 0.9728
+Recall: 0.3750
+F1: 0.4800
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 3.6711792492977834e-10
+Maximum score: 0.9528589579457384
+Accuracy: 0.9644
+Recall: 0.2667
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 1.9002018223305414e-11
+Maximum score: 0.9501841947356625
+Accuracy: 0.9727
+Recall: 0.3333
+F1: 0.4348
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 7
+Minimum score: 1.0835417693751626e-08
+Maximum score: 0.98199398489824
+Accuracy: 0.9706
+Recall: 0.2667
+F1: 0.3636
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 12
+Minimum score: 2.1216171281203768e-10
+Maximum score: 0.9937420276463373
+Accuracy: 0.9769
+Recall: 0.5333
+F1: 0.5926
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: 2.8720312974348174e-09
+Maximum score: 0.8632897589222882
+Accuracy: 0.9665
+Recall: 0.1333
+F1: 0.2000
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 3.206681938143604e-16
+Maximum score: 0.9999858977128497
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 10.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 9.407911020544576e-14
+Maximum score: 0.9291234049408068
+Accuracy: 0.9706
+Recall: 0.2500
+F1: 0.3636
+
+============================================================
+Logistic Regression Clip 0.005
+C: 100.0
+============================================================
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 3.1203586430050606e-10
+Maximum score: 0.8178730871126307
+Accuracy: 0.9603
+Recall: 0.1875
+F1: 0.2400
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 1.0026690180611225e-08
+Maximum score: 0.9939032175887399
+Accuracy: 0.9644
+Recall: 0.2500
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 9
+Minimum score: 5.451888475768615e-10
+Maximum score: 0.9973152075509717
+Accuracy: 0.9728
+Recall: 0.3750
+F1: 0.4800
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: 4.72216159338999e-11
+Maximum score: 0.9759209554270336
+Accuracy: 0.9644
+Recall: 0.2667
+F1: 0.3200
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 9.214133765470621e-12
+Maximum score: 0.9521478767363122
+Accuracy: 0.9769
+Recall: 0.4000
+F1: 0.5217
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 8
+Minimum score: 6.47412692109893e-09
+Maximum score: 0.9926330408343771
+Accuracy: 0.9686
+Recall: 0.2667
+F1: 0.3478
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 14
+Minimum score: 1.175427954495829e-10
+Maximum score: 0.9982386480564963
+Accuracy: 0.9727
+Recall: 0.5333
+F1: 0.5517
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: 2.1223227712577205e-10
+Maximum score: 0.8686986733030193
+Accuracy: 0.9644
+Recall: 0.0667
+F1: 0.1053
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 6
+Minimum score: 4.258840130001222e-16
+Maximum score: 0.9999888980276457
+Accuracy: 0.9644
+Recall: 0.1333
+F1: 0.1905
+/Users/nicolemaing/Documents/CS4375-Final-Project/venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+
+Logistic Regression Clip 0.005 C 100.0 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: 4.024620193545725e-17
+Maximum score: 0.9328366463672159
+Accuracy: 0.9706
+Recall: 0.2500
+F1: 0.3636
+
+Regularization Performance Summary:
+                           Preprocessing      C  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+ Logistic Regression Corr 0.99 Clip 0.01  10.00         0.9690          0.5407       0.2992   0.3806        0.9238                  0.4229  46  40 108 4579
+ Logistic Regression Corr 0.99 Clip 0.01 100.00         0.9688          0.5351       0.2992   0.3793        0.9220                  0.4249  46  41 108 4578
+Logistic Regression Corr 0.99 Clip 0.005  10.00         0.9677          0.4955       0.2921   0.3632        0.9155                  0.4246  45  45 109 4574
+Logistic Regression Corr 0.99 Clip 0.005 100.00         0.9673          0.4869       0.2921   0.3598        0.9131                  0.4218  45  47 109 4572
+ Logistic Regression Corr 0.99 Clip 0.01   1.00         0.9696          0.5853       0.2604   0.3496        0.9305                  0.4306  40  31 114 4588
+Logistic Regression Corr 0.99 Clip 0.005   1.00         0.9684          0.5192       0.2662   0.3486        0.9271                  0.4309  41  38 113 4581
+          Logistic Regression Clip 0.005  10.00         0.9679          0.5030       0.2729   0.3484        0.9153                  0.4260  42  41 112 4578
+          Logistic Regression Clip 0.005   1.00         0.9679          0.5173       0.2662   0.3460        0.9272                  0.4302  41  40 113 4579
+          Logistic Regression Clip 0.005 100.00         0.9679          0.4916       0.2729   0.3441        0.9130                  0.4235  42  41 112 4578
+          Logistic Regression Clip 0.005   0.10         0.9692          0.5557       0.2333   0.3264        0.9322                  0.4308  36  29 118 4590
+Logistic Regression Corr 0.99 Clip 0.005   0.10         0.9696          0.5869       0.2267   0.3218        0.9302                  0.4251  35  26 119 4593
+ Logistic Regression Corr 0.99 Clip 0.01   0.10         0.9690          0.5788       0.2021   0.2940        0.9307                  0.4287  31  25 123 4594
+          Logistic Regression Clip 0.005   0.01         0.9690          0.5983       0.1754   0.2628        0.9297                  0.4224  27  21 127 4598
+Logistic Regression Corr 0.99 Clip 0.005   0.01         0.9682          0.5261       0.1621   0.2402        0.9285                  0.4217  25  23 129 4596
+ Logistic Regression Corr 0.99 Clip 0.01   0.01         0.9679          0.5122       0.1492   0.2216        0.9317                  0.4192  23  22 131 4597
+
+Best C per preprocessing configuration:
+                           Preprocessing    C  Accuracy_mean  Precision_mean  Recall_mean  F1_mean  ROC-AUC_mean  Average Precision_mean  TP  FP  FN   TN
+ Logistic Regression Corr 0.99 Clip 0.01 10.0         0.9690          0.5407       0.2992   0.3806        0.9238                  0.4229  46  40 108 4579
+Logistic Regression Corr 0.99 Clip 0.005 10.0         0.9677          0.4955       0.2921   0.3632        0.9155                  0.4246  45  45 109 4574
+          Logistic Regression Clip 0.005 10.0         0.9679          0.5030       0.2729   0.3484        0.9153                  0.4260  42  41 112 4578
+
+Best overall configuration:
+Model                     Logistic Regression Corr 0.99 Clip 0.01 C 10.0
+Preprocessing                    Logistic Regression Corr 0.99 Clip 0.01
+C                                                                   10.0
+Accuracy_mean                                                   0.968993
+Accuracy_std                                                    0.002917
+Precision_mean                                                  0.540672
+Precision_std                                                   0.079745
+Recall_mean                                                     0.299167
+Recall_std                                                       0.07267
+F1_mean                                                         0.380634
+F1_std                                                          0.064712
+ROC-AUC_mean                                                    0.923782
+ROC-AUC_std                                                     0.030122
+Average Precision_mean                                          0.422932
+Average Precision_std                                           0.086243
+TN                                                                  4579
+FP                                                                    40
+FN                                                                   108
+TP                                                                    46
+
+All Logistic Regression regularization experiments completed.
