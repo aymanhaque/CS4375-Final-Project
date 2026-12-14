@@ -1,0 +1,21 @@
+{
+  "unscaled": {
+    "scale": false
+  },
+  "corr_0_99": {
+    "correlation_threshold": 0.99
+  },
+  "clip_0_01": {
+    "clipping": [
+      0.01,
+      0.99
+    ]
+  },
+  "corr_0_99_clip_0_01": {
+    "correlation_threshold": 0.99,
+    "clipping": [
+      0.01,
+      0.99
+    ]
+  }
+}

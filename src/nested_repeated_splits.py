@@ -3,6 +3,10 @@
 For each split, settings and thresholds are chosen with 5-fold cross-validation
 on that split's training data only. The split's test set is used once, at the end.
 """
+from argparse import ArgumentParser
+import json
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from sklearn.base import clone
@@ -16,10 +20,11 @@ import src.analyze_random_forest as rf
 from models.naive_bayes import create_naive_bayes
 from models.linear_regression_optimized import create_optimized_linear_regression
 from src.evaluate_final_models import get_scores
+from src.classifier_experiments import CLASSIFIERS, build_classifier, check_thresholds
 from src.repeated_splits import SPLIT_SEEDS, load_full_dataset
 from src.metrics import evaluate_model
 from src.experiment_utils import (
-    TABLES_DIR, RANKING_COLUMNS, evaluate_thresholds, summarize_results
+    TABLES_DIR, RANKING_COLUMNS, classify_threshold, evaluate_thresholds, summarize_results
 )
 
 INNER_FOLDS = 5
@@ -96,6 +101,25 @@ MODEL_FAMILIES = [
 ]
 
 
+def read_nested_families(path):
+    config = json.loads(path.read_text())
+    if not isinstance(config, dict) or set(config) != set(CLASSIFIERS):
+        raise ValueError("Nested settings must specify mlp, svm, and xgb.")
+    families = []
+    for family, (name, _, score_type, default) in CLASSIFIERS.items():
+        choice = config[family]
+        if not isinstance(choice, dict) or set(choice) != {"candidates", "thresholds"}:
+            raise ValueError(f"{family} requires candidates and thresholds.")
+        check_thresholds(choice["thresholds"], score_type)
+        if not isinstance(choice["candidates"], dict) or not choice["candidates"]:
+            raise ValueError(f"{family} requires named candidate settings.")
+        candidates = [(label, build_classifier(family, settings))
+                      for label, settings in choice["candidates"].items()]
+        thresholds = sorted({default, *choice["thresholds"]})
+        families.append((name, candidates, score_type, thresholds))
+    return families
+
+
 # --------------------------------------------------
 # 2. Inner cross-validation on one split's training data
 # --------------------------------------------------
@@ -137,6 +161,14 @@ def choose_settings(candidates, score_type, thresholds, X, y):
 # --------------------------------------------------
 
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--nested-config", type=Path, help="Approved candidate settings and cutoffs")
+    args = parser.parse_args()
+    families = MODEL_FAMILIES
+    prefix = ""
+    if args.nested_config:
+        families = [*families, *read_nested_families(args.nested_config)]
+        prefix = "combined_"
     X, y = load_full_dataset()
     results = []
 
@@ -157,7 +189,7 @@ def main():
                         "Chosen Settings": "None", "Chosen Threshold": 0.5,
                         "Inner CV F1": np.nan, **metrics})
 
-        for family, candidates, score_type, thresholds in MODEL_FAMILIES:
+        for family, candidates, score_type, thresholds in families:
             label, threshold, inner_f1, model = choose_settings(
                 candidates, score_type, thresholds, X_train, y_train
             )
@@ -165,7 +197,7 @@ def main():
             # Train once on the whole training split, test once
             fitted = clone(model).fit(X_train, y_train)
             scores = get_scores(fitted, X_test, score_type)
-            metrics = evaluate_model(y_test, (scores >= threshold).astype(int), scores)
+            metrics = evaluate_model(y_test, classify_threshold(scores, threshold, score_type), scores)
 
             results.append({"Model": family, "Split Seed": seed,
                             "Chosen Settings": label, "Chosen Threshold": threshold,
@@ -175,11 +207,11 @@ def main():
                   f"inner F1: {inner_f1:.4f}  test F1: {metrics['F1']:.4f}")
 
     results = pd.DataFrame(results)
-    assert len(results) == (len(MODEL_FAMILIES) + 1) * len(SPLIT_SEEDS)
-    results.to_csv(TABLES_DIR / "nested_split_results.csv", index=False)
+    assert len(results) == (len(families) + 1) * len(SPLIT_SEEDS)
+    results.to_csv(TABLES_DIR / f"{prefix}nested_split_results.csv", index=False)
 
     summary = summarize_results(results, ["Model"])
-    summary.to_csv(TABLES_DIR / "nested_split_summary.csv", index=False)
+    summary.to_csv(TABLES_DIR / f"{prefix}nested_split_summary.csv", index=False)
 
     columns = ["Model", "F1_mean", "F1_std", "Recall_mean", "Precision_mean",
                "ROC-AUC_mean", "Average Precision_mean", "Average Precision_std"]
@@ -191,7 +223,7 @@ def main():
                .groupby(["Model", "Chosen Settings"]).size()
                .rename("Times Chosen").reset_index()
                .sort_values(["Model", "Times Chosen"], ascending=[True, False]))
-    choices.to_csv(TABLES_DIR / "nested_split_choices.csv", index=False)
+    choices.to_csv(TABLES_DIR / f"{prefix}nested_split_choices.csv", index=False)
     print("\nSETTINGS CHOSEN ACROSS SPLITS")
     print(choices.to_string(index=False))
 

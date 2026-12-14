@@ -35,7 +35,7 @@ def model_filename(model_name):
 def model_settings(model):
     """Return every setting of the model as plain text, so it can be saved and compared."""
     params = model.get_params(deep=True)
-    return json.loads(json.dumps(params, default=str, sort_keys=True))
+    return json.loads(json.dumps(params, default=str, sort_keys=True), parse_constant=str)
 
 
 def load_saved_results(model_name):
@@ -71,6 +71,13 @@ def verify_predictions(predictions, y, probability=False):
 
     if probability:
         assert predictions["Score"].between(0, 1).all()
+
+
+def classify_threshold(scores, threshold, score_type):
+    """Use the LinearSVC tie rule for decision scores."""
+    if score_type == "Decision Score":
+        return (scores > threshold).astype(int)
+    return (scores >= threshold).astype(int)
 
 
 def summarize_results(results, group_columns):
@@ -109,18 +116,18 @@ def evaluate_thresholds(
         scores = data["Score"].to_numpy()
 
         default_threshold = (
-            0 if score_type == "Log Odds" else 0.5
+            0 if score_type in {"Log Odds", "Decision Score"} else 0.5
         )
 
         ranking = evaluate_model(
             actual,
-            (scores >= default_threshold).astype(int),
+            classify_threshold(scores, default_threshold, score_type),
             scores
         )
 
         for threshold in thresholds:
 
-            predicted = (scores >= threshold).astype(int)
+            predicted = classify_threshold(scores, threshold, score_type)
 
             tp = int(((actual == 1) & (predicted == 1)).sum())
             fp = int(((actual == 0) & (predicted == 1)).sum())
@@ -193,7 +200,8 @@ def save_comparison(summary, filename, title, columns=None):
 
 
 def get_results(name, model, X, y, reuse=True,
-                regression=False):
+                regression=False, *, trainer=None, cache_context=None,
+                score_type=None):
 
     from src.run_experiments import run_cross_validation
 
@@ -206,6 +214,8 @@ def get_results(name, model, X, y, reuse=True,
 
     settings_path = SETTINGS_DIR / f"{filename}.json"
     current_settings = model_settings(model)
+    if cache_context is not None:
+        current_settings = {"estimator": current_settings, **cache_context}
 
     saved_settings = None
     if settings_path.exists():
@@ -230,7 +240,8 @@ def get_results(name, model, X, y, reuse=True,
             X=X,
             y=y,
             model_name=name,
-            regression=regression
+            regression=regression,
+            trainer=trainer,
         )
 
         SETTINGS_DIR.mkdir(parents=True, exist_ok=True)
@@ -240,7 +251,10 @@ def get_results(name, model, X, y, reuse=True,
         
     verify_predictions(
         predictions, y,
-        probability=not regression
+        probability=(
+            not regression and hasattr(model, "predict_proba")
+            if score_type is None else score_type == "Probability"
+        ),
     )
 
     assert len(folds) == 10

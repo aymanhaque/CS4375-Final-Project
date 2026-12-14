@@ -5,31 +5,39 @@ For every pair of models, McNemar's test asks: when the two models disagree
 chance would explain?
 """
 from itertools import combinations
+import json
 
+import numpy as np
 import pandas as pd
 from scipy.stats import binomtest
 
-from src.evaluate_final_models import get_final_models
-from src.experiment_utils import TABLES_DIR, PREDICTIONS_DIR, model_filename
+from src.evaluate_final_models import final_config_parser, get_final_models, read_final_config
+from src.experiment_utils import TABLES_DIR, PREDICTIONS_DIR, SETTINGS_DIR, model_filename
 
 ALPHA = 0.05
 
 
-def load_test_predictions():
+def load_test_predictions(config=None):
     """Load each final model's saved test predictions, one column per model."""
     correct = {}
     actual = None
 
-    for name, *_ in get_final_models():
+    prefix = "combined_" if config is not None else ""
+    for name, *_ in get_final_models(config):
         predictions = pd.read_csv(
-            PREDICTIONS_DIR / f"{model_filename(name)}_test_predictions.csv"
+            PREDICTIONS_DIR / f"{prefix}{model_filename(name)}_test_predictions.csv"
         ).sort_values("Row")
 
+        if not np.array_equal(predictions["Row"].to_numpy(), np.arange(len(predictions))):
+            raise ValueError(f"Missing or duplicated test row IDs for {name}.")
+        if not predictions["Actual"].isin([0, 1]).all() or not predictions["Predicted"].isin([0, 1]).all():
+            raise ValueError(f"Invalid binary labels for {name}.")
         if actual is None:
             actual = predictions["Actual"].to_numpy()
 
         # Every model must be scored on the same companies in the same order
-        assert (predictions["Actual"].to_numpy() == actual).all()
+        if not np.array_equal(predictions["Actual"].to_numpy(), actual):
+            raise ValueError(f"Test observations do not match for {name}.")
 
         correct[name] = (predictions["Predicted"] == predictions["Actual"]).to_numpy()
 
@@ -89,7 +97,14 @@ def compare_all_pairs(correct, subset_name):
 
 
 def main():
-    correct, actual = load_test_predictions()
+    args = final_config_parser(__doc__).parse_args()
+    config = read_final_config(args.final_config) if args.final_config else None
+    prefix = "combined_" if config is not None else ""
+    if config is not None:
+        manifest = SETTINGS_DIR / "combined_final_test.json"
+        if not manifest.exists() or json.loads(manifest.read_text()) != config:
+            raise ValueError("Run the held-out evaluation with this approved configuration first.")
+    correct, actual = load_test_predictions(config)
 
     print("Test companies:", len(actual), "| bankrupt:", int(actual.sum()))
     print("\nCorrect predictions per model:")
@@ -109,7 +124,7 @@ def main():
         ignore_index=True,
     )
 
-    results.to_csv(TABLES_DIR / "mcnemar_results.csv", index=False)
+    results.to_csv(TABLES_DIR / f"{prefix}mcnemar_results.csv", index=False)
 
     for name, _ in subsets:
         print(f"\nMCNEMAR'S TEST: {name.upper()} COMPANIES")

@@ -1,0 +1,24 @@
+{
+  "mlp": {
+    "settings": {
+      "clipping": [
+        0.01,
+        0.99
+      ]
+    },
+    "threshold": 0.2
+  },
+  "svm": {
+    "settings": {},
+    "threshold": -0.5
+  },
+  "xgb": {
+    "settings": {
+      "clipping": [
+        0.01,
+        0.99
+      ]
+    },
+    "threshold": 0.65
+  }
+}

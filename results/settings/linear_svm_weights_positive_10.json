@@ -1,0 +1,53 @@
+{
+  "cv": {
+    "n_splits": 10,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "estimator": {
+    "linearsvc": "LinearSVC(class_weight={0: 1, 1: 10}, random_state=42)",
+    "linearsvc__C": 1.0,
+    "linearsvc__class_weight": {
+      "0": 1,
+      "1": 10
+    },
+    "linearsvc__dual": "auto",
+    "linearsvc__fit_intercept": true,
+    "linearsvc__intercept_scaling": 1,
+    "linearsvc__loss": "squared_hinge",
+    "linearsvc__max_iter": 1000,
+    "linearsvc__multi_class": "ovr",
+    "linearsvc__penalty": "l2",
+    "linearsvc__random_state": 42,
+    "linearsvc__tol": 0.0001,
+    "linearsvc__verbose": 0,
+    "memory": null,
+    "standardscaler": "StandardScaler()",
+    "standardscaler__copy": true,
+    "standardscaler__with_mean": true,
+    "standardscaler__with_std": true,
+    "steps": [
+      [
+        "standardscaler",
+        "StandardScaler()"
+      ],
+      [
+        "linearsvc",
+        "LinearSVC(class_weight={0: 1, 1: 10}, random_state=42)"
+      ]
+    ],
+    "transform_input": [
+      "X_val"
+    ],
+    "verbose": false
+  },
+  "estimator_class": "LinearSVC",
+  "score_type": "Decision Score",
+  "settings": {
+    "class_weight": {
+      "0": 1,
+      "1": 10
+    }
+  },
+  "train_csv_sha256": "521ef237cc91cef48f5d962aae4eb0001b486522336068ac3ffe951eda39b093"
+}

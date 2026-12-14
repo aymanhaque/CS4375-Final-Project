@@ -1,0 +1,239 @@
+
+Training Dataset
+Shape: (4773, 94)
+
+Class distribution:
+Bankrupt?
+0    4619
+1     154
+Name: count, dtype: int64
+
+Class percentages:
+Bankrupt?
+0    96.773518
+1     3.226482
+Name: proportion, dtype: float64
+
+Running: Linear SVM hyperparameters c_0_01
+
+Linear SVM hyperparameters c_0_01 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: -2.360309042684953
+Maximum score: 639635425.6127052
+Accuracy: 0.9707
+Recall: 0.1875
+F1: 0.3000
+
+Linear SVM hyperparameters c_0_01 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 4
+Minimum score: -42.676051932689106
+Maximum score: 0.28660084580698797
+Accuracy: 0.9623
+Recall: 0.0625
+F1: 0.1000
+
+Linear SVM hyperparameters c_0_01 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 1
+Minimum score: -2.31344183024563
+Maximum score: 0.0704832269848461
+Accuracy: 0.9686
+Recall: 0.0625
+F1: 0.1176
+
+Linear SVM hyperparameters c_0_01 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: -2.0197830342722454
+Maximum score: 3.351730310364497
+Accuracy: 0.9623
+Recall: 0.0667
+F1: 0.1000
+
+Linear SVM hyperparameters c_0_01 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -2.230012411022164
+Maximum score: 1.4249117629952481
+Accuracy: 0.9665
+Recall: 0.0667
+F1: 0.1111
+
+Linear SVM hyperparameters c_0_01 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -455382297.6644593
+Maximum score: 55.05093326556302
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Linear SVM hyperparameters c_0_01 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -1.7541451568054243
+Maximum score: 0.6078258523080264
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Linear SVM hyperparameters c_0_01 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 3
+Minimum score: -2.925716970628791
+Maximum score: 4.651699803118638
+Accuracy: 0.9748
+Recall: 0.2000
+F1: 0.3333
+
+Linear SVM hyperparameters c_0_01 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -1.99513043390524
+Maximum score: 0.18394368948772266
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear SVM hyperparameters c_0_01 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 5
+Minimum score: -4.838220651838245
+Maximum score: 0.3032754711543646
+Accuracy: 0.9644
+Recall: 0.1250
+F1: 0.1905
+
+Running: Linear SVM hyperparameters c_0_1
+
+Linear SVM hyperparameters c_0_1 - Fold 1
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 7
+Minimum score: -3.901557613361307
+Maximum score: 1501977765.950815
+Accuracy: 0.9686
+Recall: 0.2500
+F1: 0.3478
+
+Linear SVM hyperparameters c_0_1 - Fold 2
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 6
+Minimum score: -29.37427103900836
+Maximum score: 0.5578929411547906
+Accuracy: 0.9582
+Recall: 0.0625
+F1: 0.0909
+
+Linear SVM hyperparameters c_0_1 - Fold 3
+Training size: 4295
+Validation size: 478
+Actual bankrupt: 16
+Predicted bankrupt: 2
+Minimum score: -4.114326209911194
+Maximum score: 0.2512517167678545
+Accuracy: 0.9707
+Recall: 0.1250
+F1: 0.2222
+
+Linear SVM hyperparameters c_0_1 - Fold 4
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 10
+Minimum score: -3.7434062305650793
+Maximum score: 4.48784932769679
+Accuracy: 0.9560
+Recall: 0.1333
+F1: 0.1600
+
+Linear SVM hyperparameters c_0_1 - Fold 5
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 2
+Minimum score: -5.439535090035274
+Maximum score: 2.007828235646963
+Accuracy: 0.9644
+Recall: 0.0000
+F1: 0.0000
+
+Linear SVM hyperparameters c_0_1 - Fold 6
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 5
+Minimum score: -725384554.3777173
+Maximum score: 0.6884383310505222
+Accuracy: 0.9748
+Recall: 0.2667
+F1: 0.4000
+
+Linear SVM hyperparameters c_0_1 - Fold 7
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -3.606168095591384
+Maximum score: 0.7975472271699899
+Accuracy: 0.9686
+Recall: 0.1333
+F1: 0.2105
+
+Linear SVM hyperparameters c_0_1 - Fold 8
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 4
+Minimum score: -4.791509676093226
+Maximum score: 4.078678172504476
+Accuracy: 0.9727
+Recall: 0.2000
+F1: 0.3158
+
+Linear SVM hyperparameters c_0_1 - Fold 9
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 15
+Predicted bankrupt: 1
+Minimum score: -3.182063840874633
+Maximum score: 0.5124571323815681
+Accuracy: 0.9665
+Recall: 0.0000
+F1: 0.0000
+
+Linear SVM hyperparameters c_0_1 - Fold 10
+Training size: 4296
+Validation size: 477
+Actual bankrupt: 16
+Predicted bankrupt: 8
+Minimum score: -16.635489047090484
+Maximum score: 0.8306176729447114
+Accuracy: 0.9623
+Recall: 0.1875
+F1: 0.2500

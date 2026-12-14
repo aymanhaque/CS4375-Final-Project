@@ -1,0 +1,8 @@
+{
+  "unweighted": {
+    "scale_pos_weight": 1
+  },
+  "positive_10": {
+    "scale_pos_weight": 10
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "mlp": {
+    "candidates": {
+      "original": {},
+      "clipped": {
+        "clipping": [
+          0.01,
+          0.99
+        ]
+      },
+      "two_layers": {
+        "hidden_layer_sizes": [
+          16,
+          8
+        ]
+      }
+    },
+    "thresholds": [
+      0.2,
+      0.35,
+      0.5,
+      0.65
+    ]
+  },
+  "svm": {
+    "candidates": {
+      "original": {},
+      "positive_weight_10": {
+        "class_weight": {
+          "0": 1,
+          "1": 10
+        }
+      },
+      "correlation_and_clipping": {
+        "correlation_threshold": 0.99,
+        "clipping": [
+          0.01,
+          0.99
+        ]
+      }
+    },
+    "thresholds": [
+      -0.5,
+      -0.25,
+      0.0,
+      0.25
+    ]
+  },
+  "xgb": {
+    "candidates": {
+      "original": {},
+      "clipped": {
+        "clipping": [
+          0.01,
+          0.99
+        ]
+      },
+      "depth_5": {
+        "max_depth": 5
+      }
+    },
+    "thresholds": [
+      0.25,
+      0.35,
+      0.5,
+      0.65
+    ]
+  }
+}

@@ -1,4 +1,6 @@
 """Experiment 21: Evaluate selected models on held-out test data."""
+from argparse import ArgumentParser
+import json
 from pathlib import Path
 import sys
 
@@ -20,9 +22,12 @@ from models.naive_bayes_optimized import create_optimized_naive_bayes
 from models.random_forest import create_random_forest
 
 from src.metrics import evaluate_model
+from src.classifier_experiments import CLASSIFIERS, build_classifier, check_thresholds
 from src.experiment_utils import (
     TABLES_DIR,
     PREDICTIONS_DIR,
+    SETTINGS_DIR,
+    classify_threshold,
     model_filename
 )
 
@@ -42,6 +47,9 @@ def get_scores(model, X, score_type):
         elif score_type == "Probability":
             scores = model.predict_proba(X)[:, 1]
 
+        elif score_type == "Decision Score":
+            scores = model.decision_function(X)
+
         else:
             raise ValueError(f"Unknown score type: {score_type}")
 
@@ -56,7 +64,27 @@ def get_scores(model, X, score_type):
     return scores
 
 
-def get_final_models():
+def read_final_config(path):
+    config = json.loads(path.read_text())
+    if not isinstance(config, dict) or set(config) != set(CLASSIFIERS):
+        raise ValueError("The approved configuration must specify mlp, svm, and xgb.")
+    for family, choice in config.items():
+        if not isinstance(choice, dict) or set(choice) != {"settings", "threshold"}:
+            raise ValueError(f"{family} requires settings and threshold.")
+        if not isinstance(choice["settings"], dict):
+            raise ValueError(f"{family} settings must be an object.")
+        check_thresholds([choice["threshold"]], CLASSIFIERS[family][2])
+    return config
+
+
+def final_config_parser(description):
+    parser = ArgumentParser(description=description)
+    parser.add_argument("--final-config", type=Path,
+                        help="User-approved JSON settings and thresholds for mlp, svm, and xgb")
+    return parser
+
+
+def get_final_models(config=None):
  # Final configurations selected through cross-validation
     """Return configurations selected through cross-validation."""
 
@@ -119,10 +147,25 @@ def get_final_models():
         )
     ]
 
+    if config is not None:
+        for family, (name, _, score_type, _) in CLASSIFIERS.items():
+            choice = config[family]
+            models.append((name, build_classifier(family, choice["settings"]),
+                           score_type, choice["threshold"]))
     return models
+
 
 def main():
     """Train selected models and evaluate held-out test performance."""
+    args = final_config_parser(__doc__).parse_args()
+    config = read_final_config(args.final_config) if args.final_config else None
+    models = get_final_models(config)
+    prefix = "combined_" if config is not None else ""
+    manifest = SETTINGS_DIR / "combined_final_test.json"
+    if config is not None:
+        # A partial rerun must never look like a completed held-out evaluation.
+        manifest.unlink(missing_ok=True)
+
     # Load the shared training and testing datasets
     data_dir = PROJECT_ROOT / "data"
 
@@ -153,7 +196,6 @@ def main():
    
     TABLES_DIR.mkdir(parents=True, exist_ok=True)
     PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
-    models = get_final_models()
 
     results = []
 
@@ -169,8 +211,8 @@ def main():
         train_scores = get_scores(model, X_train, score_type)
         test_scores = get_scores(model, X_test, score_type)
 
-        train_pred = (train_scores >= threshold).astype(int)
-        test_pred = (test_scores >= threshold).astype(int)
+        train_pred = classify_threshold(train_scores, threshold, score_type)
+        test_pred = classify_threshold(test_scores, threshold, score_type)
 
         # Calculate evaluation metrics
         metrics = evaluate_model(
@@ -203,7 +245,7 @@ def main():
 
         predictions.to_csv(
             PREDICTIONS_DIR /
-            f"{model_filename(name)}_test_predictions.csv",
+            f"{prefix}{model_filename(name)}_test_predictions.csv",
             index=False
         )
 
@@ -218,9 +260,12 @@ def main():
     ).reset_index(drop=True)
 
     summary.to_csv(
-        TABLES_DIR / "nicole_final_test_comparison.csv",
+        TABLES_DIR / ("combined_final_test_comparison.csv" if prefix else "nicole_final_test_comparison.csv"),
         index=False
     )
+    if config is not None:
+        SETTINGS_DIR.mkdir(parents=True, exist_ok=True)
+        manifest.write_text(json.dumps(config, indent=2, sort_keys=True) + "\n")
 
     print("\nFINAL HELD-OUT TEST COMPARISON")
 

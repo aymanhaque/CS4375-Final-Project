@@ -1,0 +1,85 @@
+Companies,Model A,Model B,A Right B Wrong,B Right A Wrong,p-value,Holm p-value,Significant
+All,Majority Baseline,Linear Regression,48,34,0.15067520762630385,1.0,False
+All,Majority Baseline,Logistic Regression,56,32,0.013750385738502912,0.30250848624706406,False
+All,Majority Baseline,Gaussian Naive Bayes,84,39,6.099636236844476e-05,0.001707898146316453,True
+All,Majority Baseline,Random Forest,55,35,0.04459752462791592,0.8027554433024866,False
+All,Majority Baseline,MLP,66,35,0.002653786057228506,0.06634465143071265,False
+All,Majority Baseline,Linear SVM,52,29,0.013999473719986937,0.30250848624706406,False
+All,Majority Baseline,XGBoost,44,34,0.3081682319436807,1.0,False
+All,Linear Regression,Logistic Regression,33,23,0.2288055412343561,1.0,False
+All,Linear Regression,Gaussian Naive Bayes,47,16,0.00011705541630032304,0.0030434408238083992,True
+All,Linear Regression,Random Forest,31,25,0.5044037600228255,1.0,False
+All,Linear Regression,MLP,43,26,0.05328936381651365,0.905919184880732,False
+All,Linear Regression,Linear SVM,24,15,0.19959086691960698,1.0,False
+All,Linear Regression,XGBoost,25,29,0.6834892282353371,1.0,False
+All,Logistic Regression,Gaussian Naive Bayes,45,24,0.015432297453701269,0.30864594907402537,False
+All,Logistic Regression,Random Forest,27,31,0.6940040940761318,1.0,False
+All,Logistic Regression,MLP,33,26,0.43499280512215344,1.0,False
+All,Logistic Regression,Linear SVM,25,26,1.0,1.0,False
+All,Logistic Regression,XGBoost,23,37,0.09246098107292373,1.0,False
+All,Gaussian Naive Bayes,Random Forest,22,47,0.0035448128470210523,0.08507550832850526,False
+All,Gaussian Naive Bayes,MLP,32,46,0.14053828626952242,1.0,False
+All,Gaussian Naive Bayes,Linear SVM,27,49,0.01544026202090637,0.30864594907402537,False
+All,Gaussian Naive Bayes,XGBoost,22,57,0.00010259635179423318,0.002770101498444296,True
+All,Random Forest,MLP,32,21,0.16897782228771874,1.0,False
+All,Random Forest,Linear SVM,30,27,0.7913664277791806,1.0,False
+All,Random Forest,XGBoost,8,18,0.07551869750022888,1.0,False
+All,MLP,Linear SVM,27,35,0.37415171240479483,1.0,False
+All,MLP,XGBoost,18,39,0.0075081755341502,0.17268803728545462,False
+All,Linear SVM,XGBoost,18,31,0.08543313315739454,1.0,False
+Bankrupt only,Majority Baseline,Linear Regression,0,34,1.1641532182693481e-10,2.9103830456733704e-09,True
+Bankrupt only,Majority Baseline,Logistic Regression,0,32,4.656612873077393e-10,1.0710209608078003e-08,True
+Bankrupt only,Majority Baseline,Gaussian Naive Bayes,0,39,3.637978807091713e-12,1.0186340659856796e-10,True
+Bankrupt only,Majority Baseline,Random Forest,0,35,5.820766091346741e-11,1.57160684466362e-09,True
+Bankrupt only,Majority Baseline,MLP,0,35,5.820766091346741e-11,1.57160684466362e-09,True
+Bankrupt only,Majority Baseline,Linear SVM,0,29,3.725290298461914e-09,8.195638656616211e-08,True
+Bankrupt only,Majority Baseline,XGBoost,0,34,1.1641532182693481e-10,2.9103830456733704e-09,True
+Bankrupt only,Linear Regression,Logistic Regression,9,7,0.803619384765625,1.0,False
+Bankrupt only,Linear Regression,Gaussian Naive Bayes,3,8,0.2265625,1.0,False
+Bankrupt only,Linear Regression,Random Forest,6,7,1.0,1.0,False
+Bankrupt only,Linear Regression,MLP,6,7,1.0,1.0,False
+Bankrupt only,Linear Regression,Linear SVM,7,2,0.1796875,1.0,False
+Bankrupt only,Linear Regression,XGBoost,7,7,1.0,1.0,False
+Bankrupt only,Logistic Regression,Gaussian Naive Bayes,3,10,0.09228515625,1.0,False
+Bankrupt only,Logistic Regression,Random Forest,6,9,0.6072387695312499,1.0,False
+Bankrupt only,Logistic Regression,MLP,6,9,0.6072387695312499,1.0,False
+Bankrupt only,Logistic Regression,Linear SVM,8,5,0.5810546875,1.0,False
+Bankrupt only,Logistic Regression,XGBoost,6,8,0.79052734375,1.0,False
+Bankrupt only,Gaussian Naive Bayes,Random Forest,9,5,0.4239501953125,1.0,False
+Bankrupt only,Gaussian Naive Bayes,MLP,7,3,0.34375,1.0,False
+Bankrupt only,Gaussian Naive Bayes,Linear SVM,12,2,0.012939453125,0.271728515625,False
+Bankrupt only,Gaussian Naive Bayes,XGBoost,9,4,0.266845703125,1.0,False
+Bankrupt only,Random Forest,MLP,5,5,1.0,1.0,False
+Bankrupt only,Random Forest,Linear SVM,9,3,0.14599609375,1.0,False
+Bankrupt only,Random Forest,XGBoost,3,2,1.0,1.0,False
+Bankrupt only,MLP,Linear SVM,9,3,0.14599609375,1.0,False
+Bankrupt only,MLP,XGBoost,6,5,1.0,1.0,False
+Bankrupt only,Linear SVM,XGBoost,3,8,0.2265625,1.0,False
+Healthy only,Majority Baseline,Linear Regression,48,0,7.105427357601002e-15,1.6342482922482304e-13,True
+Healthy only,Majority Baseline,Logistic Regression,56,0,2.7755575615628914e-17,7.216449660063518e-16,True
+Healthy only,Majority Baseline,Gaussian Naive Bayes,84,0,1.0339757656912846e-25,2.895132143935597e-24,True
+Healthy only,Majority Baseline,Random Forest,55,0,5.551115123125783e-17,1.3877787807814457e-15,True
+Healthy only,Majority Baseline,MLP,66,0,2.710505431213761e-20,7.318364664277155e-19,True
+Healthy only,Majority Baseline,Linear SVM,52,0,4.440892098500626e-16,1.0658141036401503e-14,True
+Healthy only,Majority Baseline,XGBoost,44,0,1.1368683772161603e-13,2.5011104298755527e-12,True
+Healthy only,Linear Regression,Logistic Regression,24,16,0.26818725105476915,1.0,False
+Healthy only,Linear Regression,Gaussian Naive Bayes,44,8,4.0393217393130953e-07,8.4825756525575e-06,True
+Healthy only,Linear Regression,Random Forest,25,18,0.3603776529357674,1.0,False
+Healthy only,Linear Regression,MLP,37,19,0.022241389472860106,0.3336208420929016,False
+Healthy only,Linear Regression,Linear SVM,17,13,0.5846647117286922,1.0,False
+Healthy only,Linear Regression,XGBoost,18,22,0.6358280026288412,1.0,False
+Healthy only,Logistic Regression,Gaussian Naive Bayes,42,14,0.00023444586091919684,0.003985579635626346,True
+Healthy only,Logistic Regression,Random Forest,21,22,1.0,1.0,False
+Healthy only,Logistic Regression,MLP,27,17,0.17417114727072658,1.0,False
+Healthy only,Logistic Regression,Linear SVM,17,21,0.6271025701571489,1.0,False
+Healthy only,Logistic Regression,XGBoost,17,29,0.10380535550410741,1.0,False
+Healthy only,Gaussian Naive Bayes,Random Forest,13,42,0.00011361060320691506,0.002044990857724471,True
+Healthy only,Gaussian Naive Bayes,MLP,25,43,0.038460053348927506,0.49998069353605756,False
+Healthy only,Gaussian Naive Bayes,Linear SVM,15,47,5.778372004920304e-05,0.0010978906809348578,True
+Healthy only,Gaussian Naive Bayes,XGBoost,13,53,7.237175237417024e-07,1.4474350474834047e-05,True
+Healthy only,Random Forest,MLP,27,16,0.12628947438543037,1.0,False
+Healthy only,Random Forest,Linear SVM,21,24,0.765991824244793,1.0,False
+Healthy only,Random Forest,XGBoost,5,16,0.02660369873046875,0.3724517822265625,False
+Healthy only,MLP,Linear SVM,18,32,0.06490864707227217,0.7789037648672661,False
+Healthy only,MLP,XGBoost,12,34,0.0016414913408482334,0.026263861453571735,True
+Healthy only,Linear SVM,XGBoost,15,23,0.2558750795433298,1.0,False

@@ -1,0 +1,106 @@
+Test companies: 2046 | bankrupt: 66
+
+Correct predictions per model:
+Majority Baseline       1980
+Linear Regression       1966
+Logistic Regression     1956
+Gaussian Naive Bayes    1935
+Random Forest           1960
+MLP                     1949
+Linear SVM              1957
+XGBoost                 1970
+
+MCNEMAR'S TEST: ALL COMPANIES
+             Model A              Model B  A Right B Wrong  B Right A Wrong  p-value  Holm p-value  Significant
+   Majority Baseline    Linear Regression               48               34   0.1507        1.0000        False
+   Majority Baseline  Logistic Regression               56               32   0.0138        0.3025        False
+   Majority Baseline Gaussian Naive Bayes               84               39   0.0001        0.0017         True
+   Majority Baseline        Random Forest               55               35   0.0446        0.8028        False
+   Majority Baseline                  MLP               66               35   0.0027        0.0663        False
+   Majority Baseline           Linear SVM               52               29   0.0140        0.3025        False
+   Majority Baseline              XGBoost               44               34   0.3082        1.0000        False
+   Linear Regression  Logistic Regression               33               23   0.2288        1.0000        False
+   Linear Regression Gaussian Naive Bayes               47               16   0.0001        0.0030         True
+   Linear Regression        Random Forest               31               25   0.5044        1.0000        False
+   Linear Regression                  MLP               43               26   0.0533        0.9059        False
+   Linear Regression           Linear SVM               24               15   0.1996        1.0000        False
+   Linear Regression              XGBoost               25               29   0.6835        1.0000        False
+ Logistic Regression Gaussian Naive Bayes               45               24   0.0154        0.3086        False
+ Logistic Regression        Random Forest               27               31   0.6940        1.0000        False
+ Logistic Regression                  MLP               33               26   0.4350        1.0000        False
+ Logistic Regression           Linear SVM               25               26   1.0000        1.0000        False
+ Logistic Regression              XGBoost               23               37   0.0925        1.0000        False
+Gaussian Naive Bayes        Random Forest               22               47   0.0035        0.0851        False
+Gaussian Naive Bayes                  MLP               32               46   0.1405        1.0000        False
+Gaussian Naive Bayes           Linear SVM               27               49   0.0154        0.3086        False
+Gaussian Naive Bayes              XGBoost               22               57   0.0001        0.0028         True
+       Random Forest                  MLP               32               21   0.1690        1.0000        False
+       Random Forest           Linear SVM               30               27   0.7914        1.0000        False
+       Random Forest              XGBoost                8               18   0.0755        1.0000        False
+                 MLP           Linear SVM               27               35   0.3742        1.0000        False
+                 MLP              XGBoost               18               39   0.0075        0.1727        False
+          Linear SVM              XGBoost               18               31   0.0854        1.0000        False
+
+MCNEMAR'S TEST: BANKRUPT ONLY COMPANIES
+             Model A              Model B  A Right B Wrong  B Right A Wrong  p-value  Holm p-value  Significant
+   Majority Baseline    Linear Regression                0               34   0.0000        0.0000         True
+   Majority Baseline  Logistic Regression                0               32   0.0000        0.0000         True
+   Majority Baseline Gaussian Naive Bayes                0               39   0.0000        0.0000         True
+   Majority Baseline        Random Forest                0               35   0.0000        0.0000         True
+   Majority Baseline                  MLP                0               35   0.0000        0.0000         True
+   Majority Baseline           Linear SVM                0               29   0.0000        0.0000         True
+   Majority Baseline              XGBoost                0               34   0.0000        0.0000         True
+   Linear Regression  Logistic Regression                9                7   0.8036        1.0000        False
+   Linear Regression Gaussian Naive Bayes                3                8   0.2266        1.0000        False
+   Linear Regression        Random Forest                6                7   1.0000        1.0000        False
+   Linear Regression                  MLP                6                7   1.0000        1.0000        False
+   Linear Regression           Linear SVM                7                2   0.1797        1.0000        False
+   Linear Regression              XGBoost                7                7   1.0000        1.0000        False
+ Logistic Regression Gaussian Naive Bayes                3               10   0.0923        1.0000        False
+ Logistic Regression        Random Forest                6                9   0.6072        1.0000        False
+ Logistic Regression                  MLP                6                9   0.6072        1.0000        False
+ Logistic Regression           Linear SVM                8                5   0.5811        1.0000        False
+ Logistic Regression              XGBoost                6                8   0.7905        1.0000        False
+Gaussian Naive Bayes        Random Forest                9                5   0.4240        1.0000        False
+Gaussian Naive Bayes                  MLP                7                3   0.3438        1.0000        False
+Gaussian Naive Bayes           Linear SVM               12                2   0.0129        0.2717        False
+Gaussian Naive Bayes              XGBoost                9                4   0.2668        1.0000        False
+       Random Forest                  MLP                5                5   1.0000        1.0000        False
+       Random Forest           Linear SVM                9                3   0.1460        1.0000        False
+       Random Forest              XGBoost                3                2   1.0000        1.0000        False
+                 MLP           Linear SVM                9                3   0.1460        1.0000        False
+                 MLP              XGBoost                6                5   1.0000        1.0000        False
+          Linear SVM              XGBoost                3                8   0.2266        1.0000        False
+
+MCNEMAR'S TEST: HEALTHY ONLY COMPANIES
+             Model A              Model B  A Right B Wrong  B Right A Wrong  p-value  Holm p-value  Significant
+   Majority Baseline    Linear Regression               48                0   0.0000        0.0000         True
+   Majority Baseline  Logistic Regression               56                0   0.0000        0.0000         True
+   Majority Baseline Gaussian Naive Bayes               84                0   0.0000        0.0000         True
+   Majority Baseline        Random Forest               55                0   0.0000        0.0000         True
+   Majority Baseline                  MLP               66                0   0.0000        0.0000         True
+   Majority Baseline           Linear SVM               52                0   0.0000        0.0000         True
+   Majority Baseline              XGBoost               44                0   0.0000        0.0000         True
+   Linear Regression  Logistic Regression               24               16   0.2682        1.0000        False
+   Linear Regression Gaussian Naive Bayes               44                8   0.0000        0.0000         True
+   Linear Regression        Random Forest               25               18   0.3604        1.0000        False
+   Linear Regression                  MLP               37               19   0.0222        0.3336        False
+   Linear Regression           Linear SVM               17               13   0.5847        1.0000        False
+   Linear Regression              XGBoost               18               22   0.6358        1.0000        False
+ Logistic Regression Gaussian Naive Bayes               42               14   0.0002        0.0040         True
+ Logistic Regression        Random Forest               21               22   1.0000        1.0000        False
+ Logistic Regression                  MLP               27               17   0.1742        1.0000        False
+ Logistic Regression           Linear SVM               17               21   0.6271        1.0000        False
+ Logistic Regression              XGBoost               17               29   0.1038        1.0000        False
+Gaussian Naive Bayes        Random Forest               13               42   0.0001        0.0020         True
+Gaussian Naive Bayes                  MLP               25               43   0.0385        0.5000        False
+Gaussian Naive Bayes           Linear SVM               15               47   0.0001        0.0011         True
+Gaussian Naive Bayes              XGBoost               13               53   0.0000        0.0000         True
+       Random Forest                  MLP               27               16   0.1263        1.0000        False
+       Random Forest           Linear SVM               21               24   0.7660        1.0000        False
+       Random Forest              XGBoost                5               16   0.0266        0.3725        False
+                 MLP           Linear SVM               18               32   0.0649        0.7789        False
+                 MLP              XGBoost               12               34   0.0016        0.0263         True
+          Linear SVM              XGBoost               15               23   0.2559        1.0000        False
+
+McNemar's test completed successfully.

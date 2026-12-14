@@ -1,0 +1,24 @@
+{
+  "depth2": {
+    "max_depth": 2
+  },
+  "depth5": {
+    "max_depth": 5
+  },
+  "trees150": {
+    "n_estimators": 150
+  },
+  "trees500": {
+    "n_estimators": 500
+  },
+  "rate_0_025": {
+    "learning_rate": 0.025
+  },
+  "rate_0_1": {
+    "learning_rate": 0.1
+  },
+  "depth5_rate_0_025": {
+    "max_depth": 5,
+    "learning_rate": 0.025
+  }
+}
