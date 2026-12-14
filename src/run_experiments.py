@@ -13,6 +13,9 @@ from models.linear_regression import (
 )
 from models.naive_bayes import create_naive_bayes
 from models.random_forest import create_random_forest
+from models.mlp import train_mlp_classifier
+from models.svm import train_svm_classifier
+from models.xgb import train_xgb_classifier
 
 from src.metrics import evaluate_model
 
@@ -67,7 +70,9 @@ def run_cross_validation(
     y,
     model_name,
     threshold=0.5,
-    regression=False
+    regression=False,
+    *,
+    trainer=None
 ):
 
     cv = StratifiedKFold(
@@ -90,11 +95,13 @@ def run_cross_validation(
         y_tr = y.iloc[train_idx]
         y_val = y.iloc[val_idx]
 
-        # Create a fresh model for each fold
-        fold_model = clone(model)
-
-        # Train model
-        fold_model.fit(X_tr, y_tr)
+        # Each fold starts with a fresh estimator fitted on its training rows.
+        # Models written as train_* functions (MLP, SVM, XGBoost) are passed as trainer.
+        if trainer is None:
+            fold_model = clone(model)
+            fold_model.fit(X_tr, y_tr)
+        else:
+            fold_model = trainer(X_tr, y_tr)
 
         # Generate predictions
         if regression:
@@ -273,6 +280,21 @@ def run_baseline_experiments(X_train, y_train):
             model_name=name,
             threshold=0.5,
             regression=regression,
+        )
+
+        all_results.append(results)
+
+    for name, trainer in [
+        ("MLP", train_mlp_classifier),
+        ("Linear SVM", train_svm_classifier),
+        ("XGBoost", train_xgb_classifier),
+    ]:
+        results, _ = run_cross_validation(
+            model=None,
+            X=X_train,
+            y=y_train,
+            model_name=name,
+            trainer=trainer,
         )
 
         all_results.append(results)
