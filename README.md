@@ -162,26 +162,6 @@ results/
   logs/          console output of each experiment
 ```
 
----
-
-## 7. Contributions
-
-- **Nicole Maing:**
-  - data exploration and preprocessing;
-  - linear regression, logistic regression, naive Bayes and random forest (Experiments 0–21);
-  - repeated-split and nested evaluation;
-  - McNemar's test, figures and tables.
-- **Muhd Ayman Haque:**
-  - project setup and data split;
-  - XGBoost, linear SVM and MLP.
-
-## 8. Use of AI tools
-
-AI assistance (Claude) was used for explanations, code review and parts of the code.
-See the AI prompt log for the details.
-
----
-
 ## Final test with all models (Muhd's combined evaluation)
 
 ```bash
