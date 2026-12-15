@@ -179,3 +179,18 @@ results/
 
 AI assistance (Claude) was used for explanations, code review and parts of the code.
 See the AI prompt log for the details.
+
+---
+
+## Final test with all models (Muhd's combined evaluation)
+
+```bash
+config=results/settings/approved_final_classifiers.json
+python -m src.evaluate_final_models --final-config "$config"
+python -m src.mcnemar_test --final-config "$config"
+python -m src.mcnemar_visualization
+```
+
+The evaluation trains the approved models on `data/train.csv`, scores them on `data/test.csv`, and runs
+paired McNemar tests on the saved predictions. See `results/tables/combined_final_test_comparison.csv`
+and `results/tables/combined_mcnemar_results.csv`.
